@@ -3628,6 +3628,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T10:20:41.167213+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/IV%20SEMESTER/AUGUST%202023/Electromagnetic%20Theory,%20IV%20Sem,%20July%202023,%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/IV SEMESTER/AUGUST 2023/Electromagnetic Theory, IV Sem, July 2023, ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:20:56.439633+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/IV%20SEMESTER/AUGUST%202023/Electronic%20Circuits,%20Aug%202023,%20ECE,%20IV%20sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/IV SEMESTER/AUGUST 2023/Electronic Circuits, Aug 2023, ECE, IV sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:21:10.036563+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/IV%20SEMESTER/AUGUST%202023/Electronic%20Circuits,%20Aug%202023,%20ECE,%20Main,%20IV%20sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/IV SEMESTER/AUGUST 2023/Electronic Circuits, Aug 2023, ECE, Main, IV sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:21:23.843969+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/IV%20SEMESTER/AUGUST%202023/Electronic%20Circuits,%20ECE,%20IV%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/IV SEMESTER/AUGUST 2023/Electronic Circuits, ECE, IV Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:21:37.529598+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/IV%20SEMESTER/AUGUST%202023/Introduction%20to%20Communications%20Systems,%20IV%20Sem,%20Aug%202023,%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/IV SEMESTER/AUGUST 2023/Introduction to Communications Systems, IV Sem, Aug 2023, ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:21:51.290816+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/IV%20SEMESTER/AUGUST%202023/Introduction%20to%20Software%20Engineering,%20%20CSE,%20IV%20Sem,%20July%202023,.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/IV SEMESTER/AUGUST 2023/Introduction to Software Engineering,  CSE, IV Sem, July 2023,.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:22:05.267706+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/IV%20SEMESTER/AUGUST%202023/Mathermatical%20Programmers%20for%20Engineers,%20July%202023,%20IV%20Sem,%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/IV SEMESTER/AUGUST 2023/Mathermatical Programmers for Engineers, July 2023, IV Sem, ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:22:19.122796+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/IV%20SEMESTER/AUGUST%202023/Optimization%20Methods,%20IV%20Sem,%20Aug%202023,%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/IV SEMESTER/AUGUST 2023/Optimization Methods, IV Sem, Aug 2023, ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:22:32.598386+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/IV%20SEMESTER/AUGUST%202023/P%20Spice%20for%20Electrical%20Circuits,%20ECE,%20IV%20Sem,%20July,%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/IV SEMESTER/AUGUST 2023/P Spice for Electrical Circuits, ECE, IV Sem, July, 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:22:46.198552+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/IV%20SEMESTER/AUGUST%202023/Probability%20Theory%20and%20Probability%20Statstics,%20IV%20Sem,%20July%202023,%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/IV SEMESTER/AUGUST 2023/Probability Theory and Probability Statstics, IV Sem, July 2023, ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:22:59.965317+00:00"
     }
   }
 }
