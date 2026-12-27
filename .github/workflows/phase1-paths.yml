@@ -1,22 +1,30 @@
 name: Phase 1 - Scrape & Classify Paths
 
 on:
-  schedule:
-    # Runs nightly at 19:30 UTC (01:00 IST)
-    - cron: "30 19 * * *"
+  # Manual trigger only — once started, auto-chains back-to-back until all paths are done,
+  # then automatically hands off to Phase 2 (vision) if any PDFs are queued, and stops.
   workflow_dispatch:
     inputs:
       limit:
-        description: "Max new URLs to classify (0 = all pending)"
+        description: "Max new URLs to classify per run (0 = all within time budget)"
         required: false
         default: "0"
       max_minutes:
-        description: "Soft runtime budget in minutes"
+        description: "Soft runtime budget in minutes per run"
         required: false
         default: "300"
+      auto_chain:
+        description: "Automatically chain next Phase 1 run / hand off to Phase 2"
+        required: false
+        default: "true"
+      skip_scrape:
+        description: "Skip re-scraping BE.aspx (used automatically on chained continuations)"
+        required: false
+        default: "false"
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: pyq-state
@@ -57,22 +65,24 @@ jobs:
           python-version: "3.11"
 
       - name: Scrape VCE BE.aspx (only .pdf links)
+        if: github.event.inputs.skip_scrape != 'true'
         run: python scripts/scrape_vce.py --out data/source_urls.json --out-txt data/source_urls.txt
 
       - name: Commit scraped URL list to data-queue
+        if: github.event.inputs.skip_scrape != 'true'
         run: |
           git add data/source_urls.json
           git diff --cached --quiet || (git commit -m "chore(queue): update source_urls [skip ci]" && git push origin data-queue)
 
-      - name: Check if any new URLs need classification
-        id: check
+      - name: Check pending paths (before run)
+        id: before
         run: |
           PENDING=$(python -c "import json, pathlib; s=json.loads(pathlib.Path('data/source_urls.json').read_text()).get('entries',[]); st=json.loads(pathlib.Path('data/state.json').read_text()).get('items',{}) if pathlib.Path('data/state.json').exists() else {}; print(sum(1 for e in s if e['url'].lower().endswith('.pdf') and e['url'] not in st))")
           echo "pending=$PENDING" >> "$GITHUB_OUTPUT"
-          echo "Pending new paths: $PENDING"
+          echo "Pending new paths before run: $PENDING"
 
       - name: Install & start Ollama
-        if: steps.check.outputs.pending != '0'
+        if: steps.before.outputs.pending != '0'
         run: |
           curl -fsSL https://ollama.com/install.sh | sh
           nohup ollama serve >/tmp/ollama.log 2>&1 &
@@ -83,7 +93,7 @@ jobs:
           ollama pull qwen3.5:9b
 
       - name: Run Phase 1 path classification (checkpoints to data-queue)
-        if: steps.check.outputs.pending != '0'
+        if: steps.before.outputs.pending != '0'
         run: |
           python scripts/run_phase1_paths.py \
             --model qwen3.5:9b \
@@ -102,6 +112,21 @@ jobs:
             git add data/state.json
             git diff --cached --quiet || (git commit -m "chore(queue): phase1 safety checkpoint [skip ci]" && git push origin data-queue) || true
           fi
+
+      - name: Check remaining counts (after run)
+        id: after
+        if: success()
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, pathlib
+          src = json.loads(pathlib.Path("data/source_urls.json").read_text()).get("entries", [])
+          st = json.loads(pathlib.Path("data/state.json").read_text()).get("items", {}) if pathlib.Path("data/state.json").exists() else {}
+          rem_paths = sum(1 for e in src if e["url"].lower().endswith(".pdf") and e["url"] not in st)
+          rem_vision = sum(1 for v in st.values() if v.get("status") in ("needs_vision", "vision_in_progress"))
+          print(f"remaining_paths={rem_paths}")
+          print(f"remaining_vision={rem_vision}")
+          PY
+          cat "$GITHUB_OUTPUT" | tail -n 2
 
       - name: Validate & atomically publish finalized papers.json to main
         if: success()
@@ -129,4 +154,37 @@ jobs:
             echo "Published new papers.json to main."
           else
             echo "No changes to publish."
+          fi
+
+      - name: Auto-chain next Phase 1 run or hand off to Phase 2
+        if: success() && (github.event.inputs.auto_chain == '' || github.event.inputs.auto_chain == 'true')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BEFORE: ${{ steps.before.outputs.pending }}
+          REM_PATHS: ${{ steps.after.outputs.remaining_paths }}
+          REM_VISION: ${{ steps.after.outputs.remaining_vision }}
+          LIMIT: ${{ github.event.inputs.limit || '0' }}
+          MAX_MIN: ${{ github.event.inputs.max_minutes || '300' }}
+        run: |
+          PROGRESS=$(( BEFORE - REM_PATHS ))
+          echo "before=$BEFORE rem_paths=$REM_PATHS progress=$PROGRESS rem_vision=$REM_VISION"
+          if [ "$REM_PATHS" -gt 0 ]; then
+            if [ "$PROGRESS" -le 0 ]; then
+              echo "No forward progress made; stopping auto-chain to avoid infinite loop."
+              exit 0
+            fi
+            echo "Chaining next Phase 1 run ($REM_PATHS paths left)..."
+            gh workflow run phase1-paths.yml --ref main \
+              -f limit="$LIMIT" \
+              -f max_minutes="$MAX_MIN" \
+              -f auto_chain="true" \
+              -f skip_scrape="true"
+          elif [ "$REM_VISION" -gt 0 ]; then
+            echo "All paths finished! Handing off to Phase 2 ($REM_VISION PDFs queued)..."
+            gh workflow run phase2-vision.yml --ref main \
+              -f max_pages="0" \
+              -f max_minutes="$MAX_MIN" \
+              -f auto_chain="true"
+          else
+            echo "All Phase 1 paths and Phase 2 queue items are complete. Stopping cleanly."
           fi
