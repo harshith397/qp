@@ -80,6 +80,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T09:18:44.921749+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/CIVIL/IV%20Semester/July%202022/Hydraulics%20and%20Hydraulic%20Machinery.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/CIVIL/IV Semester/July 2022/Hydraulics and Hydraulic Machinery.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:29:33.105353+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/CIVIL/IV%20Semester/July%202022/Strength%20of%20Materials-II.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/CIVIL/IV Semester/July 2022/Strength of Materials-II.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:29:47.103422+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/CSE/IV%20Semester/July%202022/Automata,%20Languages%20and%20Computation.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/CSE/IV Semester/July 2022/Automata, Languages and Computation.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:30:00.966271+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/CSE/IV%20Semester/July%202022/Cyber%20Security.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/CSE/IV Semester/July 2022/Cyber Security.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:30:14.543025+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/CSE/IV%20Semester/July%202022/Design%20and%20Analysis%20of%20Algorithms.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/CSE/IV Semester/July 2022/Design and Analysis of Algorithms.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:30:28.262106+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/CSE/IV%20Semester/July%202022/Learning%20to%20Learn.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/CSE/IV Semester/July 2022/Learning to Learn.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:30:41.878849+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/CSE/IV%20Semester/July%202022/Logic%20and%20Switching%20Theory.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/CSE/IV Semester/July 2022/Logic and Switching Theory.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:30:55.580289+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/CSE/IV%20Semester/July%202022/Machine%20Learning.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/CSE/IV Semester/July 2022/Machine Learning.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:31:09.357782+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/CSE/IV%20Semester/July%202022/Mathematical%20Programming%20for%20Engineers.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/CSE/IV Semester/July 2022/Mathematical Programming for Engineers.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:31:23.110428+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/CSE/IV%20Semester/July%202022/Mathematical%20Programming%20for%20Numerical%20Computation.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/CSE/IV Semester/July 2022/Mathematical Programming for Numerical Computation.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:31:36.684745+00:00"
     }
   }
 }
