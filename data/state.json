@@ -1360,6 +1360,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T09:47:49.349764+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CSE/II%20SEMESTER/SEPTEMBER%202023/Python%20Programming,%20CSE,%20Sept%202023,%20II%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CSE/II SEMESTER/SEPTEMBER 2023/Python Programming, CSE, Sept 2023, II Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:48:04.688532+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/ECE/I%20SEMESTER/AUGUST%202023/Engineering%20Chemistry,%20I%20Sem,%20Aug%202023%20Supply,%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/ECE/I SEMESTER/AUGUST 2023/Engineering Chemistry, I Sem, Aug 2023 Supply, ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|I|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "I",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:48:18.698874+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/ECE/II%20SEMESTER/SEPTEMBER%202023/Basic%20Circuit%20Analysis,%20ECE,%20II%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/ECE/II SEMESTER/SEPTEMBER 2023/Basic Circuit Analysis, ECE, II Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|I|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "I",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:48:32.688377+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/ECE/II%20SEMESTER/SEPTEMBER%202023/Basic%20Circuit%20Analysis,%20ECE,%20II%20Sem,%20Main,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/ECE/II SEMESTER/SEPTEMBER 2023/Basic Circuit Analysis, ECE, II Sem, Main, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|I|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "I",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:48:46.949748+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/ECE/II%20SEMESTER/SEPTEMBER%202023/Basic%20Circuit%20Analysis,%20ECE,%20II%20Sem,%20Sept%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/ECE/II SEMESTER/SEPTEMBER 2023/Basic Circuit Analysis, ECE, II Sem, Sept 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|I|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "I",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:49:00.944637+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/ECE/II%20SEMESTER/SEPTEMBER%202023/Basic%20Electrical%20Engineering,%20ECE,%20II%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/ECE/II SEMESTER/SEPTEMBER 2023/Basic Electrical Engineering, ECE, II Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|I|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "I",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:49:14.931219+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/ECE/II%20SEMESTER/SEPTEMBER%202023/Basic%20Electrical%20engineering,%20II%20Sem,%20Supply,%20Sept%202023,%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/ECE/II SEMESTER/SEPTEMBER 2023/Basic Electrical engineering, II Sem, Supply, Sept 2023, ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|I|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "I",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:49:28.918389+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/ECE/II%20SEMESTER/SEPTEMBER%202023/Engineering%20Mathematics-II,%20ECE,%20II%20Sem,%20Sept%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/ECE/II SEMESTER/SEPTEMBER 2023/Engineering Mathematics-II, ECE, II Sem, Sept 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|I|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "I",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:49:42.795358+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/ECE/II%20SEMESTER/SEPTEMBER%202023/Problem%20Solving%20through%20Object-Oriented%20Programme,%20ECE,%20II%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/ECE/II SEMESTER/SEPTEMBER 2023/Problem Solving through Object-Oriented Programme, ECE, II Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|I|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "I",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:49:56.809669+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/EEE/I%20SEMESTER/AUGUST%202023/Engineering%20Chemistry,%20EEE,%20I%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/EEE/I SEMESTER/AUGUST 2023/Engineering Chemistry, EEE, I Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|I|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "I",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:50:10.644204+00:00"
     }
   }
 }
