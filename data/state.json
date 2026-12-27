@@ -7534,6 +7534,174 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T11:16:33.242994+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/MECHANICAL/VII%20SEMESTER/January%202024/Renewable%20Energy%20Systems,%20Mech,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/MECHANICAL/VII SEMESTER/January 2024/Renewable Energy Systems, Mech, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:16:48.304650+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/MECHANICAL/VII%20SEMESTER/January%202024/Thermal%20Turbo%20Machines,%20Mech,%20VII%20Sem,%20Feb%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/MECHANICAL/VII SEMESTER/January 2024/Thermal Turbo Machines, Mech, VII Sem, Feb 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:17:02.129280+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/AIML/III%20SEMESTER/February%202024/Fundamentals%20of%20Python%20Programming%20(OE-I)%20B.E.%20III-Sem%20%20Jan%20&%20Feb.-2024,%20AIML.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/AIML/III SEMESTER/February 2024/Fundamentals of Python Programming (OE-I) B.E. III-Sem  Jan & Feb.-2024, AIML.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:17:16.055422+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/AIML/III%20SEMESTER/February%202024/Human%20Values%20and%20Professional%20Ethics-II%20%20B.E.%20Ill-Semester%20Main%20Feb.-2024,%20AIML.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/AIML/III SEMESTER/February 2024/Human Values and Professional Ethics-II  B.E. Ill-Semester Main Feb.-2024, AIML.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:17:29.720050+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/AIML/III%20SEMESTER/February%202024/Learning%20to%20Learn,%20AIML,%20%20%20B.E.%20III-Semester%20Main%20and%20Backlog%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/AIML/III SEMESTER/February 2024/Learning to Learn, AIML,   B.E. III-Semester Main and Backlog Feb.-2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|AIML|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T11:17:43.300557+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/AIML/III%20SEMESTER/February%202024/Matrix%20Theory%20and%20Vector%20Calculus,%20AIML,%20%20III-Semester%20Bridge%20Course%20Main,%20Feb-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/AIML/III SEMESTER/February 2024/Matrix Theory and Vector Calculus, AIML,  III-Semester Bridge Course Main, Feb-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:17:57.044396+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/AIML/III%20SEMESTER/February%202024/Skill%20Development%20Course%20-%20I%20%20Communication%20Skills%20in%20English%20-%20AIML,%20%20%20B.E.%20III-Sem%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/AIML/III SEMESTER/February 2024/Skill Development Course - I  Communication Skills in English - AIML,   B.E. III-Sem Feb.-2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|AIML|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T11:18:10.488043+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CIVIL/III%20SEMESTER/February%202024/Building%20Materials%20and%20Construction%20%20B.E.%20(Civil%20Engg.)%20III-Semester%20%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CIVIL/III SEMESTER/February 2024/Building Materials and Construction  B.E. (Civil Engg.) III-Semester  Feb.-2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T11:18:24.079431+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CIVIL/III%20SEMESTER/February%202024/Constitution%20of%20India%20%20B.E.%20III-Semester%20Main,%20Jan.Feb.-2024,%20Civil.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CIVIL/III SEMESTER/February 2024/Constitution of India  B.E. III-Semester Main, Jan.Feb.-2024, Civil.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:18:37.890048+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CIVIL/III%20SEMESTER/February%202024/Green%20Buildings%20%20B.E.%20III-Semester,%20Civil,%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CIVIL/III SEMESTER/February 2024/Green Buildings  B.E. III-Semester, Civil, Feb.-2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T11:18:51.634354+00:00"
     }
   }
 }
