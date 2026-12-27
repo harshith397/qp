@@ -2484,6 +2484,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T10:04:21.412203+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/I%20T/VIII%20SEMESTER/JUNE%202023/Block%20Chain,%20I%20T,%20VIII%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/I T/VIII SEMESTER/JUNE 2023/Block Chain, I T, VIII Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:04:36.514984+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/I%20T/VIII%20SEMESTER/JUNE%202023/Computer%20Vision,%20I%20T,%20VIII%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/I T/VIII SEMESTER/JUNE 2023/Computer Vision, I T, VIII Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:04:50.389397+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/I%20T/VIII%20SEMESTER/JUNE%202023/Natural%20Langauge%20Processing,%20I%20T,%20VIII%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/I T/VIII SEMESTER/JUNE 2023/Natural Langauge Processing, I T, VIII Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:05:04.115224+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/I%20T/VIII%20SEMESTER/JUNE%202023/Natural%20Language%20Processing,%20I%20T,%20June%202023,%20VIII%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/I T/VIII SEMESTER/JUNE 2023/Natural Language Processing, I T, June 2023, VIII Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:05:18.126696+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/MECH/VII%20SEMESTER/JUNE%202023/Economics%20and%20Finance%20for%20Engineers,%20Mech,%20June%202023,%20VII%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/MECH/VII SEMESTER/JUNE 2023/Economics and Finance for Engineers, Mech, June 2023, VII Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:05:32.200796+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/MECH/VII%20SEMESTER/JUNE%202023/Nano%20Technology,%20Mech,%20June%202023,%20VII%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/MECH/VII SEMESTER/JUNE 2023/Nano Technology, Mech, June 2023, VII Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:05:46.287458+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/MECH/VII%20SEMESTER/JUNE%202023/Production%20and%20Operations%20Managment,%20June%202023,%20Mech,%20VII%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/MECH/VII SEMESTER/JUNE 2023/Production and Operations Managment, June 2023, Mech, VII Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:06:00.487009+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/MECH/VII%20SEMESTER/JUNE%202023/Refrigeration%20and%20Air%20Conditioning,%20VII%20Sem,%20June%202023,%20Mech.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/MECH/VII SEMESTER/JUNE 2023/Refrigeration and Air Conditioning, VII Sem, June 2023, Mech.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:06:14.571726+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/MECH/VII%20SEMESTER/JUNE%202023/Renewable%20Energy%20Systems,%20Mech,%20June%202023,%20VII%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/MECH/VII SEMESTER/JUNE 2023/Renewable Energy Systems, Mech, June 2023, VII Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:06:28.636260+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/MECH/VII%20SEMESTER/JUNE%202023/Thermal%20Turba%20Machines,%20Mech,%20June%202023,%20VII%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/MECH/VII SEMESTER/JUNE 2023/Thermal Turba Machines, Mech, June 2023, VII Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:06:42.793782+00:00"
     }
   }
 }
