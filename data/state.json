@@ -2806,6 +2806,173 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T10:09:02.941200+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/AIML/IV%20SEMESTER/AUGUST%202023/Machine%20Learning,%20AIML,%20IV%20Sem,%20July,%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/AIML/IV SEMESTER/AUGUST 2023/Machine Learning, AIML, IV Sem, July, 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:09:18.095193+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/AIML/IV%20SEMESTER/AUGUST%202023/Machine%20Learning,%20AIML,%20IV%20Sem,%20Supply,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/AIML/IV SEMESTER/AUGUST 2023/Machine Learning, AIML, IV Sem, Supply, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:09:31.639921+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/AIML/IV%20SEMESTER/AUGUST%202023/Machine%20Learning,%20IV%20Sem,%20July%202023,%20AIML.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/AIML/IV SEMESTER/AUGUST 2023/Machine Learning, IV Sem, July 2023, AIML.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:09:45.198557+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/AIML/IV%20SEMESTER/AUGUST%202023/Skill%20Development%20Course-III,%20IV%20Sem,%20July%202023,%20AIML.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/AIML/IV SEMESTER/AUGUST 2023/Skill Development Course-III, IV Sem, July 2023, AIML.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:09:58.988235+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/AIML/IV%20SEMESTER/AUGUST%202023/Transform%20Techniques,%20Probability%20&%20Statistics,%20IV%20Sem,%20AIML,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/AIML/IV SEMESTER/AUGUST 2023/Transform Techniques, Probability & Statistics, IV Sem, AIML, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:10:12.779535+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/AIML/IV%20SEMESTER/AUGUST%202023/Transform%20Techniques,%20Probabilty%20Statistics,%20July%202023,%20IV%20Sem,%20AIML.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/AIML/IV SEMESTER/AUGUST 2023/Transform Techniques, Probabilty Statistics, July 2023, IV Sem, AIML.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:10:26.481042+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CIVIL/III%20SEMESTER/AUGUST%202023/Green%20Buildings,%20III%20Sem,%20Supply,%20Aug%202023,%20Civil.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CIVIL/III SEMESTER/AUGUST 2023/Green Buildings, III Sem, Supply, Aug 2023, Civil.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year",
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T10:10:40.175931+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CIVIL/III%20SEMESTER/AUGUST%202023/Human%20Values%20and%20Professional%20Ethics-II,%20Civil,%20III%20Sem,%20July%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CIVIL/III SEMESTER/AUGUST 2023/Human Values and Professional Ethics-II, Civil, III Sem, July 2023.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T10:10:54.183015+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CIVIL/III%20SEMESTER/AUGUST%202023/Matrix%20Theory%20and%20Vector%20Calculus,%20III%20Sem,%20Civil,%20Aug%202023%20Supply.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CIVIL/III SEMESTER/AUGUST 2023/Matrix Theory and Vector Calculus, III Sem, Civil, Aug 2023 Supply.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T10:11:08.331384+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CIVIL/III%20SEMESTER/AUGUST%202023/Partial%20Differential%20Equations%20and%20Transform%20Techniques,%20Civil,%20III%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CIVIL/III SEMESTER/AUGUST 2023/Partial Differential Equations and Transform Techniques, Civil, III Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|III|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "III",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:11:22.199081+00:00"
     }
   }
 }
