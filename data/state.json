@@ -2973,6 +2973,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T10:11:22.199081+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CIVIL/III%20SEMESTER/AUGUST%202023/Strength%20of%20Materials-I,%20Civil,%20III%20Sem,%20Aug%202023%20supply.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CIVIL/III SEMESTER/AUGUST 2023/Strength of Materials-I, Civil, III Sem, Aug 2023 supply.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|III|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "III",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:11:36.957888+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CIVIL/IV%20SEMESTER/AUGUST%202023/Building%20Materials%20and%20Contruction,%20Civil,%20IV%20Sem,%20Backlog,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CIVIL/IV SEMESTER/AUGUST 2023/Building Materials and Contruction, Civil, IV Sem, Backlog, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:11:50.895601+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CIVIL/IV%20SEMESTER/AUGUST%202023/Concrete%20Technology,%20Civil,%20IV%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CIVIL/IV SEMESTER/AUGUST 2023/Concrete Technology, Civil, IV Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:12:04.721067+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CIVIL/IV%20SEMESTER/AUGUST%202023/Concrete%20Technology,%20Civil,%20IV%20Sem,%20Main%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CIVIL/IV SEMESTER/AUGUST 2023/Concrete Technology, Civil, IV Sem, Main Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:12:18.473787+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CIVIL/IV%20SEMESTER/AUGUST%202023/Concrete%20Technology,%20Civil,%20IV%20Sem,%20Main,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CIVIL/IV SEMESTER/AUGUST 2023/Concrete Technology, Civil, IV Sem, Main, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:12:32.208037+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CIVIL/IV%20SEMESTER/AUGUST%202023/Disaster%20Management,%20IV%20Sem,%202023,%20Civil.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CIVIL/IV SEMESTER/AUGUST 2023/Disaster Management, IV Sem, 2023, Civil.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:12:45.873275+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CIVIL/IV%20SEMESTER/AUGUST%202023/Disaster%20Management,%20IV%20Sem,%20July%202023,%20Civil.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CIVIL/IV SEMESTER/AUGUST 2023/Disaster Management, IV Sem, July 2023, Civil.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:12:59.601661+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CIVIL/IV%20SEMESTER/AUGUST%202023/English%20Language%20Communication,%20Civil,%20IV%20Sem%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CIVIL/IV SEMESTER/AUGUST 2023/English Language Communication, Civil, IV Sem Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:13:13.461030+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CIVIL/IV%20SEMESTER/AUGUST%202023/Fluid%20Mechanics,%20Civil,%20IV%20Sem,%20July%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CIVIL/IV SEMESTER/AUGUST 2023/Fluid Mechanics, Civil, IV Sem, July 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:13:27.442930+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CIVIL/IV%20SEMESTER/AUGUST%202023/Fluid%20Mechanics,%20IV%20Sem,%20Civil,%20July%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CIVIL/IV SEMESTER/AUGUST 2023/Fluid Mechanics, IV Sem, Civil, July 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:13:41.393080+00:00"
     }
   }
 }
