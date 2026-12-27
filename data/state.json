@@ -20656,6 +20656,180 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T14:29:24.447366+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.%20E.)%20IV-Semester%20Advanced%20SuppleJuly-2025.%20Probability%20Theory%20and%20Stochastic%20Process.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C. E.) IV-Semester Advanced SuppleJuly-2025. Probability Theory and Stochastic Process.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|IV|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T16:53:46.138023+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E)%20III-Semester%20Supple%20July-2025%20Digital%20Logic%20Design.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E) III-Semester Supple July-2025 Digital Logic Design.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T16:53:59.311416+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E)%20III-Semester%20Supply,%20June%20July-2025%20Signal%20Analysis%20and%20Transform%20Techniques.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E) III-Semester Supply, June July-2025 Signal Analysis and Transform Techniques.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T16:54:12.660310+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E)%20III-Semester,%20Supply,%20June%20July-2025%20Signal%20Analysis%20and%20Transform%20Techniques.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E) III-Semester, Supply, June July-2025 Signal Analysis and Transform Techniques.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T16:54:26.132446+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20I-Semester%20Supply%20Exams,%20July.-2025%20Programming%20and%20Problem%20Solving%20for%20Engineers.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) I-Semester Supply Exams, July.-2025 Programming and Problem Solving for Engineers.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|I|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "I",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T16:54:39.767368+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20II-Semester%20Advanced%20Supply,%20JulyAug.-2025%20Problem%20Solving%20through%20Object%20Oriented%20Programming.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) II-Semester Advanced Supply, JulyAug.-2025 Problem Solving through Object Oriented Programming.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|II|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T16:54:53.466096+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20II-Semester%20Main%20&%20Backlog%20July-2025%20Basic%20Circuit%20Analysis.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) II-Semester Main & Backlog July-2025 Basic Circuit Analysis.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T16:55:07.176945+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20II-Semester%20Main%20&%20Backlog%20July-2025%20Problem%20Solving%20through%20Object%20Oriented%20Programming.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) II-Semester Main & Backlog July-2025 Problem Solving through Object Oriented Programming.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T16:55:20.991952+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20II-Semester%20Main%20&%20Backlog%20JuneJ%202025%20Problem%20Solving%20through%20Object%20Oriented%20Programming.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) II-Semester Main & Backlog JuneJ 2025 Problem Solving through Object Oriented Programming.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T16:55:34.821840+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20IV-Semester%20Adv%20Supply,%20July-2025%20Probability%20Theory%20and%20Stochastic%20Process.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) IV-Semester Adv Supply, July-2025 Probability Theory and Stochastic Process.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|IV|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T16:55:48.471996+00:00"
     }
   }
 }
