@@ -2164,6 +2164,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T09:59:37.360737+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/ECE/VIII%20SEMESTER/JUNE%202023/Low%20Power%20VLSI%20Design,%20ECE,%20June%202023,%20VIII%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/ECE/VIII SEMESTER/JUNE 2023/Low Power VLSI Design, ECE, June 2023, VIII Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:59:52.620174+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/ECE/VIII%20SEMESTER/JUNE%202023/Real%20Time%20Systems,%20ECE,%20VIII%20Sem,%20June%202023,%20Makeup.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/ECE/VIII SEMESTER/JUNE 2023/Real Time Systems, ECE, VIII Sem, June 2023, Makeup.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:00:06.744377+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/ECE/VIII%20SEMESTER/JUNE%202023/Real%20Time%20Systems,%20ECE,%20VIII%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/ECE/VIII SEMESTER/JUNE 2023/Real Time Systems, ECE, VIII Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:00:20.711551+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/EEE/VII%20SEMESTER/JUNE%202023/Digital%20Signal%20Processing,%20EEE,%20VII%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/EEE/VII SEMESTER/JUNE 2023/Digital Signal Processing, EEE, VII Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:00:34.638856+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/EEE/VII%20SEMESTER/JUNE%202023/Electrical%20Drives%20and%20Static%20Control,%20EEE,%20June%202023,%20VII%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/EEE/VII SEMESTER/JUNE 2023/Electrical Drives and Static Control, EEE, June 2023, VII Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:00:48.690348+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/EEE/VII%20SEMESTER/JUNE%202023/Power%20System%20Operation%20and%20Control,%20June%202023,%20EEE,%20VII%20sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/EEE/VII SEMESTER/JUNE 2023/Power System Operation and Control, June 2023, EEE, VII sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:01:02.782939+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/EEE/VII%20SEMESTER/JUNE%202023/Programmable%20Logic%20Controllers,%20EEE,%20VII%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/EEE/VII SEMESTER/JUNE 2023/Programmable Logic Controllers, EEE, VII Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:01:16.784415+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/EEE/VII%20SEMESTER/JUNE%202023/Programmable%20Logic%20Controllers,%20VII%20Sem,%20EEE,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/EEE/VII SEMESTER/JUNE 2023/Programmable Logic Controllers, VII Sem, EEE, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:01:30.676132+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/EEE/VIII%20SEMESTER/JUNE%202023/AI%20Application%20to%20Power%20Systems,%20EEE,%20July%202023,%20VIII%20Sem,%20Makeup.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/EEE/VIII SEMESTER/JUNE 2023/AI Application to Power Systems, EEE, July 2023, VIII Sem, Makeup.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:01:44.855562+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/EEE/VIII%20SEMESTER/JUNE%202023/AI%20Applications%20to%20Power%20Systems,%20EEE,%20VIII%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/EEE/VIII SEMESTER/JUNE 2023/AI Applications to Power Systems, EEE, VIII Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:01:59.032192+00:00"
     }
   }
 }
