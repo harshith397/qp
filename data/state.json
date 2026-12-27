@@ -20830,6 +20830,168 @@
         "missing_year"
       ],
       "updated_at": "2026-12-27T16:55:48.471996+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20Electronic%20Circuits%20(R-22,%20R-23)%20July-2025.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) IV-Semester Advanced Supplementary Examinations, Electronic Circuits (R-22, R-23) July-2025.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T16:56:03.917927+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2025%20Data%20Structures.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) IV-Semester Advanced Supplementary Examinations, July-2025 Data Structures.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T16:56:17.685553+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2025%20Electromagnetic%20Field%20Theory.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) IV-Semester Advanced Supplementary Examinations, July-2025 Electromagnetic Field Theory.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T16:56:31.539258+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2025%20Probability%20Theory%20and%20Stochastic%20Process.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) IV-Semester Advanced Supplementary Examinations, July-2025 Probability Theory and Stochastic Process.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T16:56:45.327053+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20IV-Semester%20Advanced%20Supply%20Exams,%20July-2025.%20Probability%20Theory%20and%20Stochastic%20Process.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) IV-Semester Advanced Supply Exams, July-2025. Probability Theory and Stochastic Process.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|IV|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T16:56:58.818355+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2025%20Electronic%20Circuits%20(R-22,%20R-23).pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) IV-Semester Main & Backlog Examinations, MayJune-2025 Electronic Circuits (R-22, R-23).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T16:57:12.660521+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June%202025%20Probability%20Theory%20and%20Stochastic%20Process.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) IV-Semester Main & Backlog Exams, May June 2025 Probability Theory and Stochastic Process.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T16:57:26.233769+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Data%20Structures.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) IV-Semester Main & Backlog Exams, May June-2025 Data Structures.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T16:57:39.795120+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Electronic%20Circuits%20(R-22,R-23).pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) IV-Semester Main & Backlog Exams, May June-2025 Electronic Circuits (R-22,R-23).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T16:57:53.566235+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20IV-Semester%20Main%20&%20Backlog%20Exams,%20MayJune-2025%20Electromagnetic%20Field%20Theory.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) IV-Semester Main & Backlog Exams, MayJune-2025 Electromagnetic Field Theory.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T16:58:07.067244+00:00"
     }
   }
 }
