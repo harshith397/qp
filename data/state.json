@@ -22304,6 +22304,170 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T17:16:13.310359+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20IV-Semester%20Main%20&%20Backlog%20MayJune-2025%20Design%20and%20Analysis%20of%20Algorithms.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) IV-Semester Main & Backlog MayJune-2025 Design and Analysis of Algorithms.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:16:28.308088+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20V-Semester%20Supple%20July-2025%20Computer%20Networks.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) V-Semester Supple July-2025 Computer Networks.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:16:41.710403+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20V-Semester%20Supple%20July-2025%20Microprocessors%20and%20Interfacing.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) V-Semester Supple July-2025 Microprocessors and Interfacing.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:16:55.183099+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20VI-Semester%20Advanced%20Supply,%20July-2025%20Embedded%20Systems%20and%20IoT.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) VI-Semester Advanced Supply, July-2025 Embedded Systems and IoT.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|IT|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T17:17:08.576460+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20VI-Semester%20Backlog%20May%202025%20Web%20Technologies.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) VI-Semester Backlog May 2025 Web Technologies.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:17:22.019290+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20VI-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2025%20Embedded%20Systems%20and%20IoT.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) VI-Semester Main & Backlog Examinations, MayJune-2025 Embedded Systems and IoT.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:17:35.745016+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20VI-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2025%20Software%20Engineering.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) VI-Semester Main & Backlog Examinations, MayJune-2025 Software Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:17:49.544410+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Software%20Engineering.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) VI-Semester Main & Backlog May 2025 Software Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:18:03.206878+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20VI-Semester%20Main%20&%20Backlog%20May-2025%20Software%20Engineering.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) VI-Semester Main & Backlog May-2025 Software Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:18:16.591294+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20VII-Semester%20Supple%20May-2025%20Automata%20Theory%20and%20Compiler%20Design.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) VII-Semester Supple May-2025 Automata Theory and Compiler Design.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|IT|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T17:18:29.674892+00:00"
     }
   }
 }
