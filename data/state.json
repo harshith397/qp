@@ -10989,6 +10989,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T12:06:19.500418+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FOURTH%20YEAR/CIVIL/VIII%20SEMESTER/MAY%202024/BE%20(Civil)%20VIII-Sem%20%20May-2024%20Advanced%20Reinforced%20Concrete%20Design.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FOURTH YEAR/CIVIL/VIII SEMESTER/MAY 2024/BE (Civil) VIII-Sem  May-2024 Advanced Reinforced Concrete Design.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VIII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VIII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:06:34.575662+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FOURTH%20YEAR/CIVIL/VIII%20SEMESTER/MAY%202024/BE%20(Civil)%20VIII-Sem%20%20May-2024-Ground%20Improvement%20Techniques%20(PE-VI).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FOURTH YEAR/CIVIL/VIII SEMESTER/MAY 2024/BE (Civil) VIII-Sem  May-2024-Ground Improvement Techniques (PE-VI).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VIII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VIII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:06:48.923999+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FOURTH%20YEAR/CIVIL/VIII%20SEMESTER/MAY%202024/BE%20(Civil)%20VIII-Sem%20%20May-2024-Soft%20Computing%20in%20Civil%20Engineering%20(PE-VI).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FOURTH YEAR/CIVIL/VIII SEMESTER/MAY 2024/BE (Civil) VIII-Sem  May-2024-Soft Computing in Civil Engineering (PE-VI).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VIII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VIII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:07:03.219149+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FOURTH%20YEAR/CSE/VIII%20SEMESTER/MAY%202024/BE%20(CSE)%20VIII-Sem%20%20May-2024%20Adhoc%20and%20Sensor%20Networks%20(PE-V).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FOURTH YEAR/CSE/VIII SEMESTER/MAY 2024/BE (CSE) VIII-Sem  May-2024 Adhoc and Sensor Networks (PE-V).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VIII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VIII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:07:17.282189+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FOURTH%20YEAR/CSE/VIII%20SEMESTER/MAY%202024/BE%20(CSE-AIML)%20VIII%20Sem%20%20May-2024-Advanced%20Databses%20(PE-VI).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FOURTH YEAR/CSE/VIII SEMESTER/MAY 2024/BE (CSE-AIML) VIII Sem  May-2024-Advanced Databses (PE-VI).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VIII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VIII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:07:31.552414+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FOURTH%20YEAR/CSE/VIII%20SEMESTER/MAY%202024/BE%20(CSE-AIML)%20VIII-Sem%20May-2024-Image%20Processing%20(PE-V).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FOURTH YEAR/CSE/VIII SEMESTER/MAY 2024/BE (CSE-AIML) VIII-Sem May-2024-Image Processing (PE-V).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VIII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VIII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:07:45.470685+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FOURTH%20YEAR/ECE/VII%20SEMESTER/MAY%202024/BE%20(ECE)%20VII-Sem%20Supply%20May%20June%202024-Digital%20%20Image%20and%20Video%20Proceesing%20(PE-III).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FOURTH YEAR/ECE/VII SEMESTER/MAY 2024/BE (ECE) VII-Sem Supply May June 2024-Digital  Image and Video Proceesing (PE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|ECE|VII|2024",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:07:59.701108+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FOURTH%20YEAR/ECE/VII%20SEMESTER/MAY%202024/BE%20(ECE)%20VII-Sem%20Supply%20May%20June%202024-FPGA%20Architectures%20and%20Applications%20(PE-III).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FOURTH YEAR/ECE/VII SEMESTER/MAY 2024/BE (ECE) VII-Sem Supply May June 2024-FPGA Architectures and Applications (PE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:08:13.903337+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FOURTH%20YEAR/ECE/VII%20SEMESTER/MAY%202024/BE%20(ECE)%20VII-Sem%20Supply%20May%20June%202024-Mobile%20Cellular%20Communication%20(PE-I).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FOURTH YEAR/ECE/VII SEMESTER/MAY 2024/BE (ECE) VII-Sem Supply May June 2024-Mobile Cellular Communication (PE-I).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:08:27.806581+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FOURTH%20YEAR/ECE/VII%20SEMESTER/MAY%202024/BE%20(ECE)-VII%20Sem%20Supply%20May%20June%202024-Biomedical%20Signal%20Processing%20(PE-IV).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FOURTH YEAR/ECE/VII SEMESTER/MAY 2024/BE (ECE)-VII Sem Supply May June 2024-Biomedical Signal Processing (PE-IV).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:08:41.729608+00:00"
     }
   }
 }
