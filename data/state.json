@@ -15865,6 +15865,164 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T13:17:27.453077+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/CIVIL/VI%20SEMESTER/JUNE%202024/BE%20(Civil)%20VI-Sem%20%20June-2024-Soil%20Mechanics.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/CIVIL/VI SEMESTER/JUNE 2024/BE (Civil) VI-Sem  June-2024-Soil Mechanics.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:17:42.245251+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/CIVIL/VI%20SEMESTER/JUNE%202024/BE%20(Civil)%20VI-Sem%20June-2024-Construction%20Management%20and%20Administration.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/CIVIL/VI SEMESTER/JUNE 2024/BE (Civil) VI-Sem June-2024-Construction Management and Administration.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:17:55.936244+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/CSE/V%20SEMESTER/JULY%202024/BE%20V-Sem%20Supply%20June%20July%202024-Automata,%20Languages%20and%20Computation%20(CSE%20&%20AIML).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/CSE/V SEMESTER/JULY 2024/BE V-Sem Supply June July 2024-Automata, Languages and Computation (CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:18:09.858397+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/CSE/V%20SEMESTER/JULY%202024/BE%20V-Sem%20Supply%20June%20July%202024-Computer%20Networks%20(Common%20to%20CSE%20&%20AIML).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/CSE/V SEMESTER/JULY 2024/BE V-Sem Supply June July 2024-Computer Networks (Common to CSE & AIML).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE,AIML,V|UNIDENTIFIED",
+      "path_result": null,
+      "reasons": [
+        "parse_error(Expected 4 fields, got 3 ('BE|CSE,AIML,V|UNIDENTIFIED'))"
+      ],
+      "updated_at": "2026-12-27T13:18:23.605337+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/CSE/V%20SEMESTER/JULY%202024/BE%20V-Sem%20Supply%20June%20July%202024-Full%20Stack%20Web%20Development%20(CSE%20&%20AIML).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/CSE/V SEMESTER/JULY 2024/BE V-Sem Supply June July 2024-Full Stack Web Development (CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:18:37.361422+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/CSE/V%20SEMESTER/JULY%202024/BE-V-Sem%20Supply%20June%20July%202024-Artificial%20Intelligence%20(CSE%20&%20AIML).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/CSE/V SEMESTER/JULY 2024/BE-V-Sem Supply June July 2024-Artificial Intelligence (CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|CSE,AIML|V|2024",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:18:51.127749+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/CSE/VI%20SEMESTER/JUNE%202024/BE%20(CSE)%20VI-Sem%20June-2024-Complier%20Construction.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/CSE/VI SEMESTER/JUNE 2024/BE (CSE) VI-Sem June-2024-Complier Construction.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:19:04.424222+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/CSE/VI%20SEMESTER/JUNE%202024/BE%20(CSE-AIML)%20VI-Sem%20June%202024-Image%20Processing.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/CSE/VI SEMESTER/JUNE 2024/BE (CSE-AIML) VI-Sem June 2024-Image Processing.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:19:17.847147+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/CSE/VI%20SEMESTER/JUNE%202024/BE%20(CSE-AIML)%20VI-Sem%20June-2024%20Deep%20Learning.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/CSE/VI SEMESTER/JUNE 2024/BE (CSE-AIML) VI-Sem June-2024 Deep Learning.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:19:31.513822+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/CSE/VI%20SEMESTER/JUNE%202024/BE%20(CSE-AIML)%20VI-Sem%20June-2024-Image%20Processing.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/CSE/VI SEMESTER/JUNE 2024/BE (CSE-AIML) VI-Sem June-2024-Image Processing.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:19:45.035761+00:00"
     }
   }
 }
