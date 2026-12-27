@@ -3465,6 +3465,169 @@
         "missing_year"
       ],
       "updated_at": "2026-12-27T10:18:21.058669+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/III%20SEMESTER/AUGUST%202023/Network%20Analysis%20and%20Transmission%20Lines,%20ECE,%20III%20Sem,%20supply,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/III SEMESTER/AUGUST 2023/Network Analysis and Transmission Lines, ECE, III Sem, supply, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:18:36.398610+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/III%20SEMESTER/AUGUST%202023/Non-Conventional%20Energy%20Sources,%20III%20Sem,%20Supply,%20Aug%202023,%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/III SEMESTER/AUGUST 2023/Non-Conventional Energy Sources, III Sem, Supply, Aug 2023, ECE.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year",
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T10:18:50.211306+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/III%20SEMESTER/AUGUST%202023/Principles%20of%20Communication%20Engineering,%20III%20Sem,%20Supply,%20Aug%202023,%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/III SEMESTER/AUGUST 2023/Principles of Communication Engineering, III Sem, Supply, Aug 2023, ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:19:04.027968+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/IV%20SEMESTER/AUGUST%202023/Computer%20Organization%20&%20Architecture,%20ECE,%20IV%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/IV SEMESTER/AUGUST 2023/Computer Organization & Architecture, ECE, IV Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:19:17.695009+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/IV%20SEMESTER/AUGUST%202023/Data%20Structures,%20ECE,%20IV%20Sem,%20July%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/IV SEMESTER/AUGUST 2023/Data Structures, ECE, IV Sem, July 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:19:31.527936+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/IV%20SEMESTER/AUGUST%202023/Digital%20System%20Design,%20ECE,%20IV%20Sem,%20Aug%202023%20Supply.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/IV SEMESTER/AUGUST 2023/Digital System Design, ECE, IV Sem, Aug 2023 Supply.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:19:45.434180+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/IV%20SEMESTER/AUGUST%202023/Digital%20System%20Design,%20ECE,%20IV%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/IV SEMESTER/AUGUST 2023/Digital System Design, ECE, IV Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:19:59.250987+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/IV%20SEMESTER/AUGUST%202023/Electric%20Circuits,%20ECE,%20IV%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/IV SEMESTER/AUGUST 2023/Electric Circuits, ECE, IV Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:20:13.178358+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/IV%20SEMESTER/AUGUST%202023/Electromagnetic%20Field%20Theory,%20ECE,%20IV%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/IV SEMESTER/AUGUST 2023/Electromagnetic Field Theory, ECE, IV Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:20:27.254235+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/IV%20SEMESTER/AUGUST%202023/Electromagnetic%20Filed%20Theory,%20ECE,%20IV%20Sem,%20July%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/IV SEMESTER/AUGUST 2023/Electromagnetic Filed Theory, ECE, IV Sem, July 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:20:41.167213+00:00"
     }
   }
 }
