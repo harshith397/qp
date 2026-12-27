@@ -1844,6 +1844,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T09:54:52.472990+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/MECH/II%20SEMESTER/AUGUST%202023/Engineering%20Mechanics,%20Mech,%20II%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/MECH/II SEMESTER/AUGUST 2023/Engineering Mechanics, Mech, II Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|I|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "I",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:55:08.507110+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/MECH/II%20SEMESTER/AUGUST%202023/Engineering%20Physics,%20II%20Sem,%20Main,%20Aug%202023,%20Mech.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/MECH/II SEMESTER/AUGUST 2023/Engineering Physics, II Sem, Main, Aug 2023, Mech.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|I|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "I",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:55:22.574814+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/MECH/II%20SEMESTER/AUGUST%202023/Engineering%20Physics,%20II%20Sem,%20Supply,%20Sept%202023%20Supply,%20Mech.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/MECH/II SEMESTER/AUGUST 2023/Engineering Physics, II Sem, Supply, Sept 2023 Supply, Mech.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|I|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "I",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:55:36.563550+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/MECH/II%20SEMESTER/AUGUST%202023/Thermodynamics,%20Mech,%20II%20Sem,%20Main%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/MECH/II SEMESTER/AUGUST 2023/Thermodynamics, Mech, II Sem, Main Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:55:50.609955+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/MECH/II%20SEMESTER/AUGUST%202023/Thermodynamics,%20Mech,%20II%20Sem,%20Main,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/MECH/II SEMESTER/AUGUST 2023/Thermodynamics, Mech, II Sem, Main, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:56:04.784417+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/MECH/II%20SEMESTER/AUGUST%202023/Thermodynamics,%20Mech,%20II%20Sem,%20Sept%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/MECH/II SEMESTER/AUGUST 2023/Thermodynamics, Mech, II Sem, Sept 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:56:19.340710+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/CIVIL/VII%20SEMESTER/JUNE%202023/Water%20Resource%20Engineering,%20Civil,%20June%202023,%20VII%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/CIVIL/VII SEMESTER/JUNE 2023/Water Resource Engineering, Civil, June 2023, VII Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:56:33.915145+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/CIVIL/VIII%20SEMESTER/JUNE%202023/Advanced%20Reinforced%20Concrete%20Design,%20June%202023,%20VIII%20Sem,%20Civil.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/CIVIL/VIII SEMESTER/JUNE 2023/Advanced Reinforced Concrete Design, June 2023, VIII Sem, Civil.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:56:48.379873+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/CIVIL/VIII%20SEMESTER/JUNE%202023/Advanced%20Transportation%20Engineering,%20Civil,%20June%202023,%20VIII%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/CIVIL/VIII SEMESTER/JUNE 2023/Advanced Transportation Engineering, Civil, June 2023, VIII Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:57:02.739748+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/CIVIL/VIII%20SEMESTER/JUNE%202023/Construction%20Management%20and%20Administration,%20June%202023,%20Civil,%20VIII%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/CIVIL/VIII SEMESTER/JUNE 2023/Construction Management and Administration, June 2023, Civil, VIII Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:57:17.074023+00:00"
     }
   }
 }
