@@ -9994,6 +9994,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T11:51:51.817762+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/DECEMBER%202024/B.E.%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Introduction%20to%20Robotics%20(OE-III).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/DECEMBER 2024/B.E. V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Introduction to Robotics (OE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:52:06.981380+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/DECEMBER%202024/B.E.%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Signal%20Engineering%20(OE-III).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/DECEMBER 2024/B.E. V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Signal Engineering (OE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:52:20.430624+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/DECEMBER%202024/B.E.%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Spatial%20Information%20Technology%20(OE-III)-1.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/DECEMBER 2024/B.E. V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Spatial Information Technology (OE-III)-1.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:52:34.146298+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/DECEMBER%202024/B.E.%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Spatial%20Information%20Technology%20(OE-III).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/DECEMBER 2024/B.E. V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Spatial Information Technology (OE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:52:48.115978+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/DECEMBER%202024/B.E.%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Transform%20Techniques%20(OE-III)-1.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/DECEMBER 2024/B.E. V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Transform Techniques (OE-III)-1.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:53:01.822455+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/DECEMBER%202024/B.E.%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Transform%20Techniques%20(OE-III).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/DECEMBER 2024/B.E. V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Transform Techniques (OE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:53:15.747656+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/DECEMBER%202024/B.E.%20V-Semester%20Main%20Backlog%20Examinations,%20Dec%202024%20Jan-2025.%20Modeling%20and%20Simulation%20of%20Basic%20Photovoltaic%20Systems%20(O.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/DECEMBER 2024/B.E. V-Semester Main Backlog Examinations, Dec 2024 Jan-2025. Modeling and Simulation of Basic Photovoltaic Systems (O.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:53:29.883417+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/DECEMBER%202024/B.E.%20V-Semester%20Main%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Modeling%20and%20Simulation%20of%20Basic%20Photovoltaic%20Systems.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/DECEMBER 2024/B.E. V-Semester Main Backlog Examinations, Dec.-2024 Jan-2025. Modeling and Simulation of Basic Photovoltaic Systems.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:53:43.671885+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/DECEMBER%202024/B.E.%20V-Semester%20Main%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Skill%20Development%20Course-V%20Communication%20Skills-IT%20-%20(C.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/DECEMBER 2024/B.E. V-Semester Main Backlog Examinations, Dec.-2024 Jan-2025. Skill Development Course-V Communication Skills-IT - (C.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:53:57.881676+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/DECEMBER%202024/B.E.%20V-Semester%20MainBacklog%20Examinations,%20Dec.-2024%20Jan-2025.%20Skill%20Development%20Course-V%20Communication%20Skills-IT%20-%20(C.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/DECEMBER 2024/B.E. V-Semester MainBacklog Examinations, Dec.-2024 Jan-2025. Skill Development Course-V Communication Skills-IT - (C.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:54:12.496073+00:00"
     }
   }
 }
