@@ -10649,6 +10649,181 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T12:01:28.541044+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem,%20June-2024%20Differential%20Equations%20and%20Linear%20Algebra%20(CSE,%20AIML%20&%20IT).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem, June-2024 Differential Equations and Linear Algebra (CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML,IT|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:01:44.645604+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem,%20June-2024%20Differential%20Equations%20and%20Vector%20Calculus%20(Civil,%20EEE,%20ECE%20&%20Mech.).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem, June-2024 Differential Equations and Vector Calculus (Civil, EEE, ECE & Mech.).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL,EEE,ECE,MECH|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "EEE",
+          "ECE",
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:01:59.597907+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem,%20June-2024%20Engineering%20Mathematics-II%20(All%20branches).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem, June-2024 Engineering Mathematics-II (All branches).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:02:13.390833+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem,%20June-2024%20Engineering%20Mechanics%20(Civil,%20Mech,%20EEE).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem, June-2024 Engineering Mechanics (Civil, Mech, EEE).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH,CIVIL,EEE|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH",
+          "CIVIL",
+          "EEE"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:02:28.149691+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem,%20June-2024%20Engineering%20Physics%20(R22,23)%20Mech.%20Engg.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem, June-2024 Engineering Physics (R22,23) Mech. Engg.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:02:42.144659+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem,%20June-2024%20English%20Language%20and%20Communication%20(Civil,%20CSE,%20AIML,%20EEE%20&%20Mech).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem, June-2024 English Language and Communication (Civil, CSE, AIML, EEE & Mech).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL,CSE,AIML,EEE,MECH|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "CSE",
+          "AIML",
+          "EEE",
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:02:57.280713+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem,%20June-2024%20Environmental%20Science%20(CSE,%20AIML%20&%20IT,%20EEE%20&%20Mech).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem, June-2024 Environmental Science (CSE, AIML & IT, EEE & Mech).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:03:11.124545+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem,%20June-2024%20Human%20Values%20&%20Professional%20Ethics-I%20(EEE%20&%20IT).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem, June-2024 Human Values & Professional Ethics-I (EEE & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|HUMANVALUES|I|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "HUMANVALUES"
+        ],
+        "semester": "I",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:03:25.516684+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem,%20June-2024%20Introduction%20to%20Entrepreneurship%20(%20Civil,%20ECE%20&%20Mech).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem, June-2024 Introduction to Entrepreneurship ( Civil, ECE & Mech).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL,ECE,MECH|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "ECE",
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:03:40.521484+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem,%20June-2024-Material%20Chemistry%20(CSE,%20AIML%20&%20IT).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem, June-2024-Material Chemistry (CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML,IT|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:03:55.450867+00:00"
     }
   }
 }
