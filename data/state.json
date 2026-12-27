@@ -4760,6 +4760,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T10:36:51.918723+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/AIML/VI%20SEMESTER/JULY%202023/Deep%20Learning,%20AIML,%20VI%20Sem,%20July%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/AIML/VI SEMESTER/JULY 2023/Deep Learning, AIML, VI Sem, July 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:37:06.534549+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/CIVIL/V%20SEMESTER/JUNE%202023/Construction%20Management%20and%20Administration,%20June%202023,%20V%20Sem,%20Civil.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/CIVIL/V SEMESTER/JUNE 2023/Construction Management and Administration, June 2023, V Sem, Civil.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:37:20.138944+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/CIVIL/V%20SEMESTER/JUNE%202023/Environmental%20Engineering,%20Civil,%20June%202023,%20V%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/CIVIL/V SEMESTER/JUNE 2023/Environmental Engineering, Civil, June 2023, V Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:37:33.536411+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/CIVIL/V%20SEMESTER/JUNE%202023/Hydraulics%20and%20Hydraulic%20Machinery,%20June%202023,%20Civil,%20V%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/CIVIL/V SEMESTER/JUNE 2023/Hydraulics and Hydraulic Machinery, June 2023, Civil, V Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:37:46.964583+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/CIVIL/V%20SEMESTER/JUNE%202023/Reinforced%20Concrete%20Design,%20Civil,%20June%202023,%20V%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/CIVIL/V SEMESTER/JUNE 2023/Reinforced Concrete Design, Civil, June 2023, V Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:38:00.557459+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/CIVIL/VI%20SEMESTER/JULY%202023/Advanced%20Structural%20Analysis,%20Civil,%20July%202023,%20VI%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/CIVIL/VI SEMESTER/JULY 2023/Advanced Structural Analysis, Civil, July 2023, VI Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:38:14.237562+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/CIVIL/VI%20SEMESTER/JULY%202023/Design%20of%20Concrete%20Structures,%20Civil,%20June%202023,%20VI%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/CIVIL/VI SEMESTER/JULY 2023/Design of Concrete Structures, Civil, June 2023, VI Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:38:27.786495+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/CIVIL/VI%20SEMESTER/JULY%202023/Design%20of%20Steel%20Structures,%20Civil,%20VI%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/CIVIL/VI SEMESTER/JULY 2023/Design of Steel Structures, Civil, VI Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:38:41.415189+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/CIVIL/VI%20SEMESTER/JULY%202023/Fundamentals%20of%20Machine%20Learning,%20Civil,%20June%202023,%20VI%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/CIVIL/VI SEMESTER/JULY 2023/Fundamentals of Machine Learning, Civil, June 2023, VI Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:38:55.316925+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/CIVIL/VI%20SEMESTER/JULY%202023/Highway%20Engineering,%20June%202023,%20VI%20Sem,%20Civil.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/CIVIL/VI SEMESTER/JULY 2023/Highway Engineering, June 2023, VI Sem, Civil.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:39:09.229021+00:00"
     }
   }
 }
