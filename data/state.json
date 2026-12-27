@@ -5560,6 +5560,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T10:48:14.924037+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/EEE/VI%20SEMESTER/JULY%202023/Power%20Electronics,%20EEE,%20VI%20Sem,%20July%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/EEE/VI SEMESTER/JULY 2023/Power Electronics, EEE, VI Sem, July 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:48:29.829559+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/EEE/VI%20SEMESTER/JULY%202023/Power%20Electronics,%20EEE,%20VI%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/EEE/VI SEMESTER/JULY 2023/Power Electronics, EEE, VI Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:48:43.326522+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/EEE/VI%20SEMESTER/JULY%202023/Power%20Systems-II,%20June%202023,%20VI%20Sem,%20EEE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/EEE/VI SEMESTER/JULY 2023/Power Systems-II, June 2023, VI Sem, EEE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:48:56.943875+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/EEE/VI%20SEMESTER/JULY%202023/Signals%20&%20Systems,%20EEE,%20June%202023,%20VI%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/EEE/VI SEMESTER/JULY 2023/Signals & Systems, EEE, June 2023, VI Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:49:10.446014+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/V%20SEMESTER/JUNE%202023/Automata%20Languages%20and%20Computation,%20I%20T,%20June%202023,%20V%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/V SEMESTER/JUNE 2023/Automata Languages and Computation, I T, June 2023, V Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:49:24.084164+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/V%20SEMESTER/JUNE%202023/Digital%20Thinking,%20V%20Sem,%20June%202023,%20I%20T.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/V SEMESTER/JUNE 2023/Digital Thinking, V Sem, June 2023, I T.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:49:37.670523+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/V%20SEMESTER/JUNE%202023/Microprocessors%20and%20Interfacing,%20I%20T,%20V%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/V SEMESTER/JUNE 2023/Microprocessors and Interfacing, I T, V Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:49:51.136981+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/V%20SEMESTER/JUNE%202023/Operating%20Systems,%20I%20T%20,%20V%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/V SEMESTER/JUNE 2023/Operating Systems, I T , V Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:50:04.721684+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/V%20SEMESTER/JUNE%202023/Principles%20of%20Data%20strcuctures,%20V%20Sem,%20June%202023,%20I%20T.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/V SEMESTER/JUNE 2023/Principles of Data strcuctures, V Sem, June 2023, I T.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:50:18.478287+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/VI%20SEMESTER/JULY%202023/Autonomous%20Navigation%20Systems,%20IT,%20June%202023,%20VI%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/VI SEMESTER/JULY 2023/Autonomous Navigation Systems, IT, June 2023, VI Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:50:32.325787+00:00"
     }
   }
 }
