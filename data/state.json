@@ -6728,6 +6728,168 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T11:04:51.131757+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FIRST%20YEAR/EEE/I%20SEMESTER/February%202024/Circuit%20Theory%20%20B.E.%20(E.E.E.)%20I-Semester%20Main%20&%20Backlog,%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FIRST YEAR/EEE/I SEMESTER/February 2024/Circuit Theory  B.E. (E.E.E.) I-Semester Main & Backlog, Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|I|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "I",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:05:06.020843+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FIRST%20YEAR/EEE/I%20SEMESTER/February%202024/Engineering%20Chemistry%20%20B.E.%20I-Sem,%20EEE%20%20%20Jan.Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FIRST YEAR/EEE/I SEMESTER/February 2024/Engineering Chemistry  B.E. I-Sem, EEE   Jan.Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|I|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "I",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:05:19.805382+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FIRST%20YEAR/EEE/I%20SEMESTER/February%202024/Introduction%20to%20Entrepreneurship%20%20%20B.E.%20I-Sem%20Main%20Feb.-2024,%20EEE.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FIRST YEAR/EEE/I SEMESTER/February 2024/Introduction to Entrepreneurship   B.E. I-Sem Main Feb.-2024, EEE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|I|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "I",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:05:33.644380+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FIRST%20YEAR/EEE/I%20SEMESTER/February%202024/Programming%20and%20Problem%20Solving%20for%20EEE%20%20B.E.%20I-Sem%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FIRST YEAR/EEE/I SEMESTER/February 2024/Programming and Problem Solving for EEE  B.E. I-Sem Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|I|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "I",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:05:47.366489+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FIRST%20YEAR/I%20T/I%20SEMESTER/February%202024/Basic%20Electrical%20Engineering%20%20B.E.%20I-Sem,%20IT,%20%20Jan%20%20&%20Feb%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FIRST YEAR/I T/I SEMESTER/February 2024/Basic Electrical Engineering  B.E. I-Sem, IT,  Jan  & Feb 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|I|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "I",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:06:01.713325+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FIRST%20YEAR/I%20T/I%20SEMESTER/February%202024/Basic%20Engineering%20Drawing%20%20B.E.%20I%20%20Sem,%20IT,%20%20Jan%20&%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FIRST YEAR/I T/I SEMESTER/February 2024/Basic Engineering Drawing  B.E. I  Sem, IT,  Jan & Feb.-2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ALL|I|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "I",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T11:06:15.628354+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FIRST%20YEAR/I%20T/I%20SEMESTER/February%202024/Python%20Programming%20for%20%20IT%20%20%20B.E.%20I-Sem%20Main%20Exams%20%20Jan.Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FIRST YEAR/I T/I SEMESTER/February 2024/Python Programming for  IT   B.E. I-Sem Main Exams  Jan.Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|I|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "I",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:06:29.754435+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/AIML/VII%20SEMESTER/February%202024/Cyber%20Security,%20AIML,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/AIML/VII SEMESTER/February 2024/Cyber Security, AIML, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:06:43.800283+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/AIML/VII%20SEMESTER/February%202024/Natural%20Language%20Processing,%20AIML,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/AIML/VII SEMESTER/February 2024/Natural Language Processing, AIML, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:06:57.813085+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/AIML/VII%20SEMESTER/February%202024/Unmanned%20Aeral%20Vehicles,%20AIML,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/AIML/VII SEMESTER/February 2024/Unmanned Aeral Vehicles, AIML, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:07:11.962846+00:00"
     }
   }
 }
