@@ -6202,6 +6202,196 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T10:57:33.509004+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/MECH/VI%20SEMESTER/JULY%202023/Machine%20Design,%20VI%20Sem,%20Mech,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/MECH/VI SEMESTER/JULY 2023/Machine Design, VI Sem, Mech, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:57:49.635400+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/MECH/VI%20SEMESTER/JULY%202023/Metrology%20&%20Instrumentation,%20VI%20Sem,%20June%202023,%20Mech.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/MECH/VI SEMESTER/JULY 2023/Metrology & Instrumentation, VI Sem, June 2023, Mech.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:58:04.303983+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/MECH/VI%20SEMESTER/JULY%202023/Mettal%20Cutting%20and%20machine%20Tools,%20Mech,%20June%202023,%20VI%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/MECH/VI SEMESTER/JULY 2023/Mettal Cutting and machine Tools, Mech, June 2023, VI Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:58:18.938224+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/MECH/VI%20SEMESTER/JULY%202023/Opearations%20Research,%20Mech,%20June%202023,%20VI%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/MECH/VI SEMESTER/JULY 2023/Opearations Research, Mech, June 2023, VI Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:58:33.428574+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers1-29092023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers1-29092023.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "UNIDENTIFIED|ALL|UNIDENTIFIED|UNIDENTIFIED",
+      "path_result": {
+        "programme": "UNIDENTIFIED",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_programme",
+        "missing_semester",
+        "missing_year",
+        "library_bundle_pdf"
+      ],
+      "updated_at": "2026-12-27T10:58:47.514441+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers10-29092023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers10-29092023.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "UNIDENTIFIED|ALL|UNIDENTIFIED|UNIDENTIFIED",
+      "path_result": {
+        "programme": "UNIDENTIFIED",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_programme",
+        "missing_semester",
+        "missing_year",
+        "library_bundle_pdf"
+      ],
+      "updated_at": "2026-12-27T10:59:01.675788+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers2-29092023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers2-29092023.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "UNIDENTIFIED|ALL|UNIDENTIFIED|UNIDENTIFIED",
+      "path_result": {
+        "programme": "UNIDENTIFIED",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_programme",
+        "missing_semester",
+        "missing_year",
+        "library_bundle_pdf"
+      ],
+      "updated_at": "2026-12-27T10:59:16.546560+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers3-29092023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers3-29092023.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "UNIDENTIFIED|ALL|UNIDENTIFIED|UNIDENTIFIED",
+      "path_result": {
+        "programme": "UNIDENTIFIED",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_programme",
+        "missing_semester",
+        "missing_year",
+        "library_bundle_pdf"
+      ],
+      "updated_at": "2026-12-27T10:59:30.761914+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers4-29092023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers4-29092023.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "UNIDENTIFIED|ALL|UNIDENTIFIED|UNIDENTIFIED",
+      "path_result": {
+        "programme": "UNIDENTIFIED",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_programme",
+        "missing_semester",
+        "missing_year",
+        "library_bundle_pdf"
+      ],
+      "updated_at": "2026-12-27T10:59:44.819978+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "UNIDENTIFIED|ALL|UNIDENTIFIED|UNIDENTIFIED",
+      "path_result": {
+        "programme": "UNIDENTIFIED",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_programme",
+        "missing_semester",
+        "missing_year",
+        "library_bundle_pdf"
+      ],
+      "updated_at": "2026-12-27T10:59:58.972804+00:00"
     }
   }
 }
