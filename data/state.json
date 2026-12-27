@@ -12931,6 +12931,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T12:34:13.282039+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/ECE/VI%20SEMESTER/JUNE%202024/BE%20VI-Sem%20June%202024-Introduction%20to%20Nano%20Technology%20(OE-IV)%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/ECE/VI SEMESTER/JUNE 2024/BE VI-Sem June 2024-Introduction to Nano Technology (OE-IV) ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:34:28.833977+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/ECE/VI%20SEMESTER/JUNE%202024/BE-VI%20Sem%20June%202024-Automatic%20Train%20Protection%20System-Kavach%20(OE-IV)%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/ECE/VI SEMESTER/JUNE 2024/BE-VI Sem June 2024-Automatic Train Protection System-Kavach (OE-IV) ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:34:43.252764+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/EEE/V%20SEMESTER/JULY%202024/BE%20(EEE)%20V-Sem%20Supply%20%20June%20July%202024%20AC%20Machines.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/EEE/V SEMESTER/JULY 2024/BE (EEE) V-Sem Supply  June July 2024 AC Machines.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|EEE|V|2024",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:34:57.584066+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/EEE/V%20SEMESTER/JULY%202024/BE%20(EEE)%20V-Sem%20Supply%20June%20July%202024-Control%20Systems.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/EEE/V SEMESTER/JULY 2024/BE (EEE) V-Sem Supply June July 2024-Control Systems.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:35:12.250343+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/EEE/V%20SEMESTER/JULY%202024/BE%20(EEE)%20V-Sem%20Supply%20June%20July%202024-Microprocessors%20and%20Microcontroller%20Applications.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/EEE/V SEMESTER/JULY 2024/BE (EEE) V-Sem Supply June July 2024-Microprocessors and Microcontroller Applications.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:35:27.022846+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/EEE/V%20SEMESTER/JULY%202024/BE%20V-Sem-Supply%20June%20July%202024-Integral%20Transform%20(OE-III)%20EEE.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/EEE/V SEMESTER/JULY 2024/BE V-Sem-Supply June July 2024-Integral Transform (OE-III) EEE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:35:41.556925+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/EEE/VI%20SEMESTER/JUNE%202024/BE%20(EEE)%20VI-Sem%20%20June-2024-Microprocessor%20&%20Microcontroller%20Applications.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/EEE/VI SEMESTER/JUNE 2024/BE (EEE) VI-Sem  June-2024-Microprocessor & Microcontroller Applications.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:35:55.896907+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/EEE/VI%20SEMESTER/JUNE%202024/BE%20(EEE)%20VI-Sem%20June%202024-Microprocessor%20&%20Microcontrollers%20Applications.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/EEE/VI SEMESTER/JUNE 2024/BE (EEE) VI-Sem June 2024-Microprocessor & Microcontrollers Applications.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:36:10.463841+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/EEE/VI%20SEMESTER/JUNE%202024/BE%20(EEE)%20VI-Sem%20June%202024-Power%20Electronics.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/EEE/VI SEMESTER/JUNE 2024/BE (EEE) VI-Sem June 2024-Power Electronics.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:36:24.851133+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/EEE/VI%20SEMESTER/JUNE%202024/BE%20(EEE)%20VI-Sem%20June-2024%20Power%20Systems-II.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/EEE/VI SEMESTER/JUNE 2024/BE (EEE) VI-Sem June-2024 Power Systems-II.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:36:39.046765+00:00"
     }
   }
 }
