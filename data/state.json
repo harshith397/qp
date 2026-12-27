@@ -3297,6 +3297,174 @@
         "sem_year_mismatch(II_Year_vs_VI)"
       ],
       "updated_at": "2026-12-27T10:16:00.746609+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CSE/III%20SEMESTER/AUGUST%202023/Microprocessors,%20Microcontrollers%20&%20Interfacing,%20CSE,%20III%20Sem,%20Supply,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CSE/III SEMESTER/AUGUST 2023/Microprocessors, Microcontrollers & Interfacing, CSE, III Sem, Supply, Aug 2023.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|IV|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T10:16:15.824605+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CSE/IV%20SEMESTER/AUGUST%202023/Database%20Management%20Systems,%20Aug%202023,%20CSE,%20IV%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CSE/IV SEMESTER/AUGUST 2023/Database Management Systems, Aug 2023, CSE, IV Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:16:29.654238+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CSE/IV%20SEMESTER/AUGUST%202023/Database%20Management%20Systems,%20CSE,%20IV%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CSE/IV SEMESTER/AUGUST 2023/Database Management Systems, CSE, IV Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:16:43.591522+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CSE/IV%20SEMESTER/AUGUST%202023/Design%20and%20Analysis%20of%20Algorithms,%20CSE,%20IV%20Sem,%20Supply%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CSE/IV SEMESTER/AUGUST 2023/Design and Analysis of Algorithms, CSE, IV Sem, Supply Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:16:57.653266+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CSE/IV%20SEMESTER/AUGUST%202023/Operating%20Systems,%20CSE,%20IV%20Sem,%20July%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CSE/IV SEMESTER/AUGUST 2023/Operating Systems, CSE, IV Sem, July 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:17:11.707203+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CSE/IV%20SEMESTER/AUGUST%202023/Technical%20Writing%20and%20Professional%20Presentations,%20IV%20Sem,%20July%202023,%20CSE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CSE/IV SEMESTER/AUGUST 2023/Technical Writing and Professional Presentations, IV Sem, July 2023, CSE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:17:25.947923+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CSE/IV%20SEMESTER/AUGUST%202023/Transform%20Techniques,%20Probability%20&%20Statistics,%20IV%20Sem,%20CSE,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CSE/IV SEMESTER/AUGUST 2023/Transform Techniques, Probability & Statistics, IV Sem, CSE, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:17:40.055291+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/III%20SEMESTER/AUGUST%202023/Complex%20Variables,%20III%20Sem,%20Supply,%20Aug%202023%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/III SEMESTER/AUGUST 2023/Complex Variables, III Sem, Supply, Aug 2023 ECE.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T10:17:53.729724+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/III%20SEMESTER/AUGUST%202023/Electronic%20Devices,%20III%20Sem,%20Supply%20Aug%202023,%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/III SEMESTER/AUGUST 2023/Electronic Devices, III Sem, Supply Aug 2023, ECE.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|IV|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T10:18:07.540382+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/III%20SEMESTER/AUGUST%202023/Electronic%20Devices,%20III%20Sem,%20Supply,%20Aug%202023,%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/III SEMESTER/AUGUST 2023/Electronic Devices, III Sem, Supply, Aug 2023, ECE.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|IV|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T10:18:21.058669+00:00"
     }
   }
 }
