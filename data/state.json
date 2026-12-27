@@ -21482,6 +21482,174 @@
         "missing_year"
       ],
       "updated_at": "2026-12-27T17:04:59.072185+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20I-Semester%20Supply,%20July.-2025.Circuit%20Theory.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) I-Semester Supply, July.-2025.Circuit Theory.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|EEE|I|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "I",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T17:05:13.325365+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20II-Semester%20Backlog%20Exams,%20JuneJuly-2025%20Power%20Systems-I.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) II-Semester Backlog Exams, JuneJuly-2025 Power Systems-I.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:05:26.406689+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20II-Semester%20Main%20&%20Backlog%20July-2025%20Electric%20Network%20Analysis.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) II-Semester Main & Backlog July-2025 Electric Network Analysis.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:05:39.518462+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20III-Semester%20Supply,%20June%20July-2025.Electronics%20Engineering-I.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) III-Semester Supply, June July-2025.Electronics Engineering-I.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|EEE|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T17:05:52.456320+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20IT%20I-Semester%20Supply,%20JuneJuly-2025.%20Electronics%20Engineering-I.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) IT I-Semester Supply, JuneJuly-2025. Electronics Engineering-I.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|EEE|I|UNIDENTIFIED",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "I",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T17:06:05.398168+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20Analog%20Electronic%20Circuits%20July-2025.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) IV-Semester Advanced Supplementary Examinations, Analog Electronic Circuits July-2025.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:06:18.412286+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2025%20Data%20Structures%20using%20C.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) IV-Semester Advanced Supplementary Examinations, July-2025 Data Structures using C.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:06:31.440978+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20IV-Semester%20Advanced%20Supply,%20July-2025%20Electronics%20Engineering-II.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) IV-Semester Advanced Supply, July-2025 Electronics Engineering-II.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|EEE|IV|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T17:06:44.243000+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20IV-Semester%20Backlog%20Exams,%20MayJune-2025%20Power%20System-II.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) IV-Semester Backlog Exams, MayJune-2025 Power System-II.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:06:57.436722+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Analog%20Electronic%20Circuits.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) IV-Semester Main & Backlog Exams, May June-2025 Analog Electronic Circuits.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:07:10.814208+00:00"
     }
   }
 }
