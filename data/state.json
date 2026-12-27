@@ -18993,6 +18993,168 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T14:04:04.354321+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(IT.)%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Operating%20Systems.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (IT.) V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Operating Systems.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|IT|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T14:04:20.965837+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(IT.)%20VII-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Distributed%20Systems%20and%20Cloud%20Computing-1.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (IT.) VII-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Distributed Systems and Cloud Computing-1.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T14:04:36.187338+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(IT.)%20VII-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Distributed%20Systems%20and%20Cloud%20Computing.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (IT.) VII-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Distributed Systems and Cloud Computing.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T14:04:51.923350+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(IT.)%20VII-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Software%20Testing%20(PE-I)-1.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (IT.) VII-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Software Testing (PE-I)-1.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T14:05:07.255092+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(IT.)%20VII-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Software%20Testing%20(PE-I).pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (IT.) VII-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Software Testing (PE-I).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T14:05:22.965945+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(LT.)%20VII-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Data%20Mining%20(PE-I).pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (LT.) VII-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Data Mining (PE-I).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T14:05:38.511167+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(Mech.%20Engg.)%20III-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Materials%20Engineering.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (Mech. Engg.) III-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Materials Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T14:05:53.462221+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(Mech.%20Engg.)%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Design%20of%20Machine%20Elements-1.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (Mech. Engg.) V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Design of Machine Elements-1.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|MECH|V|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T14:06:08.957286+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(Mech.%20Engg.)%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Design%20of%20Machine%20Elements.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (Mech. Engg.) V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Design of Machine Elements.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|MECH|V|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T14:06:24.042058+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(Mech.%20Engg.)%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Manufacturing%20Processes.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (Mech. Engg.) V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Manufacturing Processes.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T14:06:39.153806+00:00"
     }
   }
 }
