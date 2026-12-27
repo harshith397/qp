@@ -71,10 +71,17 @@ jobs:
           st = json.loads(pathlib.Path("data/state.json").read_text()).get("items", {}) if pathlib.Path("data/state.json").exists() else {}
           pending = sum(1 for v in st.values() if v.get("status") in ("needs_vision", "vision_in_progress"))
           pages_done = sum(len((v.get("vision") or {}).get("pages") or {}) for v in st.values())
+          failed = sum(1 for v in st.values() if v.get("status") == "failed")
+          unid_pages = sum(
+              sum(1 for p in ((v.get("vision") or {}).get("pages") or {}).values() if p.get("kind") in ("UNIDENTIFIED", "PARSE_ERROR"))
+              for v in st.values() if v.get("status") == "vision_done"
+          )
           print(f"pending={pending}")
           print(f"pages_done={pages_done}")
+          print(f"failed={failed}")
+          print(f"unid_pages={unid_pages}")
           PY
-          tail -n 2 "$GITHUB_OUTPUT"
+          tail -n 4 "$GITHUB_OUTPUT"
 
       - name: Install Python vision deps
         if: steps.queue.outputs.exists == 'true' && steps.before.outputs.pending != '0'
@@ -124,6 +131,22 @@ jobs:
           print(f"pages_done={pages_done}")
           PY
           tail -n 2 "$GITHUB_OUTPUT"
+
+      - name: Write report, history & alert Discord on errors only
+        if: always() && steps.queue.outputs.exists == 'true'
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          python scripts/report_status.py \
+            --phase phase2 \
+            --state data/state.json \
+            --job-status "${{ job.status }}" \
+            --before-failed "${{ steps.before.outputs.failed || '0' }}" \
+            --before-vision-unid "${{ steps.before.outputs.unid_pages || '0' }}" \
+            --run-id "${{ github.run_id }}" \
+            --run-url "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true
+          git add data/reports/latest_report.json data/reports/history.jsonl 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "chore(queue): phase2 report [skip ci]" && git push origin data-queue) || true
 
       - name: Validate & atomically publish completed PDFs to main
         if: success() && steps.queue.outputs.exists == 'true' && steps.before.outputs.pending != '0'

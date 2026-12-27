@@ -77,9 +77,16 @@ jobs:
       - name: Check pending paths (before run)
         id: before
         run: |
-          PENDING=$(python -c "import json, pathlib; s=json.loads(pathlib.Path('data/source_urls.json').read_text()).get('entries',[]); st=json.loads(pathlib.Path('data/state.json').read_text()).get('items',{}) if pathlib.Path('data/state.json').exists() else {}; print(sum(1 for e in s if e['url'].lower().endswith('.pdf') and e['url'] not in st))")
-          echo "pending=$PENDING" >> "$GITHUB_OUTPUT"
-          echo "Pending new paths before run: $PENDING"
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, pathlib
+          src = json.loads(pathlib.Path("data/source_urls.json").read_text()).get("entries", [])
+          st = json.loads(pathlib.Path("data/state.json").read_text()).get("items", {}) if pathlib.Path("data/state.json").exists() else {}
+          pending = sum(1 for e in src if e["url"].lower().endswith(".pdf") and e["url"] not in st)
+          failed = sum(1 for v in st.values() if v.get("status") == "failed")
+          print(f"pending={pending}")
+          print(f"failed={failed}")
+          PY
+          tail -n 2 "$GITHUB_OUTPUT"
 
       - name: Install & start Ollama
         if: steps.before.outputs.pending != '0'
@@ -127,6 +134,21 @@ jobs:
           print(f"remaining_vision={rem_vision}")
           PY
           cat "$GITHUB_OUTPUT" | tail -n 2
+
+      - name: Write report, history & alert Discord on errors only
+        if: always()
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          python scripts/report_status.py \
+            --phase phase1 \
+            --state data/state.json \
+            --job-status "${{ job.status }}" \
+            --before-failed "${{ steps.before.outputs.failed || '0' }}" \
+            --run-id "${{ github.run_id }}" \
+            --run-url "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true
+          git add data/reports/latest_report.json data/reports/history.jsonl 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "chore(queue): phase1 report [skip ci]" && git push origin data-queue) || true
 
       - name: Validate & atomically publish finalized papers.json to main
         if: success()
