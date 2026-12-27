@@ -2324,6 +2324,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T10:01:59.032192+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/EEE/VIII%20SEMESTER/JUNE%202023/Electrical%20Machine%20Design,%20EEE,%20June%202023,%20VIII%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/EEE/VIII SEMESTER/JUNE 2023/Electrical Machine Design, EEE, June 2023, VIII Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:02:14.168443+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/EEE/VIII%20SEMESTER/JUNE%202023/Electrical%20Machine%20Design,%20VIII%20Sem,%20June%202023,%20EEE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/EEE/VIII SEMESTER/JUNE 2023/Electrical Machine Design, VIII Sem, June 2023, EEE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:02:28.215360+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/EEE/VIII%20SEMESTER/JUNE%202023/Electriccal%20Machine%20Desing,%20EEE,%20June%202023,%20VIII%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/EEE/VIII SEMESTER/JUNE 2023/Electriccal Machine Desing, EEE, June 2023, VIII Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:02:42.632871+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/I%20T/VII%20SEMESTER/JUNE%202023/Automata%20Languages%20and%20Computation,%20June%202023,%20VII%20Sem,%20I%20T.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/I T/VII SEMESTER/JUNE 2023/Automata Languages and Computation, June 2023, VII Sem, I T.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:02:57.058352+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/I%20T/VII%20SEMESTER/JUNE%202023/Compiler%20Construction,%20I%20T,%20VII%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/I T/VII SEMESTER/JUNE 2023/Compiler Construction, I T, VII Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:03:11.417057+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/I%20T/VII%20SEMESTER/JUNE%202023/Computer%20Vision,%20IT,%20VII%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/I T/VII SEMESTER/JUNE 2023/Computer Vision, IT, VII Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:03:25.597781+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/I%20T/VII%20SEMESTER/JUNE%202023/Cryptography%20and%20Network%20Security,%20I%20T,%20VII%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/I T/VII SEMESTER/JUNE 2023/Cryptography and Network Security, I T, VII Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:03:39.615870+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/I%20T/VII%20SEMESTER/JUNE%202023/Digital%20Image%20and%20Video%20Processing,%20IT,%20June%202023,%20VII%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/I T/VII SEMESTER/JUNE 2023/Digital Image and Video Processing, IT, June 2023, VII Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:03:53.616126+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/I%20T/VII%20SEMESTER/JUNE%202023/Software%20Project%20Management,%20IT,%20VII%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/I T/VII SEMESTER/JUNE 2023/Software Project Management, IT, VII Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:04:07.501462+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/I%20T/VII%20SEMESTER/JUNE%202023/Software%20Reuse%20Techniques,%20June%202023,%20VII%20Sem,%20I%20T.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/I T/VII SEMESTER/JUNE 2023/Software Reuse Techniques, June 2023, VII Sem, I T.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:04:21.412203+00:00"
     }
   }
 }
