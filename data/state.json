@@ -22796,6 +22796,24 @@
         "missing_year"
       ],
       "updated_at": "2026-12-27T17:23:03.149077+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg)%20VI-Semester%20Advanced%20Supply,%20July-2025.%20Metal%20Cutting%20and%20Machine%20Tools.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg) VI-Semester Advanced Supply, July-2025. Metal Cutting and Machine Tools.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|MECH|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T17:23:18.083276+00:00"
     }
   }
 }
