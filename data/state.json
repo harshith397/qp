@@ -19828,6 +19828,170 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T14:17:04.759236+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.III-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025,%20Introduction%20to%20Industrial%20Robotics%20(OE-I).pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E.III-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025, Introduction to Industrial Robotics (OE-I).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|MECH|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T14:17:21.793052+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.III-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Programming%20Essentials%20in%20Python%20(OE-I).pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E.III-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Programming Essentials in Python (OE-I).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T14:17:37.716076+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/BE(CIV~3.PDF": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/BE(CIV~3.PDF",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T14:17:53.427792+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/BE(CIV~4.PDF": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/BE(CIV~4.PDF",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T14:18:08.696572+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/BE(CSE~3.PDF": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/BE(CSE~3.PDF",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T14:18:23.744913+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/BE(ECE~3.PDF": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/BE(ECE~3.PDF",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T14:18:38.349017+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/BE0D15~1.PDF": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/BE0D15~1.PDF",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T14:18:52.858057+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/BE3EC6~1.PDF": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/BE3EC6~1.PDF",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T14:19:07.394822+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/BE523F~1.PDF": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/BE523F~1.PDF",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T14:19:22.067530+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/BE7FC3~1.PDF": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/BE7FC3~1.PDF",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T14:19:36.663585+00:00"
     }
   }
 }
