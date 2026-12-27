@@ -17167,6 +17167,185 @@
         "missing_semester"
       ],
       "updated_at": "2026-12-27T13:35:47.962674+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-29012025%20M.E/ME%20MTech%20I%20&%20III%20Semester%20Main%20Exams-January%20and%20February%202023-Final--29012025.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-29012025 M.E/ME MTech I & III Semester Main Exams-January and February 2023-Final--29012025.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|ALL|I,III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_semester",
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T13:36:02.908377+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-29012025%20M.E/ME%20MTech%20I%20&%20III%20Semester%20Main%20Exams-January%20and%20February%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-29012025 M.E/ME MTech I & III Semester Main Exams-January and February 2023.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|UNIDENTIFIED|I,III|2023",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": 2023
+      },
+      "reasons": [
+        "missing_departments",
+        "missing_semester"
+      ],
+      "updated_at": "2026-12-27T13:36:16.738707+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-29012025%20M.E/ME%20MTech%20I%20&%20III%20Semester%20Main%20Exams-January%20and%20February%202024-1.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-29012025 M.E/ME MTech I & III Semester Main Exams-January and February 2024-1.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|UNIDENTIFIED|I,III|2024",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": 2024
+      },
+      "reasons": [
+        "missing_departments",
+        "missing_semester"
+      ],
+      "updated_at": "2026-12-27T13:36:30.605154+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-29012025%20M.E/ME%20MTech%20I%20&%20III%20Semester%20Main%20Exams-January%20and%20February%202024-2.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-29012025 M.E/ME MTech I & III Semester Main Exams-January and February 2024-2.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|ALL|I,III|2024",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": 2024
+      },
+      "reasons": [
+        "missing_semester"
+      ],
+      "updated_at": "2026-12-27T13:36:44.181520+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-29012025%20M.E/ME%20MTech%20I%20&%20III%20Semester%20Main%20Exams-January%20and%20February%202024-Final-29012025.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-29012025 M.E/ME MTech I & III Semester Main Exams-January and February 2024-Final-29012025.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|ALL|I,III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_semester",
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T13:36:57.941931+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-29012025%20M.E/ME%20MTech%20I%20&%20III%20Semester%20Main%20Exams-January%20and%20February%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-29012025 M.E/ME MTech I & III Semester Main Exams-January and February 2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|ALL|I,III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_semester",
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T13:37:11.546753+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-29012025%20M.E/ME%20MTech%20II%20Semester%20Main%20Exams-September-2022.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-29012025 M.E/ME MTech II Semester Main Exams-September-2022.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|ALL|II|2022",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "II",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:37:24.816249+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-31012025/BE%20III-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-31012025/BE III-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ALL|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T13:37:38.210347+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-31012025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-31012025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:37:51.753376+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-31012025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-31012025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:38:05.457124+00:00"
     }
   }
 }
