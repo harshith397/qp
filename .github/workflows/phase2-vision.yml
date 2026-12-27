@@ -1,0 +1,130 @@
+name: Phase 2 - Vision PDF Scanner
+
+on:
+  schedule:
+    # Runs after Phase 1 window at 01:30 UTC (07:00 IST) — exits in seconds if queue is empty
+    - cron: "30 1 * * *"
+  workflow_dispatch:
+    inputs:
+      max_pages:
+        description: "Max total PDF pages to scan (0 = all within time budget)"
+        required: false
+        default: "0"
+      max_minutes:
+        description: "Soft runtime budget in minutes"
+        required: false
+        default: "300"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pyq-state
+  cancel-in-progress: false
+
+jobs:
+  phase2-vision:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Configure git bot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Checkout data-queue branch
+        id: queue
+        run: |
+          if git ls-remote --exit-code --heads origin data-queue >/dev/null 2>&1; then
+            git fetch origin data-queue
+            git checkout -B data-queue origin/data-queue
+            git checkout origin/main -- scripts classify_papers.py requirements.txt
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "exists=false" >> "$GITHUB_OUTPUT"
+            echo "data-queue branch not found yet; nothing to scan."
+          fi
+
+      - name: Setup Python
+        if: steps.queue.outputs.exists == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Check pending vision queue
+        id: check
+        if: steps.queue.outputs.exists == 'true'
+        run: |
+          PENDING=$(python -c "import json, pathlib; st=json.loads(pathlib.Path('data/state.json').read_text()).get('items',{}) if pathlib.Path('data/state.json').exists() else {}; print(sum(1 for v in st.values() if v.get('status') in ('needs_vision','vision_in_progress')))")
+          echo "pending=$PENDING" >> "$GITHUB_OUTPUT"
+          echo "Pending vision PDFs: $PENDING"
+
+      - name: Install Python vision deps
+        if: steps.queue.outputs.exists == 'true' && steps.check.outputs.pending != '0'
+        run: pip install -r requirements.txt
+
+      - name: Install & start Ollama
+        if: steps.queue.outputs.exists == 'true' && steps.check.outputs.pending != '0'
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          nohup ollama serve >/tmp/ollama.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl -sf http://localhost:11434/api/tags >/dev/null; then break; fi
+            sleep 1
+          done
+          ollama pull qwen3.5:9b
+
+      - name: Run Phase 2 vision scanner (resumable checkpoints to data-queue)
+        if: steps.queue.outputs.exists == 'true' && steps.check.outputs.pending != '0'
+        run: |
+          python scripts/run_phase2_vision.py \
+            --model qwen3.5:9b \
+            --state data/state.json \
+            --max-pages "${{ github.event.inputs.max_pages || '0' }}" \
+            --max-minutes "${{ github.event.inputs.max_minutes || '300' }}" \
+            --commit-every 5 \
+            --git-commit \
+            --branch data-queue
+
+      - name: Safety checkpoint push on failure/cancellation
+        if: always() && steps.queue.outputs.exists == 'true'
+        run: |
+          if [ -f data/state.json ]; then
+            git add data/state.json
+            git diff --cached --quiet || (git commit -m "chore(queue): phase2 safety checkpoint [skip ci]" && git push origin data-queue) || true
+          fi
+
+      - name: Validate & atomically publish completed PDFs to main
+        if: success() && steps.queue.outputs.exists == 'true' && steps.check.outputs.pending != '0'
+        run: |
+          MIN_COUNT=0
+          if git show origin/main:data/papers.json >/tmp/live_papers.json 2>/dev/null; then
+            MIN_COUNT=$(python -c "import json; print(json.load(open('/tmp/live_papers.json')).get('stats',{}).get('published_entries',0))")
+          fi
+          echo "Live published_entries guard (min_count): $MIN_COUNT"
+          python scripts/build_index.py \
+            --state data/state.json \
+            --out /tmp/papers.json \
+            --web-out /tmp/web_papers.json \
+            --min-count "$MIN_COUNT"
+
+          git fetch origin main
+          git checkout -B main origin/main
+          mkdir -p data public/data
+          cp /tmp/papers.json data/papers.json
+          cp /tmp/web_papers.json public/data/papers.json
+          git add data/papers.json public/data/papers.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(data): publish finalized vision results from phase2"
+            git push origin main
+            echo "Published updated papers.json to main."
+          else
+            echo "No newly completed PDFs to publish."
+          fi

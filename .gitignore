@@ -1,0 +1,23 @@
+# Node / Vite
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Local scratch & benchmark outputs
+crops/
+results_*.json
+scan_*.json
+data/source_urls.txt
+*.tmp
+*.log
+
+# OS / Editor
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/

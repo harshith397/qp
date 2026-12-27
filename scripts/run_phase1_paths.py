@@ -1,0 +1,327 @@
+#!/usr/bin/env python3
+"""Phase 1: Incremental, resumable path classifier using local Ollama.
+
+Reads data/source_urls.json, skips any URL already recorded in data/state.json,
+ignores non-.pdf links, classifies new paths via Ollama (default qwen3.5:9b),
+runs deterministic sanity checks, and routes missing/ambiguous items to Phase 2
+(`status = "needs_vision"`).
+
+Checkpoints:
+- Flushes data/state.json atomically after EVERY single item.
+- Optional --git-commit commits & pushes to the current staging branch (data-queue)
+  every --commit-every processed items with `[skip ci]` in the commit message.
+- Stops gracefully when --max-minutes is reached (leaving remaining URLs for next run).
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import subprocess
+import sys
+import time
+import urllib.parse
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+ROOT_DIR = SCRIPT_DIR.parent
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+
+from classify_papers import (
+    OLLAMA_URL,
+    check_ollama,
+    http_json,
+    normalize_departments,
+    normalize_semester,
+    normalize_year,
+)
+
+DEFAULT_MODEL = "qwen3.5:9b"
+DEFAULT_SOURCE = Path("data/source_urls.json")
+DEFAULT_STATE = Path("data/state.json")
+
+UNKNOWN_TOKENS = {"UNIDENTIFIED", "UNKNOWN", "UNK", "N/A", "NA", "NONE", "?"}
+
+SYSTEM_PROMPT_PHASE1 = """\
+Extract metadata from an academic question-paper file path.
+IMPORTANT: Every path starts with an added "BE/" prefix because it came from the BE portal, BUT the folder also contains ME and M.Tech. papers. Always PRIORITIZE the actual folder names and PDF filename over the leading "BE/" prefix.
+
+Rules:
+- programme: "BE" (undergraduate B.E./B.Tech.) or "ME" (postgraduate M.E./ME/M.Tech./MTech). Merge M.Tech. into "ME". If conflicting/unclear, output UNIDENTIFIED.
+- departments: uppercase short codes (e.g. CSE, AIML, ECE, EEE, MECH, CIVIL, IT). Remove dots and programme prefixes (e.g. "M.E - ECE" -> ECE, "C.S.E." -> CSE). List multiple comma-separated. Use ALL for all branches/common to all. Use UNIDENTIFIED if missing or unclear.
+- semester: Roman numeral I, II, III, IV, V, VI, VII, or VIII. Convert Arabic 1-8 to Roman. Ignore trailing set/paper numbers after SEM (e.g. "1-SEM-3" -> I), dates, Supply, CBCS. Do NOT confuse with year of study (e.g. "III Year" is NOT semester III). Use UNIDENTIFIED if missing or unclear.
+- year: 4-digit exam calendar year (e.g. 2024, 2018). Do NOT confuse with year of study. Use UNIDENTIFIED if missing or unclear.
+
+Output format: EXACTLY one line with 4 pipe-separated fields and nothing else:
+PROGRAMME|DEPT1,DEPT2|SEMESTER|YEAR"""
+
+_STUDY_YEAR_TO_SEMS: dict[str, set[str]] = {
+    "I": {"I", "II"},
+    "II": {"III", "IV"},
+    "III": {"V", "VI"},
+    "IV": {"VII", "VIII"},
+}
+
+
+def is_pdf_url(url: str) -> bool:
+    parsed = urllib.parse.urlsplit(url)
+    return urllib.parse.unquote(parsed.path).lower().endswith(".pdf")
+
+
+def normalize_prog_merged(raw: str) -> str | None:
+    cleaned = re.sub(r"[\s.]", "", raw).upper()
+    if cleaned in UNKNOWN_TOKENS:
+        return "UNIDENTIFIED"
+    if cleaned in {"BE", "BTECH"}:
+        return "BE"
+    if cleaned in {"ME", "MTECH"}:
+        return "ME"
+    return None
+
+
+def parse_phase1_output(raw_text: str) -> tuple[dict[str, Any] | None, str | None]:
+    text = raw_text.replace("\r\n", "\n").replace("\r", "\n")
+    text = re.sub(r"```[a-zA-Z]*", "", text).replace("```", "")
+    lines = [ln.strip().strip("`'\"*") for ln in text.split("\n") if ln.strip()]
+    if not lines:
+        return None, "Empty output"
+
+    line = next((ln for ln in lines if "|" in ln), lines[0])
+    line = re.sub(r"^(?:output|answer|result|response)\s*[:\-]\s*", "", line, flags=re.IGNORECASE).strip()
+
+    parts = [p.strip() for p in line.split("|")]
+    if len(parts) != 4:
+        return None, f"Expected 4 fields, got {len(parts)} ({line!r})"
+
+    raw_prog, raw_depts, raw_sem, raw_year = parts
+
+    prog = normalize_prog_merged(raw_prog)
+    if prog is None:
+        prog = "UNIDENTIFIED"
+
+    if raw_depts.strip().upper() in UNKNOWN_TOKENS:
+        depts = ["UNIDENTIFIED"]
+    else:
+        norm_d = re.sub(r"\.", "", raw_depts)
+        norm_d = re.sub(r"\bMECH(?:ANICAL)?\s*ENGG?\b", "MECH", norm_d, flags=re.IGNORECASE)
+        parsed_depts = normalize_departments(norm_d)
+        depts = parsed_depts if parsed_depts is not None else ["UNIDENTIFIED"]
+
+    if raw_sem.strip().upper() in UNKNOWN_TOKENS:
+        sem = "UNIDENTIFIED"
+    else:
+        parsed_sem = normalize_semester(raw_sem)
+        sem = parsed_sem if parsed_sem is not None else "UNIDENTIFIED"
+
+    if raw_year.strip().upper() in UNKNOWN_TOKENS:
+        year: Any = "UNIDENTIFIED"
+    else:
+        parsed_year = normalize_year(raw_year)
+        year = parsed_year if parsed_year is not None else "UNIDENTIFIED"
+
+    return {"programme": prog, "departments": depts, "semester": sem, "year": year}, None
+
+
+def verify_against_path(path: str, parsed: dict[str, Any]) -> list[str]:
+    """Deterministic sanity checks. Any reason returned routes the PDF to Phase 2 vision."""
+    reasons: list[str] = []
+    if parsed["programme"] == "UNIDENTIFIED":
+        reasons.append("missing_programme")
+    if parsed["departments"] == ["UNIDENTIFIED"]:
+        reasons.append("missing_departments")
+    if parsed["semester"] == "UNIDENTIFIED":
+        reasons.append("missing_semester")
+    if parsed["year"] == "UNIDENTIFIED":
+        reasons.append("missing_year")
+
+    # Grounding check: extracted 4-digit year should actually appear in path
+    if isinstance(parsed["year"], int) and str(parsed["year"]) not in path:
+        reasons.append(f"year_not_in_path({parsed['year']})")
+
+    # Consistency check: study year folder vs semester (e.g. III Year -> V or VI, never III)
+    m_yr = re.search(r"\b(First|Second|Third|Fourth|I|II|III|IV)\s*[-]?\s*Year\b", path, re.IGNORECASE)
+    if m_yr and parsed["semester"] != "UNIDENTIFIED":
+        word_map = {"FIRST": "I", "SECOND": "II", "THIRD": "III", "FOURTH": "IV"}
+        study = word_map.get(m_yr.group(1).upper(), m_yr.group(1).upper())
+        allowed_sems = _STUDY_YEAR_TO_SEMS.get(study)
+        if allowed_sems and parsed["semester"] not in allowed_sems:
+            reasons.append(f"sem_year_mismatch({study}_Year_vs_{parsed['semester']})")
+
+    # Catch obvious PG cue contradicting BE classification
+    path_no_prefix = re.sub(r"^BE/", "", path, flags=re.IGNORECASE)
+    if parsed["programme"] == "BE" and re.search(r"(?:^|[/\s(\-_])M\.?\s*(?:E\.?|TECH\.?)(?:[/\s)\-_]|$)", path_no_prefix, re.IGNORECASE):
+        reasons.append("pg_cue_in_path_but_classified_BE")
+
+    # Catch generic "Library Question Papers<N>.pdf" bundles — always inspect via vision!
+    filename = path.rsplit("/", 1)[-1]
+    if re.search(r"library[\s\-_]*question[\s\-_]*papers?\s*\d", filename, re.IGNORECASE):
+        reasons.append("library_bundle_pdf")
+
+    return reasons
+
+
+def call_ollama_path(ollama_url: str, model: str, path: str, keep_alive: str, num_ctx: int) -> dict[str, Any]:
+    payload = {
+        "model": model,
+        "stream": False,
+        "think": False,
+        "keep_alive": keep_alive,
+        "messages": [
+            {"role": "system", "content": SYSTEM_PROMPT_PHASE1},
+            {"role": "user", "content": path},
+        ],
+        "options": {
+            "temperature": 0,
+            "num_ctx": num_ctx,
+            "num_predict": 32,
+        },
+    }
+    t0 = time.perf_counter()
+    resp = http_json(f"{ollama_url.rstrip('/')}/api/chat", payload=payload, timeout=180)
+    ms = (time.perf_counter() - t0) * 1000.0
+    return {
+        "content": resp.get("message", {}).get("content", ""),
+        "wall_ms": round(ms, 1),
+        "prompt_tokens": int(resp.get("prompt_eval_count") or 0),
+        "eval_tokens": int(resp.get("eval_count") or 0),
+    }
+
+
+def load_state(path: Path) -> dict[str, Any]:
+    if not path.exists():
+        return {"version": 1, "items": {}}
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def save_state_atomic(path: Path, state: dict[str, Any]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(state, indent=2, ensure_ascii=False), encoding="utf-8")
+    tmp.replace(path)
+
+
+def git_checkpoint(state_path: Path, branch: str, message: str) -> None:
+    try:
+        subprocess.run(["git", "add", str(state_path)], check=True)
+        diff = subprocess.run(["git", "diff", "--cached", "--quiet"])
+        if diff.returncode == 0:
+            return
+        subprocess.run(["git", "commit", "-m", message], check=True)
+        subprocess.run(["git", "push", "origin", branch], check=True)
+        print(f"  [git] checkpoint pushed to {branch}: {message}")
+    except subprocess.CalledProcessError as exc:
+        print(f"  [git] WARNING: checkpoint failed ({exc})", file=sys.stderr)
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Phase 1: incremental path classification via Ollama.")
+    parser.add_argument("--source", default=str(DEFAULT_SOURCE))
+    parser.add_argument("--state", default=str(DEFAULT_STATE))
+    parser.add_argument("--model", default=DEFAULT_MODEL)
+    parser.add_argument("--ollama-url", default=OLLAMA_URL)
+    parser.add_argument("--num-ctx", type=int, default=2048)
+    parser.add_argument("--keep-alive", default="15m")
+    parser.add_argument("--limit", type=int, default=0, help="Max new URLs to process this run (0 = no limit).")
+    parser.add_argument("--max-minutes", type=float, default=300.0, help="Soft runtime budget in minutes.")
+    parser.add_argument("--commit-every", type=int, default=10, help="Checkpoint git commit cadence.")
+    parser.add_argument("--git-commit", action="store_true", help="Commit & push state.json to --branch every batch.")
+    parser.add_argument("--branch", default="data-queue", help="Staging branch for checkpoint pushes.")
+    return parser.parse_args()
+
+
+def main() -> None:
+    args = parse_args()
+    source_path = Path(args.source)
+    state_path = Path(args.state)
+
+    source_data = json.loads(source_path.read_text(encoding="utf-8"))
+    entries = source_data.get("entries", [])
+    state = load_state(state_path)
+    items: dict[str, Any] = state.setdefault("items", {})
+
+    pending = [e for e in entries if is_pdf_url(e["url"]) and e["url"] not in items]
+    if args.limit > 0:
+        pending = pending[: args.limit]
+
+    print(f"Phase 1: total_source={len(entries)}, already_seen={len(items)}, pending={len(pending)}")
+    if not pending:
+        print("Nothing new to classify.")
+        return
+
+    check_ollama(args.ollama_url, args.model)
+
+    start_ts = time.monotonic()
+    deadline = start_ts + args.max_minutes * 60.0
+    processed = 0
+    done_count = 0
+    vision_count = 0
+    since_commit = 0
+
+    for entry in pending:
+        if time.monotonic() >= deadline:
+            print(f"Soft time limit ({args.max_minutes} min) reached; stopping cleanly.")
+            break
+
+        url = entry["url"]
+        rel_path = entry["path"]
+        call = call_ollama_path(args.ollama_url, args.model, rel_path, args.keep_alive, args.num_ctx)
+        parsed, parse_err = parse_phase1_output(call["content"])
+
+        if parse_err is not None or parsed is None:
+            status = "needs_vision"
+            reasons = [f"parse_error({parse_err})"]
+            parsed_out = None
+        else:
+            reasons = verify_against_path(rel_path, parsed)
+            status = "needs_vision" if reasons else "done"
+            parsed_out = parsed
+
+        items[url] = {
+            "path": rel_path,
+            "status": status,
+            "source": "path",
+            "raw": call["content"],
+            "path_result": parsed_out,
+            "reasons": reasons,
+            "updated_at": datetime.now(timezone.utc).isoformat(),
+        }
+        save_state_atomic(state_path, state)
+
+        processed += 1
+        since_commit += 1
+        if status == "done":
+            done_count += 1
+        else:
+            vision_count += 1
+
+        print(
+            f"[{processed}/{len(pending)}] {status:12s} | {call['wall_ms']:6.0f} ms | "
+            f"{call['content']!r} | {rel_path[:75]}"
+            + (f"  reasons={reasons}" if reasons else "")
+        )
+
+        if args.git_commit and since_commit >= args.commit_every:
+            git_checkpoint(
+                state_path,
+                args.branch,
+                f"chore(queue): phase1 checkpoint +{processed} paths (done={done_count}, vision={vision_count}) [skip ci]",
+            )
+            since_commit = 0
+
+    if args.git_commit and since_commit > 0:
+        git_checkpoint(
+            state_path,
+            args.branch,
+            f"chore(queue): phase1 final +{processed} paths (done={done_count}, vision={vision_count}) [skip ci]",
+        )
+
+    elapsed_min = (time.monotonic() - start_ts) / 60.0
+    print(f"Phase 1 finished: processed={processed}, done={done_count}, needs_vision={vision_count}, elapsed={elapsed_min:.2f} min")
+
+
+if __name__ == "__main__":
+    main()

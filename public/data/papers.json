@@ -1,0 +1,19 @@
+{
+  "generated_at": null,
+  "stats": {
+    "total_urls": 0,
+    "done_path": 0,
+    "done_vision": 0,
+    "needs_vision": 0,
+    "vision_in_progress": 0,
+    "failed": 0,
+    "published_entries": 0,
+    "unidentified_entries": 0
+  },
+  "tree": {
+    "BE": {},
+    "ME": {}
+  },
+  "unidentified": [],
+  "items_count": 0
+}
