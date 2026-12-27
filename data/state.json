@@ -2004,6 +2004,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T09:57:17.074023+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/CIVIL/VIII%20SEMESTER/JUNE%202023/Construction%20Management%20and%20Administration,%20June%202023,%20VIII%20Sem,%20Civil.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/CIVIL/VIII SEMESTER/JUNE 2023/Construction Management and Administration, June 2023, VIII Sem, Civil.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:57:32.112109+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/CSE/VIII%20SEMESTER/JUNE%202023/Adhoc%20and%20Sensor%20Networks,%20CSE,%20VIII%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/CSE/VIII SEMESTER/JUNE 2023/Adhoc and Sensor Networks, CSE, VIII Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:57:46.076285+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/CSE/VIII%20SEMESTER/JUNE%202023/Image%20and%20Video%20Processing%20using%20Machine%20Learning,%20CSE,%20June%202023,%20VIII%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/CSE/VIII SEMESTER/JUNE 2023/Image and Video Processing using Machine Learning, CSE, June 2023, VIII Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:57:59.957469+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/CSE/VIII%20SEMESTER/JUNE%202023/Natural%20Language%20Processing,%20CSE,%20VIII%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/CSE/VIII SEMESTER/JUNE 2023/Natural Language Processing, CSE, VIII Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:58:14.063560+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/CSE/VIII%20SEMESTER/JUNE%202023/Natural%20Language%20Processing,%20June%202023,%20VIII%20Sem,%20CSE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/CSE/VIII SEMESTER/JUNE 2023/Natural Language Processing, June 2023, VIII Sem, CSE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:58:28.114348+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/ECE/VII%20SEMESTER/JUNE%202023/Field%20Programmable%20Gate%20Arrays%20Architectures,%20ECE,%20June%202023,%20VII%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/ECE/VII SEMESTER/JUNE 2023/Field Programmable Gate Arrays Architectures, ECE, June 2023, VII Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:58:42.047134+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/ECE/VII%20SEMESTER/JUNE%202023/Mobile%20Cellular%20Communication,%20ECE,%20VII%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/ECE/VII SEMESTER/JUNE 2023/Mobile Cellular Communication, ECE, VII Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:58:56.104416+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/ECE/VII%20SEMESTER/JUNE%202023/Network%20Security,%20ECE,%20VII%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/ECE/VII SEMESTER/JUNE 2023/Network Security, ECE, VII Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:59:09.860932+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/ECE/VIII%20SEMESTER/JUNE%202023/Adaptive%20Signal%20Processing,%20ECE,%20June%202023,%20VIII%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/ECE/VIII SEMESTER/JUNE 2023/Adaptive Signal Processing, ECE, June 2023, VIII Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:59:23.679696+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/ECE/VIII%20SEMESTER/JUNE%202023/Adaptive%20Signal%20Processing,%20VIII%20Sem,%20ECE,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/ECE/VIII SEMESTER/JUNE 2023/Adaptive Signal Processing, VIII Sem, ECE, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:59:37.360737+00:00"
     }
   }
 }
