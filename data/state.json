@@ -5240,6 +5240,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T10:43:42.798374+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/ECE/VI%20SEMESTER/JUNE%202023/Digital%20Signal%20processing,%20ECE,%20VI%20sem,%20July%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/ECE/VI SEMESTER/JUNE 2023/Digital Signal processing, ECE, VI sem, July 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:43:57.512308+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/ECE/VI%20SEMESTER/JUNE%202023/FPGA%20based%20System%20Design,%20ECE,%20VI%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/ECE/VI SEMESTER/JUNE 2023/FPGA based System Design, ECE, VI Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:44:10.985984+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/ECE/VI%20SEMESTER/JUNE%202023/Introduction%20to%20Mobile%20Communication,%20June%202023,%20VI%20Sem,%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/ECE/VI SEMESTER/JUNE 2023/Introduction to Mobile Communication, June 2023, VI Sem, ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:44:24.535158+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/ECE/VI%20SEMESTER/JUNE%202023/Introduction%20to%20Mobile%20Communication,%20VI%20Sem,%20July%202023,%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/ECE/VI SEMESTER/JUNE 2023/Introduction to Mobile Communication, VI Sem, July 2023, ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:44:37.920402+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/ECE/VI%20SEMESTER/JUNE%202023/IoT%20Architectures%20and%20Protocols,%20ECE,%20June%202023,%20VI%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/ECE/VI SEMESTER/JUNE 2023/IoT Architectures and Protocols, ECE, June 2023, VI Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:44:51.482006+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/ECE/VI%20SEMESTER/JUNE%202023/Microprocessors%20and%20Microcontrollers,%20ECE,%20VI%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/ECE/VI SEMESTER/JUNE 2023/Microprocessors and Microcontrollers, ECE, VI Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:45:04.809094+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/ECE/VI%20SEMESTER/JUNE%202023/Mobile%20Cellular%20Communication,%20ECE,%20VI%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/ECE/VI SEMESTER/JUNE 2023/Mobile Cellular Communication, ECE, VI Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:45:18.427615+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/ECE/VI%20SEMESTER/JUNE%202023/Wireless%20Sensor%20Networks,%20ECE,%20June%202023,%20VI%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/ECE/VI SEMESTER/JUNE 2023/Wireless Sensor Networks, ECE, June 2023, VI Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:45:31.850921+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/EEE/V%20SEMESTER/JUNE%202023/AC%20Machines,%20EEE,%20June%202023,%20V%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/EEE/V SEMESTER/JUNE 2023/AC Machines, EEE, June 2023, V Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:45:45.213083+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/EEE/V%20SEMESTER/JUNE%202023/AC%20Machines,%20EEE,%20V%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/EEE/V SEMESTER/JUNE 2023/AC Machines, EEE, V Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:45:58.610598+00:00"
     }
   }
 }
