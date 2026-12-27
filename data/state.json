@@ -4438,6 +4438,168 @@
         "sem_year_mismatch(II_Year_vs_VI)"
       ],
       "updated_at": "2026-12-27T10:32:19.288872+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/MECH/III%20SEMESTER/Mechanics%20of%20Materials,%20Mech,%20III%20Sem,%20Supply,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/MECH/III SEMESTER/Mechanics of Materials, Mech, III Sem, Supply, Aug 2023.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|MECH|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T10:32:34.158916+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/MECH/IV%20SEMESTER/Applied%20Thermodynamics,%20Mech,%20IV%20Sem,%20Backlog,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/MECH/IV SEMESTER/Applied Thermodynamics, Mech, IV Sem, Backlog, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:32:47.841580+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/MECH/IV%20SEMESTER/Basic%20Electrical%20and%20Electronics%20Engineering,%20Mech,%20IV%20Sem%20July%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/MECH/IV SEMESTER/Basic Electrical and Electronics Engineering, Mech, IV Sem July 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:33:01.075753+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/MECH/IV%20SEMESTER/Basic%20Electrical%20and%20Electronics%20Engineering,%20Mech,%20IV%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/MECH/IV SEMESTER/Basic Electrical and Electronics Engineering, Mech, IV Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:33:14.377029+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/MECH/IV%20SEMESTER/Basic%20Electrical%20and%20Electronics%20Engineering,%20Mech,%20IV%20Sem,%20Aug,%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/MECH/IV SEMESTER/Basic Electrical and Electronics Engineering, Mech, IV Sem, Aug, 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:33:27.926722+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/MECH/IV%20SEMESTER/Basic%20Electrical%20and%20Electronics%20Engineering,%20Mech,%20IV%20Sem,%20July%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/MECH/IV SEMESTER/Basic Electrical and Electronics Engineering, Mech, IV Sem, July 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:33:41.128371+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/MECH/IV%20SEMESTER/Fluid%20Mechanics%20and%20Hydraulic%20Machines,%20Mech,%20IV%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/MECH/IV SEMESTER/Fluid Mechanics and Hydraulic Machines, Mech, IV Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:33:54.652628+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/MECH/IV%20SEMESTER/Fluid%20Mechanics%20and%20Hydraulic%20Machines,%20Mech,%20IV%20Sem,%20Main,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/MECH/IV SEMESTER/Fluid Mechanics and Hydraulic Machines, Mech, IV Sem, Main, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:34:08.068753+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/MECH/IV%20SEMESTER/Fluid%20Mechanics,%20Mech,%20Aug%202023,%20IV%20sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/MECH/IV SEMESTER/Fluid Mechanics, Mech, Aug 2023, IV sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:34:21.551569+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/MECH/IV%20SEMESTER/Kinematics%20of%20Machines,%20Mech,%20IV%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/MECH/IV SEMESTER/Kinematics of Machines, Mech, IV Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:34:34.966242+00:00"
     }
   }
 }
