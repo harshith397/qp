@@ -12279,6 +12279,171 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T12:25:02.009675+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/SECOND%20YEAR/MECH/IV%20SEMESTER/JULY%202024/BE-IV%20Sem%20June%20July%202024-Kinematics%20and%20Dynamics%20of%20Robotics%20(OE-II)%20MECH.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/SECOND YEAR/MECH/IV SEMESTER/JULY 2024/BE-IV Sem June July 2024-Kinematics and Dynamics of Robotics (OE-II) MECH.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:25:16.916333+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/SECOND%20YEAR/MECH/IV%20SEMESTER/JULY%202024/BE-IV%20Sem%20June%20July%202024-Operations%20Research%20(OE-II)%20MECH.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/SECOND YEAR/MECH/IV SEMESTER/JULY 2024/BE-IV Sem June July 2024-Operations Research (OE-II) MECH.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:25:30.461747+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/AIML/V%20SEMESTER/JULY%202024/BE%20V-Sem%20Supply%20June%20July%202024-Automata,%20Languages%20and%20Computation%20(CSE%20&%20AIML).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/AIML/V SEMESTER/JULY 2024/BE V-Sem Supply June July 2024-Automata, Languages and Computation (CSE & AIML).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|AIML,V|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-27T12:25:44.395082+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/AIML/V%20SEMESTER/JULY%202024/BE%20V-Sem%20Supply%20June%20July%202024-Computer%20Networks%20(Common%20to%20CSE%20&%20AIML).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/AIML/V SEMESTER/JULY 2024/BE V-Sem Supply June July 2024-Computer Networks (Common to CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML,CSE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML",
+          "CSE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:25:58.263083+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/AIML/V%20SEMESTER/JULY%202024/BE%20V-Sem%20Supply%20June%20July%202024-Full%20Stack%20Web%20Development%20(CSE%20&%20AIML).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/AIML/V SEMESTER/JULY 2024/BE V-Sem Supply June July 2024-Full Stack Web Development (CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML,CSE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML",
+          "CSE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:26:12.092910+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/AIML/VI%20SEMESTER/JUNE%202024/BE%20(CSE-AIML)%20VI-Sem%20June%202024-Image%20Processing.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/AIML/VI SEMESTER/JUNE 2024/BE (CSE-AIML) VI-Sem June 2024-Image Processing.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:26:25.547849+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/AIML/VI%20SEMESTER/JUNE%202024/BE%20(CSE-AIML)%20VI-Sem%20June-2024%20Deep%20Learning.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/AIML/VI SEMESTER/JUNE 2024/BE (CSE-AIML) VI-Sem June-2024 Deep Learning.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:26:39.093468+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/AIML/VI%20SEMESTER/JUNE%202024/BE%20(CSE-AIML)%20VI-Sem%20June-2024-Image%20Processing.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/AIML/VI SEMESTER/JUNE 2024/BE (CSE-AIML) VI-Sem June-2024-Image Processing.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:26:52.653725+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/AIML/VI%20SEMESTER/JUNE%202024/BE%20(CSE-AIML)%20VI-Sem%20June-2024-Software%20Engineering.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/AIML/VI SEMESTER/JUNE 2024/BE (CSE-AIML) VI-Sem June-2024-Software Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:27:06.031775+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/AIML/VI%20SEMESTER/JUNE%202024/BE%20VI-Sem%20June%202024-Internet%20of%20Things%20(Common%20to%20CSE%20&%20AIML).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/AIML/VI SEMESTER/JUNE 2024/BE VI-Sem June 2024-Internet of Things (Common to CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML,CSE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML",
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:27:20.111905+00:00"
     }
   }
 }
