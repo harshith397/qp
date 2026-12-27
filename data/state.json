@@ -9183,6 +9183,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T11:40:24.252691+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/DECEMBER%202024/B.E.%20(Civil%20Engg.)%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Reinforced%20Concrete%20Design.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/DECEMBER 2024/B.E. (Civil Engg.) V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Reinforced Concrete Design.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:40:39.908287+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/DECEMBER%202024/B.E.%20(E.C.E.)%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Analog%20and%20Digital%20Communication%20Systems-1.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/DECEMBER 2024/B.E. (E.C.E.) V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Analog and Digital Communication Systems-1.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:40:53.938183+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/DECEMBER%202024/B.E.%20(E.C.E.)%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Analog%20and%20Digital%20Communication%20Systems.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/DECEMBER 2024/B.E. (E.C.E.) V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Analog and Digital Communication Systems.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:41:07.984883+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/DECEMBER%202024/B.E.%20(E.C.E.)%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Antennas%20and%20Wave%20Propagation.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/DECEMBER 2024/B.E. (E.C.E.) V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Antennas and Wave Propagation.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:41:22.054524+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/DECEMBER%202024/B.E.%20(E.C.E.)%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Integrated%20Circuits%20and%20Applications%20(R-22).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/DECEMBER 2024/B.E. (E.C.E.) V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Integrated Circuits and Applications (R-22).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:41:36.135204+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/DECEMBER%202024/B.E.%20(E.E.E.)%20V-Semester%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Microprocessors%20and%20Microcontroller%20Applications.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/DECEMBER 2024/B.E. (E.E.E.) V-Semester Backlog Examinations, Dec.-2024 Jan-2025. Microprocessors and Microcontroller Applications.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:41:50.072609+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/DECEMBER%202024/B.E.%20(E.E.E.)%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec%202024%20Jan-2025.%20Digital%20Electronics.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/DECEMBER 2024/B.E. (E.E.E.) V-Semester Main & Backlog Examinations, Dec 2024 Jan-2025. Digital Electronics.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:42:03.845546+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/DECEMBER%202024/B.E.%20(E.E.E.)%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Control%20Systems.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/DECEMBER 2024/B.E. (E.E.E.) V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Control Systems.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:42:17.631393+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/DECEMBER%202024/B.E.%20(E.E.E.)%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Linear%20Integrated%20Circuits%20and%20Applications.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/DECEMBER 2024/B.E. (E.E.E.) V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Linear Integrated Circuits and Applications.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:42:31.515810+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/DECEMBER%202024/B.E.%20(I.T.)%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025,%20Operating%20Systems.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/DECEMBER 2024/B.E. (I.T.) V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025, Operating Systems.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:42:44.676204+00:00"
     }
   }
 }
