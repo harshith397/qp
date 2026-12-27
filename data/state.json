@@ -1200,6 +1200,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T09:45:27.648332+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CIVIL/II%20SEMESTER/SEPTEMBER%202023/Optics,%20Acoustics%20and%20Sensors,%20Civil,%20II%20sem,%20Sep%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CIVIL/II SEMESTER/SEPTEMBER 2023/Optics, Acoustics and Sensors, Civil, II sem, Sep 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:45:43.166258+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CSE/I%20SEMESTER/AUGUST%202023/Programming%20for%20Problem%20Solving,%20CSE,%20Aug%202023,%20I%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CSE/I SEMESTER/AUGUST 2023/Programming for Problem Solving, CSE, Aug 2023, I Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|I|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "I",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:45:56.998115+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CSE/I%20SEMESTER/AUGUST%202023/Semiconductor%20Physics%20and%20Optoelectronic%20Devices,%20CSE,%20I%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CSE/I SEMESTER/AUGUST 2023/Semiconductor Physics and Optoelectronic Devices, CSE, I Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|I|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "I",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:46:10.874293+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CSE/II%20SEMESTER/SEPTEMBER%202023/Basic%20Electrical%20Engineering,%20CSE,%20II%20sem,%20Supply,%20Sept%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CSE/II SEMESTER/SEPTEMBER 2023/Basic Electrical Engineering, CSE, II sem, Supply, Sept 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|I|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "I",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:46:24.824763+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CSE/II%20SEMESTER/SEPTEMBER%202023/Differential%20Equation%20&%20Vector%20Calculus,%20II%20Sem,%20Supply,%20Sept,%202023,%20CSE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CSE/II SEMESTER/SEPTEMBER 2023/Differential Equation & Vector Calculus, II Sem, Supply, Sept, 2023, CSE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|I|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "I",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:46:39.024700+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CSE/II%20SEMESTER/SEPTEMBER%202023/Distributed%20Computing,%20II%20Sem,%20CSE,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CSE/II SEMESTER/SEPTEMBER 2023/Distributed Computing, II Sem, CSE, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:46:52.910111+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CSE/II%20SEMESTER/SEPTEMBER%202023/Engineering%20Graphics-II,%20II%20Sem,%20CSE,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CSE/II SEMESTER/SEPTEMBER 2023/Engineering Graphics-II, II Sem, CSE, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:47:06.883795+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CSE/II%20SEMESTER/SEPTEMBER%202023/Logic%20and%20Switching%20Theory,%20CSE,%20II%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CSE/II SEMESTER/SEPTEMBER 2023/Logic and Switching Theory, CSE, II Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:47:21.134084+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CSE/II%20SEMESTER/SEPTEMBER%202023/Logic%20and%20Switching%20Theory,%20CSE,%20II%20Sem,%20Aug,%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CSE/II SEMESTER/SEPTEMBER 2023/Logic and Switching Theory, CSE, II Sem, Aug, 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:47:35.295457+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CSE/II%20SEMESTER/SEPTEMBER%202023/Material%20Chemistry,%20CSE,%20II%20Sem,%20Sept%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CSE/II SEMESTER/SEPTEMBER 2023/Material Chemistry, CSE, II Sem, Sept 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|I|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "I",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:47:49.349764+00:00"
     }
   }
 }
