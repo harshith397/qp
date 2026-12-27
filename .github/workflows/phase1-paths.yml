@@ -61,7 +61,7 @@ jobs:
 
       - name: Commit scraped URL list to data-queue
         run: |
-          git add data/source_urls.json data/source_urls.txt
+          git add data/source_urls.json
           git diff --cached --quiet || (git commit -m "chore(queue): update source_urls [skip ci]" && git push origin data-queue)
 
       - name: Check if any new URLs need classification
