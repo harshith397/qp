@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "items": {
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/CIVIL/IV%20Semester/July%202022/Building%20Materials%20and%20Construction.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/CIVIL/IV Semester/July 2022/Building Materials and Construction.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:17:48.542407+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/CIVIL/IV%20Semester/July%202022/Concrete%20Technology.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/CIVIL/IV Semester/July 2022/Concrete Technology.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:18:02.650620+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/CIVIL/IV%20Semester/July%202022/Disaster%20Management.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/CIVIL/IV Semester/July 2022/Disaster Management.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:18:16.775421+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/CIVIL/IV%20Semester/July%202022/Fluid%20Mechanics.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/CIVIL/IV Semester/July 2022/Fluid Mechanics.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:18:30.810007+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/CIVIL/IV%20Semester/July%202022/Geology.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/CIVIL/IV Semester/July 2022/Geology.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:18:44.921749+00:00"
+    }
+  }
+}
