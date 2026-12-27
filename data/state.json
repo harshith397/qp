@@ -21650,6 +21650,170 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T17:07:10.814208+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Data%20Structures%20using%20C.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) IV-Semester Main & Backlog Exams, May June-2025 Data Structures using C.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:07:25.694648+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20IV-Semester%20Main%20&%20Backlog%20May%202025%20DC%20Machines%20and%20Transformers.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) IV-Semester Main & Backlog May 2025 DC Machines and Transformers.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:07:39.029647+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20IV-Semester%20Main%20&%20Backlog%20May%202025%20DC%20Machines%20Transformers.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) IV-Semester Main & Backlog May 2025 DC Machines Transformers.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:07:52.424352+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20IV-Semester%20Main%20&%20Backlog%20May-2025%20DC%20Machines%20and%20Transformers.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) IV-Semester Main & Backlog May-2025 DC Machines and Transformers.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:08:05.787136+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20V-Semester%20Supple%20July%202025.%20Control%20Systems.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) V-Semester Supple July 2025. Control Systems.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:08:19.026200+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20V-Semester%20Supple%20July-2025%20%20Digital%20Electronics.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) V-Semester Supple July-2025  Digital Electronics.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:08:32.185434+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20V-Semester%20Supple%20July-2025%20Linear%20Integrated%20Circuits%20and%20Applications.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) V-Semester Supple July-2025 Linear Integrated Circuits and Applications.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:08:45.675287+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20V-Semester%20Supple%20July-2025.%20AC%20Machines.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) V-Semester Supple July-2025. AC Machines.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|EEE|V|UNIDENTIFIED",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T17:08:58.736960+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20VI-Semester%20Advanced%20Supplementary%20Examinations,%20July-2025%20Power%20Systems-II.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) VI-Semester Advanced Supplementary Examinations, July-2025 Power Systems-II.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:09:12.092711+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20VI-Semester%20Advanced%20Supply,%20July-2025%20Microprocessors%20and%20Microcontrollers%20Applications.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) VI-Semester Advanced Supply, July-2025 Microprocessors and Microcontrollers Applications.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|EEE|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T17:09:25.243296+00:00"
     }
   }
 }
