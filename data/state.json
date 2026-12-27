@@ -4272,6 +4272,172 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T10:29:58.475654+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/I%20T/IV%20SEMESTER/AUGUST%202023/Human%20Values%20and%20Professional%20Ethics-II,%20IV%20Sem,%20I%20T,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/I T/IV SEMESTER/AUGUST 2023/Human Values and Professional Ethics-II, IV Sem, I T, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:30:14.217404+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/I%20T/IV%20SEMESTER/AUGUST%202023/Introduction%20Object-Oriented%20Programming,%20IT,%20IV%20Sem,%20July%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/I T/IV SEMESTER/AUGUST 2023/Introduction Object-Oriented Programming, IT, IV Sem, July 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:30:28.576250+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/I%20T/IV%20SEMESTER/AUGUST%202023/Introduction%20to%20Software%20Engineering,%20IT,%20IV%20Sem,%20July%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/I T/IV SEMESTER/AUGUST 2023/Introduction to Software Engineering, IT, IV Sem, July 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:30:42.787479+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/I%20T/IV%20SEMESTER/AUGUST%202023/Mathematical%20Programming%20for%20Engineers,%20IV%20Sem,%20Aug%202023,%20I%20T.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/I T/IV SEMESTER/AUGUST 2023/Mathematical Programming for Engineers, IV Sem, Aug 2023, I T.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:30:57.105404+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/I%20T/IV%20SEMESTER/AUGUST%202023/Principles%20of%20Datastructures,%20IV%20Sem,%20July,%202023,%20I%20T.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/I T/IV SEMESTER/AUGUST 2023/Principles of Datastructures, IV Sem, July, 2023, I T.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:31:11.322113+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/I%20T/IV%20SEMESTER/AUGUST%202023/Probability%20and%20Statistics,%20July%202023,%20IV%20Sem,%20IT.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/I T/IV SEMESTER/AUGUST 2023/Probability and Statistics, July 2023, IV Sem, IT.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:31:25.222972+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/I%20T/IV%20SEMESTER/AUGUST%202023/Software%20Engineering,%20IV%20Sem,%20I%20T,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/I T/IV SEMESTER/AUGUST 2023/Software Engineering, IV Sem, I T, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:31:38.847397+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/MECH/III%20SEMESTER/Materials%20Engineering,%20Mech,%20III%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/MECH/III SEMESTER/Materials Engineering, Mech, III Sem, Aug 2023.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|MECH|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T10:31:52.515697+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/MECH/III%20SEMESTER/Materials,%20Engineering,%20Mech,%20III%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/MECH/III SEMESTER/Materials, Engineering, Mech, III Sem, Aug 2023.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|MECH|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T10:32:05.798382+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/MECH/III%20SEMESTER/Mechanics%20for%20Engineers,%20III%20Sem,%20Supply,%20Aug%202023,%20Mech.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/MECH/III SEMESTER/Mechanics for Engineers, III Sem, Supply, Aug 2023, Mech.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|MECH|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T10:32:19.288872+00:00"
     }
   }
 }
