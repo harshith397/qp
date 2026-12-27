@@ -4920,6 +4920,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T10:39:09.229021+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/CIVIL/VI%20SEMESTER/JULY%202023/Soil%20Mechanics,%20Civil,%20June%202023,%20VI%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/CIVIL/VI SEMESTER/JULY 2023/Soil Mechanics, Civil, June 2023, VI Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:39:24.386085+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/CSE/V%20SEMESTER/JUNE%202023/Economics%20and%20Finance%20for%20Engineering,%20CSE,%20June%202023,%20V%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/CSE/V SEMESTER/JUNE 2023/Economics and Finance for Engineering, CSE, June 2023, V Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:39:38.113391+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/CSE/VI%20SEMESTER/JUNE%202023/Basics%20of%20JAVA%20Programming,%20VI%20Sem,%20July%202023,%20CSE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/CSE/VI SEMESTER/JUNE 2023/Basics of JAVA Programming, VI Sem, July 2023, CSE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:39:51.796255+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/CSE/VI%20SEMESTER/JUNE%202023/Design%20Thinking,%20VI%20Sem,%20June%202023,CSE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/CSE/VI SEMESTER/JUNE 2023/Design Thinking, VI Sem, June 2023,CSE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:40:05.436372+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/CSE/VI%20SEMESTER/JUNE%202023/Full%20Stack%20Web%20Development,%20CSE,%20June%202023,%20VI%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/CSE/VI SEMESTER/JUNE 2023/Full Stack Web Development, CSE, June 2023, VI Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:40:19.094687+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/CSE/VI%20SEMESTER/JUNE%202023/Image%20Processing,%20CSE,%20VI%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/CSE/VI SEMESTER/JUNE 2023/Image Processing, CSE, VI Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:40:32.426962+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/CSE/VI%20SEMESTER/JUNE%202023/Internet%20of%20Things%20and%20Applications,%20June%202023,%20VI%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/CSE/VI SEMESTER/JUNE 2023/Internet of Things and Applications, June 2023, VI Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:40:45.937138+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/CSE/VI%20SEMESTER/JUNE%202023/Internet%20of%20Things%20and%20its%20Applications,%20June%202023,%20VI%20Sem,%20CSE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/CSE/VI SEMESTER/JUNE 2023/Internet of Things and its Applications, June 2023, VI Sem, CSE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:40:59.700932+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/CSE/VI%20SEMESTER/JUNE%202023/Software%20Engineering,%20VI%20Sem,%20CSE,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/CSE/VI SEMESTER/JUNE 2023/Software Engineering, VI Sem, CSE, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:41:13.369522+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/ECE/V%20SEMESTER/JUNE%202023/Analog%20and%20Digital%20Communication%20Systems,%20June%202023,%20ECE,%20V%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/ECE/V SEMESTER/JUNE 2023/Analog and Digital Communication Systems, June 2023, ECE, V Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:41:27.101760+00:00"
     }
   }
 }
