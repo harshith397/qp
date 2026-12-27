@@ -12117,6 +12117,168 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T12:22:42.353790+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/SECOND%20YEAR/EEE/IV%20SEMESTER/JULY%202024/BE-IV%20Sem%20June%20July%202024-Numerical%20Methods,%20Probability%20&%20Statistics%20(Civil,%20EEE%20&%20Mech).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/SECOND YEAR/EEE/IV SEMESTER/JULY 2024/BE-IV Sem June July 2024-Numerical Methods, Probability & Statistics (Civil, EEE & Mech).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:22:57.482082+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/SECOND%20YEAR/I%20T/IV%20SEMESTER/JULY%202024/BE%20IV-Sem%20%20June%20July%202024%20Basics%20of%20Java%20Programming%20(OE-II)%20I%20T.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/SECOND YEAR/I T/IV SEMESTER/JULY 2024/BE IV-Sem  June July 2024 Basics of Java Programming (OE-II) I T.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:23:11.081310+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/SECOND%20YEAR/I%20T/IV%20SEMESTER/JULY%202024/BE%20IV-Sem%20%20June%20July%202024%20Object%20Oriented%20Programming%20using%20Java%20(OE-II)%20I%20T.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/SECOND YEAR/I T/IV SEMESTER/JULY 2024/BE IV-Sem  June July 2024 Object Oriented Programming using Java (OE-II) I T.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:23:24.787458+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/SECOND%20YEAR/I%20T/IV%20SEMESTER/JULY%202024/BE%20IV-Sem%20%20June%20July%202024%20Principles%20of%20Data%20Structures%20(OE-II)%20I%20T.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/SECOND YEAR/I T/IV SEMESTER/JULY 2024/BE IV-Sem  June July 2024 Principles of Data Structures (OE-II) I T.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:23:38.513044+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/SECOND%20YEAR/I%20T/IV%20SEMESTER/JULY%202024/BE%20IV-Sem%20June%20July%202024-Object%20Oriented%20Programming%20using%20Java%20(OE-II)%20I%20T.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/SECOND YEAR/I T/IV SEMESTER/JULY 2024/BE IV-Sem June July 2024-Object Oriented Programming using Java (OE-II) I T.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:23:52.237575+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/SECOND%20YEAR/I%20T/IV%20SEMESTER/JULY%202024/BE-IV%20Sem%20June%20July%202024-Skill%20Development%20Course-III-Aptitude%20(CSE,%20AIML%20&%20IT).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/SECOND YEAR/I T/IV SEMESTER/JULY 2024/BE-IV Sem June July 2024-Skill Development Course-III-Aptitude (CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML,IT|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:24:06.893127+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/SECOND%20YEAR/I%20T/IV%20SEMESTER/JULY%202024/BE-IV%20Sem%20June%20July%202024-Technical%20Writing%20and%20Professional%20Presentations%20(OE-II)%20I%20T.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/SECOND YEAR/I T/IV SEMESTER/JULY 2024/BE-IV Sem June July 2024-Technical Writing and Professional Presentations (OE-II) I T.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:24:20.917612+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/SECOND%20YEAR/MECH/IV%20SEMESTER/JULY%202024/BE%20IV-Sem%20%20June%20July%202024%20Kinematics%20and%20Dynamics%20of%20Robotics%20(OE-II)%20MECH.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/SECOND YEAR/MECH/IV SEMESTER/JULY 2024/BE IV-Sem  June July 2024 Kinematics and Dynamics of Robotics (OE-II) MECH.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:24:34.833774+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/SECOND%20YEAR/MECH/IV%20SEMESTER/JULY%202024/BE%20IV-Sem%20June%20July%202024-Operations%20Research%20(OE-II)%20MECH.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/SECOND YEAR/MECH/IV SEMESTER/JULY 2024/BE IV-Sem June July 2024-Operations Research (OE-II) MECH.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:24:48.344923+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/SECOND%20YEAR/MECH/IV%20SEMESTER/JULY%202024/BE-IV%20Sem%20%20June%20July%202024-Kinematics%20and%20Dynamics%20of%20Robotics%20(OE-II)%20MECH.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/SECOND YEAR/MECH/IV SEMESTER/JULY 2024/BE-IV Sem  June July 2024-Kinematics and Dynamics of Robotics (OE-II) MECH.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:25:02.009675+00:00"
     }
   }
 }
