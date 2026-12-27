@@ -5720,6 +5720,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T10:50:32.325787+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/VI%20SEMESTER/JULY%202023/Critical%20Reasoning,%20VI%20Sem,%20June%202023,%20IT.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/VI SEMESTER/JULY 2023/Critical Reasoning, VI Sem, June 2023, IT.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:50:47.407996+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/VI%20SEMESTER/JULY%202023/Economics%20and%20Finance%20for%20Engineers,%20June%202023,%20VI%20Sem,%20IT.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/VI SEMESTER/JULY 2023/Economics and Finance for Engineers, June 2023, VI Sem, IT.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:51:00.970884+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/VI%20SEMESTER/JULY%202023/Economics%20and%20Finance%20for%20Engineers,%20VI%20Sem,%20July%202023,%20IT.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/VI SEMESTER/JULY 2023/Economics and Finance for Engineers, VI Sem, July 2023, IT.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:51:14.590717+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/VI%20SEMESTER/JULY%202023/Embedded%20systems%20and%20IoT,%20IT,%20July%202023,%20VI%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/VI SEMESTER/JULY 2023/Embedded systems and IoT, IT, July 2023, VI Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:51:28.234137+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/VI%20SEMESTER/JULY%202023/Embedded%20Systems%20and%20IoT,%20July%202023,%20VI%20sem,%20IT.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/VI SEMESTER/JULY 2023/Embedded Systems and IoT, July 2023, VI sem, IT.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:51:41.876947+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/VI%20SEMESTER/JULY%202023/Embedded%20Systems%20and%20IoT,%20June%202023,%20VI%20Sem,%20IT.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/VI SEMESTER/JULY 2023/Embedded Systems and IoT, June 2023, VI Sem, IT.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:51:55.608398+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/VI%20SEMESTER/JULY%202023/Introduction%20to%20Databases%20VI%20Sem,%20June%202023,%20I%20T.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/VI SEMESTER/JULY 2023/Introduction to Databases VI Sem, June 2023, I T.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:52:09.415966+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/VI%20SEMESTER/JULY%202023/Introduction%20to%20Databases,%20VI%20Sem,%20July%202023,%20IT.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/VI SEMESTER/JULY 2023/Introduction to Databases, VI Sem, July 2023, IT.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:52:23.156287+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/VI%20SEMESTER/JULY%202023/Introduction%20to%20Databases,%20VI%20Sem,%20June%202023,%20IT.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/VI SEMESTER/JULY 2023/Introduction to Databases, VI Sem, June 2023, IT.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:52:37.023787+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/VI%20SEMESTER/JULY%202023/Mathematical%20Programm%20for%20Numerical%20Computation,%20June%202023,%20VI%20Sem,%20IT.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/VI SEMESTER/JULY 2023/Mathematical Programm for Numerical Computation, June 2023, VI Sem, IT.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:52:50.823244+00:00"
     }
   }
 }
