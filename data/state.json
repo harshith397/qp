@@ -8703,6 +8703,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T11:33:01.917672+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/ECE/V%20SEMESTER/February%202024/Microprocessors%20and%20Microcontrollers%20B.E.%20(E.C.E.)%20V-Semester%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/ECE/V SEMESTER/February 2024/Microprocessors and Microcontrollers B.E. (E.C.E.) V-Semester Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:33:17.512356+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/ECE/V%20SEMESTER/February%202024/Signal%20Engineering%20B.E.%20V-Semester%20Main,%20Feb.-2024,%20ECe.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/ECE/V SEMESTER/February 2024/Signal Engineering B.E. V-Semester Main, Feb.-2024, ECe.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:33:31.925388+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/ECE/V%20SEMESTER/February%202024/Skill%20Development%20Course-V%20Communication%20Skills-II,%20ECE,%20V-Semester%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/ECE/V SEMESTER/February 2024/Skill Development Course-V Communication Skills-II, ECE, V-Semester Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:33:46.041220+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/EEE/V%20SEMESTER/February%202024/AC%20Machines%20%20B.E.%20(E.E.E.)%20V-Semester%20%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/EEE/V SEMESTER/February 2024/AC Machines  B.E. (E.E.E.) V-Semester  Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:34:00.100369+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/EEE/V%20SEMESTER/February%202024/Control%20Systems%20%20B.E.%20(E.E.E.)%20V-Semester%20Main%20&%20Backlog%20Feb%20-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/EEE/V SEMESTER/February 2024/Control Systems  B.E. (E.E.E.) V-Semester Main & Backlog Feb -2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:34:14.386205+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/EEE/V%20SEMESTER/February%202024/Digital%20Electronics%20%20B.E.%20(E.E.E.)%20V-Semester%20Main%20&%20Backlog%20Feb-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/EEE/V SEMESTER/February 2024/Digital Electronics  B.E. (E.E.E.) V-Semester Main & Backlog Feb-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:34:28.667533+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/EEE/V%20SEMESTER/February%202024/Linear%20Integrated%20Circuits%20and%20Applications,%20V%20Sem,%20EEE,%20Feb%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/EEE/V SEMESTER/February 2024/Linear Integrated Circuits and Applications, V Sem, EEE, Feb 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:34:43.024431+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/EEE/V%20SEMESTER/February%202024/Solar%20Power%20and%20Applications%20(OE-III)%20EEE,%20V-Semester%20Main%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/EEE/V SEMESTER/February 2024/Solar Power and Applications (OE-III) EEE, V-Semester Main Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:34:57.822247+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/I%20T/V%20SEMESTER/Febraury%202024/Artificial%20Intelligence%20and%20Machine%20Learning%20%20B.E.%20(l.T.)%20V-Sem%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/I T/V SEMESTER/Febraury 2024/Artificial Intelligence and Machine Learning  B.E. (l.T.) V-Sem Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:35:12.301399+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/I%20T/V%20SEMESTER/Febraury%202024/Automata%20Languages%20&%20Computation%20B.E.%20(I.T.)%20V-Sem%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/I T/V SEMESTER/Febraury 2024/Automata Languages & Computation B.E. (I.T.) V-Sem Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:35:26.910593+00:00"
     }
   }
 }
