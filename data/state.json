@@ -7702,6 +7702,183 @@
         "sem_year_mismatch(II_Year_vs_VI)"
       ],
       "updated_at": "2026-12-27T11:18:51.634354+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CIVIL/III%20SEMESTER/February%202024/Linear%20Algebra%20%20B.E.%20III-Semester%20Backlog%20Feb.-2024,%20Civil.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CIVIL/III SEMESTER/February 2024/Linear Algebra  B.E. III-Semester Backlog Feb.-2024, Civil.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T11:19:06.533440+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CIVIL/III%20SEMESTER/February%202024/Programming%20for%20Civil%20Engineering%20%20B.E.%20(Civil%20Engg.)%20III-Semester%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CIVIL/III SEMESTER/February 2024/Programming for Civil Engineering  B.E. (Civil Engg.) III-Semester Feb.-2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T11:19:20.483967+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CIVIL/III%20SEMESTER/February%202024/Strength%20of%20Materials-I%20%20B.E.%20Civil%20Engg.%20%20CBCS%20Ill-Sem%20Main%20%20January%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CIVIL/III SEMESTER/February 2024/Strength of Materials-I  B.E. Civil Engg.  CBCS Ill-Sem Main  January 2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T11:19:34.623756+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CIVIL/III%20SEMESTER/February%202024/Surveying%20%20B.E.%20(Civil%20Engg.)%20III-Semester%20Main%20&%20Backlog%20%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CIVIL/III SEMESTER/February 2024/Surveying  B.E. (Civil Engg.) III-Semester Main & Backlog  Feb.-2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T11:19:48.749477+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CIVIL/III%20SEMESTER/February%202024/Transform%20Techniques%20&%20Partial%20Differential%20Equations,%20Civil,%20III-Sem%20Feb%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CIVIL/III SEMESTER/February 2024/Transform Techniques & Partial Differential Equations, Civil, III-Sem Feb 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:20:02.416907+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CSE/III%20SEMESTER/February%202024/Computer%20Architecture%20%20B.E.%20(CSE)%20III-Semester%20,%20Jan.Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CSE/III SEMESTER/February 2024/Computer Architecture  B.E. (CSE) III-Semester , Jan.Feb.-2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T11:20:16.104918+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CSE/III%20SEMESTER/February%202024/Computer%20Programming%20%20B.E.%20III-Semester,%20CSE,%20Feb-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CSE/III SEMESTER/February 2024/Computer Programming  B.E. III-Semester, CSE, Feb-2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T11:20:29.643830+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CSE/III%20SEMESTER/February%202024/Computing%20Using%20Python%20%20B.E.%20III-Semester,%20Feb,%202024,%20CSE.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CSE/III SEMESTER/February 2024/Computing Using Python  B.E. III-Semester, Feb, 2024, CSE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:20:43.198732+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CSE/III%20SEMESTER/February%202024/Computing%20Using%20Python%20%20B.E.%20III-Semester,%20Feb~-2024,%20CSE.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CSE/III SEMESTER/February 2024/Computing Using Python  B.E. III-Semester, Feb~-2024, CSE.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T11:20:56.708731+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CSE/III%20SEMESTER/February%202024/Data%20Structures%20%20B.E.%20(CSE%20&%20AIML)%20III-Sem%20Main%20&%20Backlog%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CSE/III SEMESTER/February 2024/Data Structures  B.E. (CSE & AIML) III-Sem Main & Backlog Feb.-2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE,AIML|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T11:21:10.641985+00:00"
     }
   }
 }
