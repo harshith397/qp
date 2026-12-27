@@ -4600,6 +4600,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T10:34:34.966242+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/MECH/IV%20SEMESTER/Kinematics%20of%20Machines,%20Mech,%20July%2020203,%20IV%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/MECH/IV SEMESTER/Kinematics of Machines, Mech, July 20203, IV Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:34:49.518013+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/MECH/IV%20SEMESTER/Machine%20Drawing,%20Mech,%20IV%20Sem,%20July%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/MECH/IV SEMESTER/Machine Drawing, Mech, IV Sem, July 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:35:02.983543+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/MECH/IV%20SEMESTER/Machine%20Drawing,%20Mech,%20July%202023,%20IV%20sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/MECH/IV SEMESTER/Machine Drawing, Mech, July 2023, IV sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:35:16.691017+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/MECH/IV%20SEMESTER/Numerical%20Methods,%20Probability%20Statistics,%20Mech,%20IV%20Sem,%20July%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/MECH/IV SEMESTER/Numerical Methods, Probability Statistics, Mech, IV Sem, July 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:35:30.154001+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/MECH/IV%20SEMESTER/Principles%20of%20Data%20Structures,%20Mech,%20IV%20Sem,%20Aug%202023%20Main.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/MECH/IV SEMESTER/Principles of Data Structures, Mech, IV Sem, Aug 2023 Main.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:35:43.600193+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/MECH/IV%20SEMESTER/Principles%20of%20Data%20Structures,%20Mech,%20IV%20Sem,%20aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/MECH/IV SEMESTER/Principles of Data Structures, Mech, IV Sem, aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:35:57.422759+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/AIML/V%20SEMESTER/JUNE%202023/Artificial%20Intelligence,%20AIML,%20V%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/AIML/V SEMESTER/JUNE 2023/Artificial Intelligence, AIML, V Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:36:11.099600+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/AIML/VI%20SEMESTER/JULY%202023/Artificial%20Intelligence%20and%20machine%20Learning,%20AIML,%20June%202023,%20VI%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/AIML/VI SEMESTER/JULY 2023/Artificial Intelligence and machine Learning, AIML, June 2023, VI Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:36:24.744681+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/AIML/VI%20SEMESTER/JULY%202023/Artificial%20Intelligence%20and%20Mechine%20Learning,%20July%202023,%20AIML,%20VI%20sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/AIML/VI SEMESTER/JULY 2023/Artificial Intelligence and Mechine Learning, July 2023, AIML, VI sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:36:38.432434+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/AIML/VI%20SEMESTER/JULY%202023/Deep%20Learning,%20AIML,%20June%202023,%20VI%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/AIML/VI SEMESTER/JULY 2023/Deep Learning, AIML, June 2023, VI Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:36:51.918723+00:00"
     }
   }
 }
