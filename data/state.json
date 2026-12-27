@@ -8863,6 +8863,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T11:35:26.910593+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/I%20T/V%20SEMESTER/Febraury%202024/Computational%20Intelligence%20%20B.E.%20(I.T.%20%20Honours)%20V-Sem%20%20Jan.Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/I T/V SEMESTER/Febraury 2024/Computational Intelligence  B.E. (I.T.  Honours) V-Sem  Jan.Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:35:42.485860+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/I%20T/V%20SEMESTER/Febraury%202024/Data%20Communication%20and%20Computer%20Networks,%20IT,%20V%20Sem,%20Feb%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/I T/V SEMESTER/Febraury 2024/Data Communication and Computer Networks, IT, V Sem, Feb 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:35:56.882344+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/I%20T/V%20SEMESTER/Febraury%202024/Fundamentals%20of%20Object%20Oriented%20Programming%20(OE-IIl)%20%20%20B.E.%20V-Semester,%20IT,%20Feb-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/I T/V SEMESTER/Febraury 2024/Fundamentals of Object Oriented Programming (OE-IIl)   B.E. V-Semester, IT, Feb-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:36:11.496779+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/I%20T/V%20SEMESTER/Febraury%202024/Microprocessor%20and%20Interfacing%20B.E.%20(I.T.)%20V-Semester%20Main%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/I T/V SEMESTER/Febraury 2024/Microprocessor and Interfacing B.E. (I.T.) V-Semester Main Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:36:26.100842+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/I%20T/V%20SEMESTER/Febraury%202024/Operating%20Systems%20B.E.%20(I.T.)%20V-Semester%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/I T/V SEMESTER/Febraury 2024/Operating Systems B.E. (I.T.) V-Semester Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:36:40.729858+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/I%20T/V%20SEMESTER/Febraury%202024/Spatial%20Information%20Technology%20(OE-IlI),%20IT,%20B.E.%20V-Semester%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/I T/V SEMESTER/Febraury 2024/Spatial Information Technology (OE-IlI), IT, B.E. V-Semester Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:36:55.313103+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/I%20T/V%20SEMESTER/Febraury%202024/Web%20Design%20(OE-III)%20B.E.%20V-Semester%20Feb.-2024,%20IT.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/I T/V SEMESTER/Febraury 2024/Web Design (OE-III) B.E. V-Semester Feb.-2024, IT.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:37:09.822728+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/MECHANICAL/V%20SEMESTER/February%202024/CAD-CAM%20B.E.%20(Mech.%20Engg.)%20V-Semester,%20Jan.Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/MECHANICAL/V SEMESTER/February 2024/CAD-CAM B.E. (Mech. Engg.) V-Semester, Jan.Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:37:24.961980+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/MECHANICAL/V%20SEMESTER/February%202024/Design%20of%20Machine%20Elements%20%20B.E.%20(Mech.%20Engg.)%20V-Sem%20Main%20&%20Backlog%20%20Feb-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/MECHANICAL/V SEMESTER/February 2024/Design of Machine Elements  B.E. (Mech. Engg.) V-Sem Main & Backlog  Feb-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:37:40.029286+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/MECHANICAL/V%20SEMESTER/February%202024/Dynamics%20of%20Machines%20%20B.E.%20(Mech.%20Engg.)%20V-Semester%20Feb.-202.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/MECHANICAL/V SEMESTER/February 2024/Dynamics of Machines  B.E. (Mech. Engg.) V-Semester Feb.-202.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:37:54.580818+00:00"
     }
   }
 }
