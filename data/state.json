@@ -10316,6 +10316,172 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T11:56:36.517980+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20(IT)%20II-Sem%20%20June-2024%20Python%20Programming.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE (IT) II-Sem  June-2024 Python Programming.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:56:51.671422+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20(IT)%20II-Sem%20June-2024%20Basic%20Electronics.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE (IT) II-Sem June-2024 Basic Electronics.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:57:05.764276+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20(IT)%20II-Sem,%20June-2024%20Structured%20Programming%20for%20Problem%20Solving.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE (IT) II-Sem, June-2024 Structured Programming for Problem Solving.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:57:19.907862+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20(Mech.Engg)%20II-Sem,%20June-2024%20Thermodynamics.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE (Mech.Engg) II-Sem, June-2024 Thermodynamics.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:57:34.032954+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II%20Sem%20June-2024%20-%20Engineering%20Physics%20(R-21)%20(Mech.%20Engg).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II Sem June-2024 - Engineering Physics (R-21) (Mech. Engg).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:57:48.365157+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem%20%20June-2024%20%20Differential%20Equations%20and%20Vector%20Calculus%20(Civil,%20EEE,%20ECE%20&%20Mech.).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem  June-2024  Differential Equations and Vector Calculus (Civil, EEE, ECE & Mech.).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL,EEE,ECE,MECH|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "EEE",
+          "ECE",
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:58:04.546848+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem%20%20June-2024%20%20Engineering%20Drawing-II%20(Common%20to%20Civil%20&%20Mech).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem  June-2024  Engineering Drawing-II (Common to Civil & Mech).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:58:19.404432+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem%20%20June-2024%20Material%20Chemistry%20(Common%20to%20CSE,%20AIML%20&%20IT).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem  June-2024 Material Chemistry (Common to CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML,IT|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:58:34.901835+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem%20%20June-2024%20Optics,%20Acoustics%20and%20Sensors%20(Civil%20Engineering).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem  June-2024 Optics, Acoustics and Sensors (Civil Engineering).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:58:49.762638+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem%20%20June-2024%20Python%20Programming%20(Common%20to%20CSE%20&%20AIML).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem  June-2024 Python Programming (Common to CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:59:04.918347+00:00"
     }
   }
 }
