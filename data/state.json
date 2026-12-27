@@ -10824,6 +10824,171 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T12:03:55.450867+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Semester%20June-2024%20%20Basic%20Engineering%20Mechanics%20(IT,%20CSE).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Semester June-2024  Basic Engineering Mechanics (IT, CSE).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:04:10.490714+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE-II%20Sem%20June-2024-%20Material%20Chemistry%20(%20CSE,%20AIML%20&%20IT).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE-II Sem June-2024- Material Chemistry ( CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML,IT|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:04:25.140124+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE-II-Sem%20June-2024%20Basic%20Engineering%20Drawing%20(EEE%20&%20ECE).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE-II-Sem June-2024 Basic Engineering Drawing (EEE & ECE).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE,ECE|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE",
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:04:39.117049+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE-II-Sem%20June-2024%20Engineering%20Mechanics%20(Civil,%20Mech,%20EEE).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE-II-Sem June-2024 Engineering Mechanics (Civil, Mech, EEE).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH,CIVIL,EEE|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH",
+          "CIVIL",
+          "EEE"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:04:53.741131+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE-II-Sem%20June-2024-Basic%20Engineering%20Mechanics%20(IT,%20CSE).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/II SEMESTER/JUNE 2024/BE-II-Sem June-2024-Basic Engineering Mechanics (IT, CSE).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|I|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "I",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:05:07.902632+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FOURTH%20YEAR/AIML/VIII%20SEMESTER/MAY%202024/BE%20(CSE-AIML)%20VIII%20Sem%20%20May-2024-Advanced%20Databses%20(PE-VI).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FOURTH YEAR/AIML/VIII SEMESTER/MAY 2024/BE (CSE-AIML) VIII Sem  May-2024-Advanced Databses (PE-VI).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|VIII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VIII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:05:22.327241+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FOURTH%20YEAR/AIML/VIII%20SEMESTER/MAY%202024/BE%20(CSE-AIML)%20VIII-Sem%20May-2024-Image%20Processing%20(PE-V).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FOURTH YEAR/AIML/VIII SEMESTER/MAY 2024/BE (CSE-AIML) VIII-Sem May-2024-Image Processing (PE-V).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|VIII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VIII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:05:36.605858+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FOURTH%20YEAR/CIVIL/VII%20SEMESTER/MAY%202024/BE%20(Civil)%20VII-Sem%20Supply%20May%20June%202024-Water%20Resource%20Engineering.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FOURTH YEAR/CIVIL/VII SEMESTER/MAY 2024/BE (Civil) VII-Sem Supply May June 2024-Water Resource Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:05:50.732068+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FOURTH%20YEAR/CIVIL/VII%20SEMESTER/MAY%202024/BE%20(Civil)%20VII-Sem%20Suppy%20May%20June%202024-Finite%20Element%20Method.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FOURTH YEAR/CIVIL/VII SEMESTER/MAY 2024/BE (Civil) VII-Sem Suppy May June 2024-Finite Element Method.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:06:05.019015+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FOURTH%20YEAR/CIVIL/VII%20SEMESTER/MAY%202024/BE-VII%20Sem%20Supply%20May%20June%202024-Economics%20and%20Finance%20for%20Engineers%20(Civil).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FOURTH YEAR/CIVIL/VII SEMESTER/MAY 2024/BE-VII Sem Supply May June 2024-Economics and Finance for Engineers (Civil).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:06:19.500418+00:00"
     }
   }
 }
