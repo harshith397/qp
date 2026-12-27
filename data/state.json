@@ -14730,6 +14730,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T13:00:26.516812+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FOURTH%20YEAR/I%20T/VIII%20SEMESTER/MAY%202024/BE%20(IT)%20VIII-Sem%20%20May-2024-Software%20Project%20Management%20(PE-V).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FOURTH YEAR/I T/VIII SEMESTER/MAY 2024/BE (IT) VIII-Sem  May-2024-Software Project Management (PE-V).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VIII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VIII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:00:41.911345+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FOURTH%20YEAR/I%20T/VIII%20SEMESTER/MAY%202024/BE%20(IT)%20VIII-Sem%20May-2024%20Cloud%20Security%20(PE-VI).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FOURTH YEAR/I T/VIII SEMESTER/MAY 2024/BE (IT) VIII-Sem May-2024 Cloud Security (PE-VI).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VIII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VIII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:00:56.265626+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FOURTH%20YEAR/I%20T/VIII%20SEMESTER/MAY%202024/BE%20(IT)%20VIII-Sem%20May-2024%20Natural%20Language%20Processing%20(PE-V).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FOURTH YEAR/I T/VIII SEMESTER/MAY 2024/BE (IT) VIII-Sem May-2024 Natural Language Processing (PE-V).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VIII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VIII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:01:10.436576+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FOURTH%20YEAR/I%20T/VIII%20SEMESTER/MAY%202024/BE%20(IT)%20VIII-Sem%20May-2024-Agile%20Software%20Development%20(PE-VI).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FOURTH YEAR/I T/VIII SEMESTER/MAY 2024/BE (IT) VIII-Sem May-2024-Agile Software Development (PE-VI).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VIII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VIII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:01:24.428886+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FOURTH%20YEAR/I%20T/VIII%20SEMESTER/MAY%202024/BE%20(IT)%20VIII-Sem%20May-2024-Natural%20Language%20Processing%20(PE-V).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FOURTH YEAR/I T/VIII SEMESTER/MAY 2024/BE (IT) VIII-Sem May-2024-Natural Language Processing (PE-V).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VIII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VIII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:01:38.299328+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FOURTH%20YEAR/MECH/VII%20SEMESTER/MAY%202024/BE%20(Mech)%20VII-Sem%20Supply%20May%20June%202024-Addtive%20Manufacturing%20Technologies%20(PE-IV).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FOURTH YEAR/MECH/VII SEMESTER/MAY 2024/BE (Mech) VII-Sem Supply May June 2024-Addtive Manufacturing Technologies (PE-IV).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:01:52.821437+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FOURTH%20YEAR/MECH/VII%20SEMESTER/MAY%202024/BE%20(Mech)%20VII-Sem%20Supply%20May%20June%202024-Production%20and%20Operations%20Management%20(PE-III).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FOURTH YEAR/MECH/VII SEMESTER/MAY 2024/BE (Mech) VII-Sem Supply May June 2024-Production and Operations Management (PE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:02:07.084803+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FOURTH%20YEAR/MECH/VIII%20SEMESTER/MAY%202024/BE%20(Mech%20)%20VIII-Sem%20%20May-2024-Power%20Plant%20Engineering%20(PE-V).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FOURTH YEAR/MECH/VIII SEMESTER/MAY 2024/BE (Mech ) VIII-Sem  May-2024-Power Plant Engineering (PE-V).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VIII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VIII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:02:21.169821+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FOURTH%20YEAR/MECH/VIII%20SEMESTER/MAY%202024/BE%20(Mech)%20VIII-Sem%20May-2024%20Product%20Design%20and%20Development%20(PE-V).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FOURTH YEAR/MECH/VIII SEMESTER/MAY 2024/BE (Mech) VIII-Sem May-2024 Product Design and Development (PE-V).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VIII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VIII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:02:35.523353+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FOURTH%20YEAR/MECH/VIII%20SEMESTER/MAY%202024/BE%20(Mech)%20VIII-Sem%20May-2024-Product%20Life%20Cycle%20Management%20(PE-VI).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FOURTH YEAR/MECH/VIII SEMESTER/MAY 2024/BE (Mech) VIII-Sem May-2024-Product Life Cycle Management (PE-VI).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VIII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VIII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:02:49.541328+00:00"
     }
   }
 }
