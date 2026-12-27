@@ -8215,6 +8215,172 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T11:25:47.769111+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/I%20T/III%20SEMESTER/Febraury%202024/Discrete%20Mathematics%20%20B.E.%20III-Sem,%20IT%20Jan%20&%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/I T/III SEMESTER/Febraury 2024/Discrete Mathematics  B.E. III-Sem, IT Jan & Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:26:02.594988+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/I%20T/III%20SEMESTER/Febraury%202024/Mastering%20Leadership%20(OE-I),%20IT,%20%20%20B.E%20.%20III-Sem%20Main%20%20Feb-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/I T/III SEMESTER/Febraury 2024/Mastering Leadership (OE-I), IT,   B.E . III-Sem Main  Feb-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:26:16.591992+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/I%20T/III%20SEMESTER/Febraury%202024/Object%20Oriented%20Programming%20%20B.E.%20(I.T.)%20III-Semr%20Main%20%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/I T/III SEMESTER/Febraury 2024/Object Oriented Programming  B.E. (I.T.) III-Semr Main  Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:26:30.809865+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/I%20T/III%20SEMESTER/Febraury%202024/Principles%20of%20Python%20Programming,%20IT,%20%20%20B.E.%20III-Semester%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/I T/III SEMESTER/Febraury 2024/Principles of Python Programming, IT,   B.E. III-Semester Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:26:44.959379+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/I%20T/III%20SEMESTER/Febraury%202024/Problem%20Solving%20through%20Programming%20using%20C,%20IT.%20III-Semester,%20Feb-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/I T/III SEMESTER/Febraury 2024/Problem Solving through Programming using C, IT. III-Semester, Feb-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:26:59.338153+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/I%20T/III%20SEMESTER/Febraury%202024/Programming%20Essentials%20in%20Python,%20IT%20%20B.E.%20III-Semester%20Feb-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/I T/III SEMESTER/Febraury 2024/Programming Essentials in Python, IT  B.E. III-Semester Feb-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:27:13.602955+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/MECHANICAL/III%20SEMESTER/February%202024/Applied%20Thermodynamics%20B.E.%20(Mech.%20Engg.)%20III-Semester%20Backlog%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/MECHANICAL/III SEMESTER/February 2024/Applied Thermodynamics B.E. (Mech. Engg.) III-Semester Backlog Feb.-2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|MECH|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T11:27:27.924774+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/MECHANICAL/III%20SEMESTER/February%202024/Fundamentals%20of%20Unmanned%20Aerial%20Vehicles%20(OE-I)%20%20B.E.%20III-Sem%20%20Jan%20&%20Feb.-2024,%20MECH.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/MECHANICAL/III SEMESTER/February 2024/Fundamentals of Unmanned Aerial Vehicles (OE-I)  B.E. III-Sem  Jan & Feb.-2024, MECH.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|MECH|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T11:27:42.304098+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/MECHANICAL/III%20SEMESTER/February%202024/Introduction%20to%20Industrial%20Robotics%20%20B.E.%20III-Semester,%20Feb.%202024,%20Mech.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/MECHANICAL/III SEMESTER/February 2024/Introduction to Industrial Robotics  B.E. III-Semester, Feb. 2024, Mech.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|MECH|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T11:27:56.505336+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/MECHANICAL/III%20SEMESTER/February%202024/Materials%20Engineering%20%20B.E.%20(Mech.%20Engg.)%20III-Semester,%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/MECHANICAL/III SEMESTER/February 2024/Materials Engineering  B.E. (Mech. Engg.) III-Semester, Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:28:11.098948+00:00"
     }
   }
 }
