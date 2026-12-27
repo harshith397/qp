@@ -5880,6 +5880,168 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T10:52:50.823244+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/VI%20SEMESTER/JULY%202023/Skill%20Development%20Course,%20VI%20sem,%20June%202023,%20I%20T.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/VI SEMESTER/JULY 2023/Skill Development Course, VI sem, June 2023, I T.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ALL|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T10:53:05.616643+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/VI%20SEMESTER/JULY%202023/Web%20Application%20Development%20and%20Security,%20June%202023,%20VI%20Sem,%20I%20T.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/VI SEMESTER/JULY 2023/Web Application Development and Security, June 2023, VI Sem, I T.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:53:19.486784+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/VI%20SEMESTER/JULY%202023/Web%20Technologies,%20I%20T,%20June%202023,%20VI%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/VI SEMESTER/JULY 2023/Web Technologies, I T, June 2023, VI Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:53:33.342852+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/MECH/V%20SEMESTER/JUNE%202023/CAD%20CAM,%20June,%202023,%20Mech,%20V%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/MECH/V SEMESTER/JUNE 2023/CAD CAM, June, 2023, Mech, V Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:53:46.895349+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/MECH/V%20SEMESTER/JUNE%202023/CAD%20CAM,%20Mech,%20V%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/MECH/V SEMESTER/JUNE 2023/CAD CAM, Mech, V Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:54:00.713845+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/MECH/V%20SEMESTER/JUNE%202023/Design%20of%20Machine%20Elements,%20Mech,%20June%202023,%20Mech,%20V%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/MECH/V SEMESTER/JUNE 2023/Design of Machine Elements, Mech, June 2023, Mech, V Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:54:14.517595+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/MECH/V%20SEMESTER/JUNE%202023/Dynamics%20of%20Machines,%20%20V%20Sem,%20Mech,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/MECH/V SEMESTER/JUNE 2023/Dynamics of Machines,  V Sem, Mech, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:54:28.327928+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/MECH/V%20SEMESTER/JUNE%202023/Heat%20Transfer,%20Mech,%20June%202023,%20V%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/MECH/V SEMESTER/JUNE 2023/Heat Transfer, Mech, June 2023, V Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:54:42.244642+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/MECH/V%20SEMESTER/JUNE%202023/Manufacturing%20Process,%20Mech,%20June%202023,%20V%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/MECH/V SEMESTER/JUNE 2023/Manufacturing Process, Mech, June 2023, V Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:54:56.080134+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/MECH/VI%20SEMESTER/JULY%202023/Additive%20Manufacturing%20and%20Its%20Applications,%20June%202023,%20VI%20Sem,%20Mech.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/MECH/VI SEMESTER/JULY 2023/Additive Manufacturing and Its Applications, June 2023, VI Sem, Mech.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:55:10.073804+00:00"
     }
   }
 }
