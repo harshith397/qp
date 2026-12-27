@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import collegeLogo from "./assets/clg_logo.svg";
+import SmartSelect from "./components/SmartSelect";
 
 const SEM_ORDER = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"];
 
@@ -25,10 +26,10 @@ export default function App() {
   const [data, setData] = useState(null);
   const [error, setError] = useState("");
   const [view, setView] = useState("indexed"); // "indexed" | "unidentified"
-  const [programme, setProgramme] = useState("");
-  const [department, setDepartment] = useState("");
-  const [semester, setSemester] = useState("");
-  const [year, setYear] = useState("");
+  const [selectedProgram, setSelectedProgram] = useState("");
+  const [selectedDept, setSelectedDept] = useState("");
+  const [selectedSem, setSelectedSem] = useState("");
+  const [selectedYear, setSelectedYear] = useState("");
   const [query, setQuery] = useState("");
 
   useEffect(() => {
@@ -46,31 +47,44 @@ export default function App() {
   const unidentified = useMemo(() => data?.unidentified ?? [], [data]);
   const stats = data?.stats ?? {};
 
-  const programmes = useMemo(
-    () => Object.keys(tree).filter((k) => Object.keys(tree[k] || {}).length > 0).sort(),
+  const availablePrograms = useMemo(
+    () =>
+      Object.keys(tree)
+        .filter((k) => Object.keys(tree[k] || {}).length > 0)
+        .sort(),
     [tree],
   );
 
-  const departments = useMemo(() => {
-    if (!programme || !tree[programme]) return [];
-    return Object.keys(tree[programme]).sort();
-  }, [tree, programme]);
+  const availableDepts = useMemo(() => {
+    if (!selectedProgram || !tree[selectedProgram]) return [];
+    return Object.keys(tree[selectedProgram]).sort();
+  }, [tree, selectedProgram]);
 
-  const semesters = useMemo(() => {
-    if (!programme || !department || !tree[programme]?.[department]) return [];
-    return Object.keys(tree[programme][department]).sort((a, b) => semSortKey(a) - semSortKey(b));
-  }, [tree, programme, department]);
+  const availableSems = useMemo(() => {
+    if (!selectedProgram || !selectedDept || !tree[selectedProgram]?.[selectedDept])
+      return [];
+    return Object.keys(tree[selectedProgram][selectedDept]).sort(
+      (a, b) => semSortKey(a) - semSortKey(b),
+    );
+  }, [tree, selectedProgram, selectedDept]);
 
-  // Flatten filtered indexed items into clickable file-path rows
   const flatIndexed = useMemo(() => {
     const rows = [];
-    const progKeys = programme ? [programme] : Object.keys(tree);
+    const progKeys = selectedProgram ? [selectedProgram] : Object.keys(tree);
     for (const p of progKeys) {
       const deptObj = tree[p] || {};
-      const deptKeys = department ? (deptObj[department] ? [department] : []) : Object.keys(deptObj);
+      const deptKeys = selectedDept
+        ? deptObj[selectedDept]
+          ? [selectedDept]
+          : []
+        : Object.keys(deptObj);
       for (const d of deptKeys) {
         const semObj = deptObj[d] || {};
-        const semKeys = semester ? (semObj[semester] ? [semester] : []) : Object.keys(semObj);
+        const semKeys = selectedSem
+          ? semObj[selectedSem]
+            ? [selectedSem]
+            : []
+          : Object.keys(semObj);
         for (const s of semKeys) {
           for (const entry of semObj[s] || []) {
             rows.push({
@@ -85,9 +99,9 @@ export default function App() {
       }
     }
     return rows;
-  }, [tree, programme, department, semester]);
+  }, [tree, selectedProgram, selectedDept, selectedSem]);
 
-  const years = useMemo(() => {
+  const availableYears = useMemo(() => {
     const set = new Set();
     for (const r of flatIndexed) {
       if (r.year && r.year !== "UNIDENTIFIED") set.add(String(r.year));
@@ -99,14 +113,15 @@ export default function App() {
     const q = query.trim().toLowerCase();
     const base = view === "indexed" ? flatIndexed : unidentified;
     const filtered = base.filter((row) => {
-      if (view === "indexed" && year && String(row.year) !== year) return false;
+      if (view === "indexed" && selectedYear && String(row.year) !== selectedYear)
+        return false;
       if (!q) return true;
-      const hay = `${row.path || ""} ${row.title || ""} ${row.department || ""} ${row.semester || ""} ${row.year || ""}`.toLowerCase();
+      const hay =
+        `${row.path || ""} ${row.title || ""} ${row.department || ""} ${row.semester || ""} ${row.year || ""}`.toLowerCase();
       return hay.includes(q);
     });
 
-    // Deduplicate identical URLs when viewing unfiltered paths
-    if (view === "indexed" && !department) {
+    if (view === "indexed" && !selectedDept) {
       const seen = new Set();
       return filtered.filter((r) => {
         if (seen.has(r.url)) return false;
@@ -115,128 +130,197 @@ export default function App() {
       });
     }
     return filtered;
-  }, [view, flatIndexed, unidentified, year, query, department]);
+  }, [view, flatIndexed, unidentified, selectedYear, query, selectedDept]);
 
-  const handleProgrammeChange = (val) => {
-    setProgramme(val);
-    setDepartment("");
-    setSemester("");
-    setYear("");
+  // Cascading handlers matching E:\sgpa-cal
+  const handleProgramChange = (value) => {
+    setSelectedProgram(value);
+    setSelectedDept("");
+    setSelectedSem("");
+    setSelectedYear("");
   };
 
-  const handleDepartmentChange = (val) => {
-    setDepartment(val);
-    setSemester("");
-    setYear("");
+  const handleDeptChange = (value) => {
+    setSelectedDept(value);
+    setSelectedSem("");
+    setSelectedYear("");
   };
 
-  const handleSemesterChange = (val) => {
-    setSemester(val);
-    setYear("");
+  const handleSemChange = (value) => {
+    setSelectedSem(value);
+    setSelectedYear("");
   };
 
   return (
-    <div className="app-container">
+    <div className="vce-page">
+      {/* Feedback Button (exact match to sgpa-cal) */}
+      <button
+        className="vce-feedback-btn"
+        onClick={() =>
+          window.open(
+            "https://github.com/harshith397/qp/issues",
+            "_blank",
+            "noopener,noreferrer",
+          )
+        }
+        title="Send Feedback"
+        aria-label="Send Feedback"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="16"
+          height="16"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2.5"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          style={{ transition: "stroke 0.2s ease" }}
+        >
+          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+        </svg>
+        <span>Feedback</span>
+      </button>
+
+      {/* Header (exact match to sgpa-cal) */}
       <header className="vce-header">
-        <img src={collegeLogo} alt="VCE Logo" className="vce-header-logo" />
-        <div>
+        <img src={collegeLogo} alt="College Logo" className="vce-header-logo" />
+        <div style={{ display: "flex", flexDirection: "column" }}>
           <h1 className="vce-header-title">Question Papers</h1>
-          <p className="vce-header-sub">
+          <span className="vce-header-subtitle">
             Vasavi College of Engineering
-            {data?.generated_at ? ` · Updated ${formatUpdated(data.generated_at)}` : ""}
-          </p>
+            {data?.generated_at ? ` · ${formatUpdated(data.generated_at)}` : ""}
+          </span>
         </div>
       </header>
 
-      <section className="filters-panel" aria-label="Filters">
+      {/* Cascading Selection Card (exact match to sgpa-cal) */}
+      <div className="vce-card">
         {view === "indexed" && (
-          <div className="filters-grid">
-            <select
-              className="vce-select"
-              value={programme}
-              onChange={(e) => handleProgrammeChange(e.target.value)}
-              aria-label="Programme"
-            >
-              <option value="">All Programmes</option>
-              {programmes.map((p) => (
-                <option key={p} value={p}>
-                  {p}
-                </option>
-              ))}
-            </select>
+          <>
+            <div style={{ marginBottom: "16px" }}>
+              <label htmlFor="program-select" className="vce-label">
+                1. Program
+              </label>
+              <SmartSelect
+                id="program-select"
+                value={selectedProgram}
+                onChange={handleProgramChange}
+                placeholder="Select program..."
+                options={[
+                  { label: "All programs", value: "" },
+                  ...availablePrograms.map((p) => ({ label: p, value: p })),
+                ]}
+              />
+            </div>
 
-            <select
-              className="vce-select"
-              value={department}
-              onChange={(e) => handleDepartmentChange(e.target.value)}
-              disabled={!programme}
-              aria-label="Department"
-            >
-              <option value="">All Departments</option>
-              {departments.map((d) => (
-                <option key={d} value={d}>
-                  {d}
-                </option>
-              ))}
-            </select>
+            {selectedProgram && (
+              <div
+                style={{
+                  marginBottom: "16px",
+                  animation: "fadeIn 0.3s ease",
+                }}
+              >
+                <label htmlFor="dept-select" className="vce-label">
+                  2. Department
+                </label>
+                <SmartSelect
+                  id="dept-select"
+                  value={selectedDept}
+                  onChange={handleDeptChange}
+                  placeholder="All departments"
+                  options={[
+                    { label: "All departments", value: "" },
+                    ...availableDepts.map((d) => ({ label: d, value: d })),
+                  ]}
+                />
+              </div>
+            )}
 
-            <select
-              className="vce-select"
-              value={semester}
-              onChange={(e) => handleSemesterChange(e.target.value)}
-              disabled={!department}
-              aria-label="Semester"
-            >
-              <option value="">All Semesters</option>
-              {semesters.map((s) => (
-                <option key={s} value={s}>
-                  Sem {s}
-                </option>
-              ))}
-            </select>
+            {selectedDept && (
+              <div
+                style={{
+                  marginBottom: "16px",
+                  animation: "fadeIn 0.3s ease",
+                }}
+              >
+                <label htmlFor="sem-select" className="vce-label">
+                  3. Semester
+                </label>
+                <SmartSelect
+                  id="sem-select"
+                  value={selectedSem}
+                  onChange={handleSemChange}
+                  placeholder="All semesters"
+                  options={[
+                    { label: "All semesters", value: "" },
+                    ...availableSems.map((s) => ({
+                      label: `Semester ${s}`,
+                      value: s,
+                    })),
+                  ]}
+                />
+              </div>
+            )}
 
-            <select
-              className="vce-select"
-              value={year}
-              onChange={(e) => setYear(e.target.value)}
-              aria-label="Year"
-            >
-              <option value="">All Years</option>
-              {years.map((y) => (
-                <option key={y} value={y}>
-                  {y}
-                </option>
-              ))}
-            </select>
-          </div>
+            {selectedSem && availableYears.length > 0 && (
+              <div
+                style={{
+                  marginBottom: "16px",
+                  animation: "fadeIn 0.3s ease",
+                }}
+              >
+                <label htmlFor="year-select" className="vce-label">
+                  4. Year
+                </label>
+                <SmartSelect
+                  id="year-select"
+                  value={selectedYear}
+                  onChange={setSelectedYear}
+                  placeholder="All years"
+                  options={[
+                    { label: "All years", value: "" },
+                    ...availableYears.map((y) => ({ label: y, value: y })),
+                  ]}
+                />
+              </div>
+            )}
+          </>
         )}
 
-        <input
-          type="search"
-          className="vce-search"
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-          placeholder="Search file path, subject, department, or year..."
-          aria-label="Search papers"
-        />
-      </section>
+        <div>
+          <label htmlFor="paper-search" className="vce-label">
+            Search
+          </label>
+          <input
+            id="paper-search"
+            type="search"
+            className="vce-search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Search file path, subject, or year..."
+          />
+        </div>
+      </div>
 
-      <div className="list-meta">
+      {/* Results meta & optional Unidentified toggle */}
+      <div className="vce-list-meta">
         <span>
           {error
             ? error
             : !data
               ? "Loading index..."
-              : `${visibleRows.length} ${visibleRows.length === 1 ? "link" : "links"}`}
+              : `${visibleRows.length} ${visibleRows.length === 1 ? "file" : "files"}`}
         </span>
 
         {unidentified.length > 0 && (
-          <div className="tab-toggle" role="tablist">
+          <div className="vce-tab-toggle" role="tablist">
             <button
               type="button"
               role="tab"
               aria-selected={view === "indexed"}
-              className={`tab-btn ${view === "indexed" ? "active" : ""}`}
+              className={`vce-tab-btn ${view === "indexed" ? "active" : ""}`}
               onClick={() => setView("indexed")}
             >
               Indexed ({stats.published_entries ?? 0})
@@ -245,7 +329,7 @@ export default function App() {
               type="button"
               role="tab"
               aria-selected={view === "unidentified"}
-              className={`tab-btn ${view === "unidentified" ? "active" : ""}`}
+              className={`vce-tab-btn ${view === "unidentified" ? "active" : ""}`}
               onClick={() => setView("unidentified")}
             >
               Unidentified ({unidentified.length})
@@ -254,28 +338,31 @@ export default function App() {
         )}
       </div>
 
+      {/* Plain clickable list of file paths (no card-per-paper) */}
       {error ? (
-        <div className="empty-state">{error}</div>
+        <div className="vce-card vce-empty-state">{error}</div>
       ) : !data ? (
-        <div className="empty-state">Loading question paper index...</div>
+        <div className="vce-card vce-empty-state">
+          Loading question paper index...
+        </div>
       ) : visibleRows.length === 0 ? (
-        <div className="empty-state">
+        <div className="vce-card vce-empty-state">
           {(stats.published_entries ?? 0) === 0 && view === "indexed"
-            ? "No papers published yet. Run Phase 1 to populate data/papers.json."
+            ? "No papers published yet."
             : "No matching PDF links found."}
         </div>
       ) : (
-        <ul className="paper-list">
+        <ul className="vce-paper-list" style={{ animation: "fadeIn 0.3s ease" }}>
           {visibleRows.map((row) => (
-            <li key={row.key || row.url} className="paper-row">
+            <li key={row.key || row.url} className="vce-paper-item">
               <a
                 href={row.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="paper-link"
+                className="vce-paper-link"
               >
-                <span className="paper-path">{row.path || row.title}</span>
-                <span className="paper-tag">
+                <span className="vce-paper-path">{row.path || row.title}</span>
+                <span className="vce-paper-meta">
                   {view === "indexed"
                     ? `${row.programme} · ${row.department} · Sem ${row.semester}${row.year ? ` · ${row.year}` : ""}`
                     : "Unidentified"}
@@ -287,8 +374,9 @@ export default function App() {
       )}
 
       {(stats.needs_vision > 0 || stats.vision_in_progress > 0) && (
-        <p className="footer-note">
-          {(stats.needs_vision || 0) + (stats.vision_in_progress || 0)} bundled/unclear PDF(s) queued for Phase 2 vision scanning.
+        <p className="vce-instruction-note">
+          {(stats.needs_vision || 0) + (stats.vision_in_progress || 0)} bundled /
+          unclear PDF(s) queued for vision scanning.
         </p>
       )}
     </div>
