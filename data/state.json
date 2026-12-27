@@ -560,6 +560,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T09:36:10.496310+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/I%20T/IV%20Semester/July%202022/Critical%20Thniking.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/I T/IV Semester/July 2022/Critical Thniking.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:36:24.971249+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/I%20T/IV%20Semester/July%202022/Data%20Structures%20and%20Algorithms.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/I T/IV Semester/July 2022/Data Structures and Algorithms.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:36:38.342328+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/I%20T/IV%20Semester/July%202022/Database%20Management%20Systems.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/I T/IV Semester/July 2022/Database Management Systems.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:36:51.769065+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/I%20T/IV%20Semester/July%202022/Design%20and%20Analysis%20of%20%20Algorithms.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/I T/IV Semester/July 2022/Design and Analysis of  Algorithms.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:37:05.373563+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/I%20T/IV%20Semester/July%202022/Digital%20Image%20Processing.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/I T/IV Semester/July 2022/Digital Image Processing.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:37:18.804667+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/I%20T/IV%20Semester/July%202022/Introduction%20to%20Scripting%20Languages.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/I T/IV Semester/July 2022/Introduction to Scripting Languages.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:37:32.361982+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/I%20T/IV%20Semester/July%202022/Numerical%20Methods.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/I T/IV Semester/July 2022/Numerical Methods.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:37:45.872707+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/I%20T/IV%20Semester/July%202022/Object%20Oriented%20Analysis%20and%20Design.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/I T/IV Semester/July 2022/Object Oriented Analysis and Design.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:37:59.837528+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/I%20T/IV%20Semester/July%202022/Object%20Oriented%20Programming%20using%20Java.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/I T/IV Semester/July 2022/Object Oriented Programming using Java.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:38:13.303042+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/I%20T/IV%20Semester/July%202022/Principles%20of%20Data%20Structures.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/I T/IV Semester/July 2022/Principles of Data Structures.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:38:26.693965+00:00"
     }
   }
 }
