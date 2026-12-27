@@ -7050,6 +7050,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T11:09:33.264200+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/ECE/VII%20SEMESTER/January%202024/Coding%20Theory%20and%20Techniques,%20ECE,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/ECE/VII SEMESTER/January 2024/Coding Theory and Techniques, ECE, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:09:48.271227+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/ECE/VII%20SEMESTER/January%202024/Digital%20Image%20and%20Video%20Processing,%20ECE,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/ECE/VII SEMESTER/January 2024/Digital Image and Video Processing, ECE, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:10:02.200300+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/ECE/VII%20SEMESTER/January%202024/FPGA%20Architectures%20and%20Applications,%20ECE,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/ECE/VII SEMESTER/January 2024/FPGA Architectures and Applications, ECE, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:10:16.333086+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/ECE/VII%20SEMESTER/January%202024/Microwave%20Engineering,%20ECE,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/ECE/VII SEMESTER/January 2024/Microwave Engineering, ECE, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:10:30.099863+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/ECE/VII%20SEMESTER/January%202024/Mobile%20Cellular%20Communication,%20ECE,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/ECE/VII SEMESTER/January 2024/Mobile Cellular Communication, ECE, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:10:43.979856+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/ECE/VII%20SEMESTER/January%202024/Network%20Security,%20ECE,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/ECE/VII SEMESTER/January 2024/Network Security, ECE, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:10:57.647642+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/ECE/VII%20SEMESTER/January%202024/Network%20Theory,%20ECE,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/ECE/VII SEMESTER/January 2024/Network Theory, ECE, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:11:11.408474+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/ECE/VII%20SEMESTER/January%202024/Satellite%20Communication,%20ECE,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/ECE/VII SEMESTER/January 2024/Satellite Communication, ECE, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:11:25.284587+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/ECE/VII%20SEMESTER/January%202024/Speech%20and%20Audio%20Signal%20Processing,%20ECE,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/ECE/VII SEMESTER/January 2024/Speech and Audio Signal Processing, ECE, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:11:39.446419+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/ECE/VII%20SEMESTER/January%202024/VLSI%20Design,%20ECE,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/ECE/VII SEMESTER/January 2024/VLSI Design, ECE, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:11:53.530854+00:00"
     }
   }
 }
