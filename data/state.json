@@ -16826,6 +16826,178 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T13:31:15.198793+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/MECH/VI%20SEMESTER/JUNE%202024/BE%20(Mech)%20VI-Sem%20June-2024-Metrology%20&%20Instrumentation.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/MECH/VI SEMESTER/JUNE 2024/BE (Mech) VI-Sem June-2024-Metrology & Instrumentation.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:31:30.136534+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/MECH/VI%20SEMESTER/JUNE%202024/BE%20VI-Sem%20June%202024-Additive%20Manufacturing%20and%20Its%20Applications%20(IOE-IV)%20MECH.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/MECH/VI SEMESTER/JUNE 2024/BE VI-Sem June 2024-Additive Manufacturing and Its Applications (IOE-IV) MECH.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:31:43.647117+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/LIbrary-Question%20Papers-15022025/BE%20and%20ME%20MTech-%20Quesiton%20Papers-15022025.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library Question Papers 15-02-2025/LIbrary-Question Papers-15022025/BE and ME MTech- Quesiton Papers-15022025.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "UNIDENTIFIED|ALL|UNIDENTIFIED|UNIDENTIFIED",
+      "path_result": {
+        "programme": "UNIDENTIFIED",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_programme",
+        "missing_semester",
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T13:31:57.357569+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-29012025%20M.E/ME%20MTech%20(CBCS)%20I%20Semester%20Main%20Exams-January%202020-English%20for%20Research%20Paper%20Writing.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-29012025 M.E/ME MTech (CBCS) I Semester Main Exams-January 2020-English for Research Paper Writing.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|ALL|I|UNIDENTIFIED",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "I",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T13:32:10.746249+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-29012025%20M.E/ME%20MTech%20(CBCS)%20I%20Semester%20Main%20Exams-January%202020-Final-29012025.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-29012025 M.E/ME MTech (CBCS) I Semester Main Exams-January 2020-Final-29012025.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|ALL|I|UNIDENTIFIED",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "I",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T13:32:24.120901+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-29012025%20M.E/ME%20MTech%20(CBCS)%20I%20Semester%20Main%20Exams-January%202020-Skill%20Development%20Course-I.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-29012025 M.E/ME MTech (CBCS) I Semester Main Exams-January 2020-Skill Development Course-I.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|ALL|I|UNIDENTIFIED",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "I",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T13:32:37.448048+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-29012025%20M.E/ME%20MTech%20(CBCS)%20I%20Semester%20Main%20Exams-July%202021-Skill%20Development%20Course-I.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-29012025 M.E/ME MTech (CBCS) I Semester Main Exams-July 2021-Skill Development Course-I.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|UNIDENTIFIED|I|2021",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "I",
+        "year": 2021
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-27T13:32:50.972884+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-29012025%20M.E/ME%20MTech%20(CBCS)%20II%20Semester%20Main%20Exams-January%202021-1-Final-29012025.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-29012025 M.E/ME MTech (CBCS) II Semester Main Exams-January 2021-1-Final-29012025.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|ALL|II|2021",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "II",
+        "year": 2021
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:33:04.836761+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-29012025%20M.E/ME%20MTech%20(CBCS)%20II%20Semester%20Main%20Exams-January%202021-Final-29012025.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-29012025 M.E/ME MTech (CBCS) II Semester Main Exams-January 2021-Final-29012025.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|ALL|II|2021",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "II",
+        "year": 2021
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:33:18.470783+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-29012025%20M.E/ME%20MTech%20(CBCS)%20II%20Semester%20Makeup%20Examinations%20July%20August-2019.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-29012025 M.E/ME MTech (CBCS) II Semester Makeup Examinations July August-2019.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|ALL|II|2019",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "II",
+        "year": 2019
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:33:31.758002+00:00"
     }
   }
 }
