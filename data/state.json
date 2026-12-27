@@ -7879,6 +7879,180 @@
         "sem_year_mismatch(II_Year_vs_VI)"
       ],
       "updated_at": "2026-12-27T11:21:10.641985+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CSE/III%20SEMESTER/February%202024/Introduction%20to%20Python%20Programming%20(OE-I),%20CSE,%20B.E.%20III-Sem%20%20Jan%20&%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CSE/III SEMESTER/February 2024/Introduction to Python Programming (OE-I), CSE, B.E. III-Sem  Jan & Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:21:25.356410+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CSE/III%20SEMESTER/February%202024/Introduction%20to%20Python%20Programming,%20CSE%20III-Semester%20Feb-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CSE/III SEMESTER/February 2024/Introduction to Python Programming, CSE III-Semester Feb-2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T11:21:38.650741+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CSE/III%20SEMESTER/February%202024/Mathematical%20Programming%20for%20Engineers,%20CSE%20%20B.E.%20III-Semester%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CSE/III SEMESTER/February 2024/Mathematical Programming for Engineers, CSE  B.E. III-Semester Feb.-2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T11:21:52.197881+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CSE/III%20SEMESTER/February%202024/Microprocessors,%20Microcontrollers%20&%20Interfacing%20%20%20B.E.%20(CSE%20&%20AIML)%20III-Sem,%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CSE/III SEMESTER/February 2024/Microprocessors, Microcontrollers & Interfacing   B.E. (CSE & AIML) III-Sem, Feb.-2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE,AIML|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T11:22:06.275336+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CSE/III%20SEMESTER/February%202024/Object%20Oriented%20Programming%20%20B.E.%20(CSE%20&%20AIML)%20III-Semester%20Main%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CSE/III SEMESTER/February 2024/Object Oriented Programming  B.E. (CSE & AIML) III-Semester Main Feb.-2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE,AIML|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T11:22:20.380583+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/ECE/III%20SEMESTER/February%202024/Complex%20Variables%20(OE-I)%20%20B.E.%20III-Sem,%20ECE%20%20Jan%20&%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/ECE/III SEMESTER/February 2024/Complex Variables (OE-I)  B.E. III-Sem, ECE  Jan & Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:22:33.955395+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/ECE/III%20SEMESTER/February%202024/Digital%20Logic%20Design%20%20%20B.E.%20(E.C.E.)%20III-Semester,%20Feb-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/ECE/III SEMESTER/February 2024/Digital Logic Design   B.E. (E.C.E.) III-Semester, Feb-2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T11:22:47.450279+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/ECE/III%20SEMESTER/February%202024/Electronic%20Devices%20%20B.E.%20(E.C.E.)%20III-Semester,%20Jan.Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/ECE/III SEMESTER/February 2024/Electronic Devices  B.E. (E.C.E.) III-Semester, Jan.Feb.-2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T11:23:00.802151+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/ECE/III%20SEMESTER/February%202024/Network%20Analysis%20and%20Transmission%20Line%20%20B.E.%20(E.C.E.)%20III-Semester,%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/ECE/III SEMESTER/February 2024/Network Analysis and Transmission Line  B.E. (E.C.E.) III-Semester, Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:23:14.589049+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/ECE/III%20SEMESTER/February%202024/Non-Conventional%20Energy%20Sources%20(OE-I)%20%20B.E.%20III-Sem%20%20Jan%20&%20Feb.-2024,%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/ECE/III SEMESTER/February 2024/Non-Conventional Energy Sources (OE-I)  B.E. III-Sem  Jan & Feb.-2024, ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:23:28.525341+00:00"
     }
   }
 }
