@@ -13735,6 +13735,177 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T12:46:04.606447+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II%20Sem%20June-2024%20-%20Engineering%20Physics%20(R-21)%20(Mech.%20Engg).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II Sem June-2024 - Engineering Physics (R-21) (Mech. Engg).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|I|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "I",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:46:19.937228+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem%20%20June-2024%20%20Differential%20Equations%20and%20Vector%20Calculus%20(Civil,%20EEE,%20ECE%20&%20Mech.).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem  June-2024  Differential Equations and Vector Calculus (Civil, EEE, ECE & Mech.).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL,EEE,ECE,MECH|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "EEE",
+          "ECE",
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:46:35.198705+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem%20%20June-2024%20%20Engineering%20Drawing-II%20(Common%20to%20Civil%20&%20Mech).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem  June-2024  Engineering Drawing-II (Common to Civil & Mech).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL,MECH|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:46:49.765848+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem%20%20June-2024%20Material%20Chemistry%20(Common%20to%20CSE,%20AIML%20&%20IT).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem  June-2024 Material Chemistry (Common to CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML,IT|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:47:04.435581+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem%20%20June-2024%20Optics,%20Acoustics%20and%20Sensors%20(Civil%20Engineering).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem  June-2024 Optics, Acoustics and Sensors (Civil Engineering).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:47:18.549694+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem%20%20June-2024%20Python%20Programming%20(Common%20to%20CSE%20&%20AIML).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem  June-2024 Python Programming (Common to CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:47:32.779043+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem%20%20June-2024-Basic%20Engineering%20Drawing%20(Common%20to%20EEE%20&%20ECE).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem  June-2024-Basic Engineering Drawing (Common to EEE & ECE).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:47:46.574693+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem%20%20June-2024-Engineering%20Mechanics%20(Common%20to%20Civil,%20Mech,%20EEE).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem  June-2024-Engineering Mechanics (Common to Civil, Mech, EEE).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH,CIVIL,EEE|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH",
+          "CIVIL",
+          "EEE"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:48:01.094728+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem%20June-2024%20%20Advanced%20Calculus%20(Common%20to%20CSE,%20AIML%20&%20IT).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem June-2024  Advanced Calculus (Common to CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML,IT|I|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "I",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:48:15.457064+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem%20June-2024%20%20Basic%20Electrical%20Engineering%20for%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem June-2024  Basic Electrical Engineering for ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:48:28.725857+00:00"
     }
   }
 }
