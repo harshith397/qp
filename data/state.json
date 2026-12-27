@@ -5080,6 +5080,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T10:41:27.101760+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/ECE/V%20SEMESTER/JUNE%202023/Analog%20and%20Digital%20Communication,%20ECE,%20June%202023,%20V%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/ECE/V SEMESTER/JUNE 2023/Analog and Digital Communication, ECE, June 2023, V Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:41:41.797575+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/ECE/V%20SEMESTER/JUNE%202023/Computer%20Organization%20and%20Architecture,%20ECE,%20June%202023,%20V%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/ECE/V SEMESTER/JUNE 2023/Computer Organization and Architecture, ECE, June 2023, V Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:41:55.186286+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/ECE/V%20SEMESTER/JUNE%202023/Data%20Communications%20and%20Computer%20Networks,%20June%202023,%20ECE,%20V%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/ECE/V SEMESTER/JUNE 2023/Data Communications and Computer Networks, June 2023, ECE, V Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:42:08.672126+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/ECE/V%20SEMESTER/JUNE%202023/Integrated%20Cirucuits%20and%20Applications,%20ECE,%20June%202023,%20V%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/ECE/V SEMESTER/JUNE 2023/Integrated Cirucuits and Applications, ECE, June 2023, V Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:42:22.138950+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/ECE/VI%20SEMESTER/JUNE%202023/Antennas%20and%20Wave%20Propogation,%20ECE,%20June%202023,%20VI%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/ECE/VI SEMESTER/JUNE 2023/Antennas and Wave Propogation, ECE, June 2023, VI Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:42:35.560572+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/ECE/VI%20SEMESTER/JUNE%202023/Antennas%20Wave%20Propogation,%20VI%20Sem,%20ECE,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/ECE/VI SEMESTER/JUNE 2023/Antennas Wave Propogation, VI Sem, ECE, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:42:49.178498+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/ECE/VI%20SEMESTER/JUNE%202023/Computer%20Networks,%20ECE,%20VI%20Sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/ECE/VI SEMESTER/JUNE 2023/Computer Networks, ECE, VI Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:43:02.565525+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/ECE/VI%20SEMESTER/JUNE%202023/Control%20System%20Engineering,%20ECE,%20VI%20Sem,%20July%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/ECE/VI SEMESTER/JUNE 2023/Control System Engineering, ECE, VI Sem, July 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:43:15.994702+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/ECE/VI%20SEMESTER/JUNE%202023/Control%20System%20Engineering,%20VI%20Sem,%20June%202023,%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/ECE/VI SEMESTER/JUNE 2023/Control System Engineering, VI Sem, June 2023, ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:43:29.446038+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/ECE/VI%20SEMESTER/JUNE%202023/Design%20Thinking,%20VI%20Sem,%20June%202023,%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/ECE/VI SEMESTER/JUNE 2023/Design Thinking, VI Sem, June 2023, ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:43:42.798374+00:00"
     }
   }
 }
