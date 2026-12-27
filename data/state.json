@@ -3788,6 +3788,168 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T10:22:59.965317+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/IV%20SEMESTER/AUGUST%202023/Probability%20Theory%20and%20Stochastic%20Process,%20ECE,%20IV%20Sem,%20Spply,%20Agu%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/IV SEMESTER/AUGUST 2023/Probability Theory and Stochastic Process, ECE, IV Sem, Spply, Agu 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:23:14.995117+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/IV%20SEMESTER/AUGUST%202023/Signal%20Analysis%20and%20Transform%20Techniques,%20IV%20Sem,%20July%202023,%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/IV SEMESTER/AUGUST 2023/Signal Analysis and Transform Techniques, IV Sem, July 2023, ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:23:28.560166+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/EEE/III%20SEMESTER/AUGUST%202023/Electronics%20Engineering-I,%20III%20Sem,%20supply%20Aug%202023,%20EEE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/EEE/III SEMESTER/AUGUST 2023/Electronics Engineering-I, III Sem, supply Aug 2023, EEE.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|EEE|IV|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T10:23:41.953678+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/EEE/IV%20SEMESTER/AUGUST%202023/Basic%20Electrical%20and%20Electronics%20Engineering,%20IV%20Sem,%20EEE,%20July%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/EEE/IV SEMESTER/AUGUST 2023/Basic Electrical and Electronics Engineering, IV Sem, EEE, July 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:23:55.586571+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/EEE/IV%20SEMESTER/AUGUST%202023/Data%20Structures%20Using%20C,%20EEE,%20IV-Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/EEE/IV SEMESTER/AUGUST 2023/Data Structures Using C, EEE, IV-Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:24:09.205788+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/EEE/IV%20SEMESTER/AUGUST%202023/DC%20Machines%20and%20Transformers,%20EEE,%20IV%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/EEE/IV SEMESTER/AUGUST 2023/DC Machines and Transformers, EEE, IV Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:24:22.755802+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/EEE/IV%20SEMESTER/AUGUST%202023/DC%20Machines%20and%20Transformers,%20July%202023,%20EEE,%20IV%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/EEE/IV SEMESTER/AUGUST 2023/DC Machines and Transformers, July 2023, EEE, IV Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:24:36.408456+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/EEE/IV%20SEMESTER/AUGUST%202023/Electrical%20Measurements%20&%20Instrumentation,%20EEE,%20IV%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/EEE/IV SEMESTER/AUGUST 2023/Electrical Measurements & Instrumentation, EEE, IV Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:24:50.157020+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/EEE/IV%20SEMESTER/AUGUST%202023/Electronics%20Engineering-II,%20EEE,%20IV%20Sem,%20July%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/EEE/IV SEMESTER/AUGUST 2023/Electronics Engineering-II, EEE, IV Sem, July 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:25:03.732009+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/EEE/IV%20SEMESTER/AUGUST%202023/Numerical%20Methods,%20Probability%20and%20Statistics,%20EEE,%20IV%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/EEE/IV SEMESTER/AUGUST 2023/Numerical Methods, Probability and Statistics, EEE, IV Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:25:17.680874+00:00"
     }
   }
 }
