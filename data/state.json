@@ -400,6 +400,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T09:33:53.598650+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/EEE/IV%20Semester/July%202022/DC%20Machines%20&%20Transformers.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/EEE/IV Semester/July 2022/DC Machines & Transformers.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:34:08.219087+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/EEE/IV%20Semester/July%202022/Digital%20Electronics.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/EEE/IV Semester/July 2022/Digital Electronics.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:34:22.142171+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/EEE/IV%20Semester/July%202022/Electrical%20Measurement%20and%20Instrumentation.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/EEE/IV Semester/July 2022/Electrical Measurement and Instrumentation.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:34:35.805955+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/EEE/IV%20Semester/July%202022/Electronics%20Engineering-II.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/EEE/IV Semester/July 2022/Electronics Engineering-II.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:34:49.235233+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/EEE/IV%20Semester/July%202022/Linear%20Integrated%20Circuits%20and%20Applicatioins.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/EEE/IV Semester/July 2022/Linear Integrated Circuits and Applicatioins.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:35:02.772651+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/EEE/IV%20Semester/July%202022/Power%20System-I.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/EEE/IV Semester/July 2022/Power System-I.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:35:16.341533+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/EEE/IV%20Semester/July%202022/Power%20Systems-II.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/EEE/IV Semester/July 2022/Power Systems-II.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:35:29.736752+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/EEE/IV%20Semester/July%202022/Programmable%20Logic%20Controllers.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/EEE/IV Semester/July 2022/Programmable Logic Controllers.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:35:43.215439+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/I%20T/IV%20Semester/July%202022/Automata,%20Languages%20and%20Computation.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/I T/IV Semester/July 2022/Automata, Languages and Computation.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:35:56.902673+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/I%20T/IV%20Semester/July%202022/Computer%20Organization.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/I T/IV Semester/July 2022/Computer Organization.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:36:10.496310+00:00"
     }
   }
 }
