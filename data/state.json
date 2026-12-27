@@ -21152,6 +21152,170 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T17:00:21.863451+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20V-Semester%20Supple%20June%20-2025.%20Integrated%20Circuits%20and%20Applications%20(R-22).pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) V-Semester Supple June -2025. Integrated Circuits and Applications (R-22).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:00:37.055172+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20VI-Semester%20Advanced%20Supplementary%20Examinations,%20July-2025%20Digital%20Signal%20Processing.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) VI-Semester Advanced Supplementary Examinations, July-2025 Digital Signal Processing.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:00:50.628408+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20VI-Semester%20Advanced%20Supply,%20July-2025%20Computer%20Networks.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) VI-Semester Advanced Supply, July-2025 Computer Networks.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T17:01:03.938939+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20VI-Semester%20Advanced%20Supply,%20July-2025%20Control%20Systems%20Engineering.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) VI-Semester Advanced Supply, July-2025 Control Systems Engineering.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T17:01:17.244876+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20VI-Semester%20Backlog%20May-2025%20Microprocessors%20and%20Microcontrollers.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) VI-Semester Backlog May-2025 Microprocessors and Microcontrollers.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:01:30.992687+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20VI-Semester%20Main%20&%20Backlog%20%20May%202025%20Digital%20Signal%20Processing.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) VI-Semester Main & Backlog  May 2025 Digital Signal Processing.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:01:44.825168+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20VI-Semester%20Main%20&%20Backlog%20Exams,%20MayJune-2025%20Computer%20Networks.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) VI-Semester Main & Backlog Exams, MayJune-2025 Computer Networks.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:01:58.575776+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Computer%20Organization%20and%20Architecture.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) VI-Semester Main & Backlog May 2025 Computer Organization and Architecture.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:02:12.647026+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20VI-Semester%20Main%20&%20Backlog%20May-2025%20Digital%20Signal%20Processing.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) VI-Semester Main & Backlog May-2025 Digital Signal Processing.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:02:26.707095+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20VII-Semester%20Supplementary%20Examinations,%20May-2025.%20VLSI%20Design.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) VII-Semester Supplementary Examinations, May-2025. VLSI Design.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:02:40.460413+00:00"
     }
   }
 }
