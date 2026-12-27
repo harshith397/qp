@@ -22628,6 +22628,174 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T17:20:45.052044+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(IT.)%20IV-Semester%20Main%20&%20Backlog%20Exams,%20MayJune-2025%20Full%20Stack%20Development.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (IT.) IV-Semester Main & Backlog Exams, MayJune-2025 Full Stack Development.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:21:00.010296+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(IT.)%20V-Semester%20Supple%20July-2025%20Operating%20Systems.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (IT.) V-Semester Supple July-2025 Operating Systems.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:21:13.375626+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(LT.)%20IV-Semester%20Main_&%20Backlog%20Exams,%20May%20June-2025%20Computer%20Organization.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (LT.) IV-Semester Main_& Backlog Exams, May June-2025 Computer Organization.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:21:27.259920+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(LT.)%20VI-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2025%20Embedded%20System%3B%20and%20IoT.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (LT.) VI-Semester Main & Backlog Examinations, MayJune-2025 Embedded System; and IoT.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:21:41.051208+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(LT.)%20VI-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Neural%20Networks%20and%20Deep%20Learning.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (LT.) VI-Semester Main & Backlog Exams, May June-2025 Neural Networks and Deep Learning.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:21:54.846631+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg)%20VI-Semester%20Advanced%20Supplementary%20Examinations,%20July-2025%20Refrigeration%20and%20Air%20Conditioning.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg) VI-Semester Advanced Supplementary Examinations, July-2025 Refrigeration and Air Conditioning.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:22:08.769101+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg)%20VI-Semester%20Advanced%20Supply,%20July-2025%20Dynamics%20of%20Machines.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg) VI-Semester Advanced Supply, July-2025 Dynamics of Machines.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|MECH|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T17:22:22.450763+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg)%20VI-Semester%20Advanced%20Supply,%20July-2025%20Machine%20Design.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg) VI-Semester Advanced Supply, July-2025 Machine Design.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|MECH|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T17:22:35.803936+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg)%20VI-Semester%20Advanced%20Supply,%20July-2025%20Metal%20Cutting%20and%20Machine%20Tools.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg) VI-Semester Advanced Supply, July-2025 Metal Cutting and Machine Tools.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|MECH|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T17:22:49.553438+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg)%20VI-Semester%20Advanced%20Supply,%20July-2025%20Metrology%20&%20Instrumentation.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg) VI-Semester Advanced Supply, July-2025 Metrology & Instrumentation.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|MECH|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T17:23:03.149077+00:00"
     }
   }
 }
