@@ -17514,6 +17514,170 @@
         "missing_year"
       ],
       "updated_at": "2026-12-27T13:40:33.339499+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(E.E.E.)%20V-Semester%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Microprocessors%20and%20Microcontroller%20Applications.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (E.E.E.) V-Semester Backlog Examinations, Dec.-2024 Jan-2025. Microprocessors and Microcontroller Applications.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:40:49.625117+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(E.E.E.)%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Control%20Systems.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (E.E.E.) V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Control Systems.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:41:04.131996+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(E.E.E.)%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Linear%20Integrated%20Circuits%20and%20Applications.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (E.E.E.) V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Linear Integrated Circuits and Applications.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:41:18.784032+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(I.T.)%20III-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Digital%20Electronics%20and%20Logic%20Design.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (I.T.) III-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Digital Electronics and Logic Design.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|IT|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T13:41:33.118331+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(I.T.)%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Computer%20Networks-1.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (I.T.) V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Computer Networks-1.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:41:47.682474+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(I.T.)%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Computer%20Networks.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (I.T.) V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Computer Networks.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:42:02.072889+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(IT.)%20III-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Digital%20Electronics%20and%20Logic%20Design.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (IT.) III-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Digital Electronics and Logic Design.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|IT|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T13:42:16.746926+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(Mech.%20Engg.)%20V-Semester%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Dynamics%20of%20Machines.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (Mech. Engg.) V-Semester Backlog Examinations, Dec.-2024 Jan-2025. Dynamics of Machines.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:42:31.557810+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(Mech.%20Engg.)%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Heat%20Transfer.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (Mech. Engg.) V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Heat Transfer.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:42:46.290624+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(Mech.%20Engg.)%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Kinematics%20of%20Machines.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-08042025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (Mech. Engg.) V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Kinematics of Machines.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:43:00.807148+00:00"
     }
   }
 }
