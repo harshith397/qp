@@ -15538,6 +15538,169 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T13:12:40.389827+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/SECOND%20YEAR/I%20T/IV%20SEMESTER/JULY%202024/BE%20IV-Sem%20June%20July%202024-Object%20Oriented%20Programming%20using%20Java%20(OE-II)%20I%20T.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/SECOND YEAR/I T/IV SEMESTER/JULY 2024/BE IV-Sem June July 2024-Object Oriented Programming using Java (OE-II) I T.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:12:55.913290+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/SECOND%20YEAR/I%20T/IV%20SEMESTER/JULY%202024/BE-IV%20Sem%20June%20July%202024-Skill%20Development%20Course-III-Aptitude%20(CSE,%20AIML%20&%20IT).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/SECOND YEAR/I T/IV SEMESTER/JULY 2024/BE-IV Sem June July 2024-Skill Development Course-III-Aptitude (CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:13:10.277320+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/SECOND%20YEAR/I%20T/IV%20SEMESTER/JULY%202024/BE-IV%20Sem%20June%20July%202024-Technical%20Writing%20and%20Professional%20Presentations%20(OE-II)%20I%20T.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/SECOND YEAR/I T/IV SEMESTER/JULY 2024/BE-IV Sem June July 2024-Technical Writing and Professional Presentations (OE-II) I T.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:13:24.304601+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/SECOND%20YEAR/MECH/IV%20SEMESTER/JULY%202024/BE%20IV-Sem%20%20June%20July%202024%20Kinematics%20and%20Dynamics%20of%20Robotics%20(OE-II)%20MECH.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/SECOND YEAR/MECH/IV SEMESTER/JULY 2024/BE IV-Sem  June July 2024 Kinematics and Dynamics of Robotics (OE-II) MECH.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:13:38.441675+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/SECOND%20YEAR/MECH/IV%20SEMESTER/JULY%202024/BE%20IV-Sem%20June%20July%202024-Operations%20Research%20(OE-II)%20MECH.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/SECOND YEAR/MECH/IV SEMESTER/JULY 2024/BE IV-Sem June July 2024-Operations Research (OE-II) MECH.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:13:52.366055+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/SECOND%20YEAR/MECH/IV%20SEMESTER/JULY%202024/BE-IV%20Sem%20%20June%20July%202024-Kinematics%20and%20Dynamics%20of%20Robotics%20(OE-II)%20MECH.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/SECOND YEAR/MECH/IV SEMESTER/JULY 2024/BE-IV Sem  June July 2024-Kinematics and Dynamics of Robotics (OE-II) MECH.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:14:06.931231+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/SECOND%20YEAR/MECH/IV%20SEMESTER/JULY%202024/BE-IV%20Sem%20June%20July%202024-Kinematics%20and%20Dynamics%20of%20Robotics%20(OE-II)%20MECH.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/SECOND YEAR/MECH/IV SEMESTER/JULY 2024/BE-IV Sem June July 2024-Kinematics and Dynamics of Robotics (OE-II) MECH.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:14:22.180086+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/SECOND%20YEAR/MECH/IV%20SEMESTER/JULY%202024/BE-IV%20Sem%20June%20July%202024-Operations%20Research%20(OE-II)%20MECH.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/SECOND YEAR/MECH/IV SEMESTER/JULY 2024/BE-IV Sem June July 2024-Operations Research (OE-II) MECH.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:14:36.272773+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/AIML/V%20SEMESTER/JULY%202024/BE%20V-Sem%20Supply%20June%20July%202024-Automata,%20Languages%20and%20Computation%20(CSE%20&%20AIML).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/AIML/V SEMESTER/JULY 2024/BE V-Sem Supply June July 2024-Automata, Languages and Computation (CSE & AIML).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|AIML,V|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-27T13:14:50.687042+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/AIML/V%20SEMESTER/JULY%202024/BE%20V-Sem%20Supply%20June%20July%202024-Computer%20Networks%20(Common%20to%20CSE%20&%20AIML).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/AIML/V SEMESTER/JULY 2024/BE V-Sem Supply June July 2024-Computer Networks (Common to CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML,CSE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML",
+          "CSE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:15:04.898019+00:00"
     }
   }
 }
