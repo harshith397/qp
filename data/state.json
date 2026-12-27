@@ -13091,6 +13091,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T12:36:39.046765+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/EEE/VI%20SEMESTER/JUNE%202024/BE%20(EEE)%20VI-Sem%20June-2024-Signals%20and%20Systems.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/EEE/VI SEMESTER/JUNE 2024/BE (EEE) VI-Sem June-2024-Signals and Systems.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:36:54.358537+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/I%20T/V%20SEMESTER/JULY%202024/BE%20V-Sem%20Supply%20June%20July%202024-Spatial%20Information%20Technology%20(OE-III)%20I%20T.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/I T/V SEMESTER/JULY 2024/BE V-Sem Supply June July 2024-Spatial Information Technology (OE-III) I T.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:37:08.846483+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/I%20T/V%20SEMESTER/JULY%202024/BE-V-Sem%20Supply%20June%20July%202024-Artificial%20Intelligence%20(I%20T).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/I T/V SEMESTER/JULY 2024/BE-V-Sem Supply June July 2024-Artificial Intelligence (I T).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:37:23.508084+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/I%20T/VI%20SEMESTER/JUNE%202024/BE%20(IT)%20VI-Sem%20%20June-2024%20Embedded%20Systems%20and%20LoT%20(R-20%20&%20R-21).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/I T/VI SEMESTER/JUNE 2024/BE (IT) VI-Sem  June-2024 Embedded Systems and LoT (R-20 & R-21).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:37:38.231993+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/I%20T/VI%20SEMESTER/JUNE%202024/BE%20(IT)%20VI-Sem%20June-2024-Artificial%20Intelligence%20and%20Machine%20Learning.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/I T/VI SEMESTER/JUNE 2024/BE (IT) VI-Sem June-2024-Artificial Intelligence and Machine Learning.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:37:52.736744+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/I%20T/VI%20SEMESTER/JUNE%202024/BE%20(IT)%20VI-Sem%20June-2024-Neural%20Networks%20and%20Deep%20Learning.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/I T/VI SEMESTER/JUNE 2024/BE (IT) VI-Sem June-2024-Neural Networks and Deep Learning.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:38:07.129281+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/I%20T/VI%20SEMESTER/JUNE%202024/BE%20(IT-Honours)%20VI-Sem%20June-2024%20Unmanned%20Autonomous%20Navigation%20Systems.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/I T/VI SEMESTER/JUNE 2024/BE (IT-Honours) VI-Sem June-2024 Unmanned Autonomous Navigation Systems.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:38:21.308212+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/I%20T/VI%20SEMESTER/JUNE%202024/BE%20VI-Sem%20%20June-2024%20Project%20Management%20(OE-IV)%20I%20T.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/I T/VI SEMESTER/JUNE 2024/BE VI-Sem  June-2024 Project Management (OE-IV) I T.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:38:35.489822+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/I%20T/VI%20SEMESTER/JUNE%202024/BE%20VI-Sem%20June%202024-Critical%20Reasoning%20(OE-IV)%20I%20T.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/I T/VI SEMESTER/JUNE 2024/BE VI-Sem June 2024-Critical Reasoning (OE-IV) I T.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:38:49.479892+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/I%20T/VI%20SEMESTER/JUNE%202024/BE%20VI-Sem%20June%202024-Mathematical%20Programming%20for%20Numerical%20Computation%20(OE-IV)%20IT.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/I T/VI SEMESTER/JUNE 2024/BE VI-Sem June 2024-Mathematical Programming for Numerical Computation (OE-IV) IT.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:39:03.196452+00:00"
     }
   }
 }
