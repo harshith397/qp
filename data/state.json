@@ -1040,6 +1040,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T09:43:05.171342+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CIVIL/I%20SEMESTER/AUGUST%202023/Engineering%20Drawing-I,%20Civil,%20I%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CIVIL/I SEMESTER/AUGUST 2023/Engineering Drawing-I, Civil, I Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|I|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "I",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:43:20.667782+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CIVIL/I%20SEMESTER/AUGUST%202023/Human%20Values%20and%20Professional%20Ethics-I,%20Civil,%20I%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CIVIL/I SEMESTER/AUGUST 2023/Human Values and Professional Ethics-I, Civil, I Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|I|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "I",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:43:34.768241+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CIVIL/II%20SEMESTER/SEPTEMBER%202023/Differential%20Equations%20and%20Complex%20Analysis,%20Civil,%20II%20sem,%20%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CIVIL/II SEMESTER/SEPTEMBER 2023/Differential Equations and Complex Analysis, Civil, II sem,  Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:43:48.950402+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CIVIL/II%20SEMESTER/SEPTEMBER%202023/Engineering%20Drawing-II,%20Civil,%20Main,%20II%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CIVIL/II SEMESTER/SEPTEMBER 2023/Engineering Drawing-II, Civil, Main, II Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:44:03.510581+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CIVIL/II%20SEMESTER/SEPTEMBER%202023/Engineering%20Drawing-II,%20II%20Sem,%20Supply,%20Sept%202023,%20Civil.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CIVIL/II SEMESTER/SEPTEMBER 2023/Engineering Drawing-II, II Sem, Supply, Sept 2023, Civil.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:44:17.689156+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CIVIL/II%20SEMESTER/SEPTEMBER%202023/English%20Language%20and%20Communication,%20Civil,%20II%20Sem%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CIVIL/II SEMESTER/SEPTEMBER 2023/English Language and Communication, Civil, II Sem Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:44:31.725395+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CIVIL/II%20SEMESTER/SEPTEMBER%202023/Geology,%20Civil,%20II%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CIVIL/II SEMESTER/SEPTEMBER 2023/Geology, Civil, II Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:44:45.736394+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CIVIL/II%20SEMESTER/SEPTEMBER%202023/Geology,%20II%20Sem,%20Aug%202023,%20Civil.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CIVIL/II SEMESTER/SEPTEMBER 2023/Geology, II Sem, Aug 2023, Civil.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:44:59.626996+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CIVIL/II%20SEMESTER/SEPTEMBER%202023/Introduction%20to%20Entrepreneurship,%20Civil,%20II%20Sem,.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CIVIL/II SEMESTER/SEPTEMBER 2023/Introduction to Entrepreneurship, Civil, II Sem,.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:45:13.528778+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CIVIL/II%20SEMESTER/SEPTEMBER%202023/Optics,%20Acoustics%20and%20Sensors,%20Civil,%20II%20sem,%20Main,%20Sep%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CIVIL/II SEMESTER/SEPTEMBER 2023/Optics, Acoustics and Sensors, Civil, II sem, Main, Sep 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:45:27.648332+00:00"
     }
   }
 }
