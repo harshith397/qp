@@ -720,6 +720,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T09:38:26.693965+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/I%20T/IV%20Semester/July%202022/Principles%20of%20Python%20Programming.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/I T/IV Semester/July 2022/Principles of Python Programming.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:38:41.377092+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/I%20T/IV%20Semester/July%202022/Software%20Engineering.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/I T/IV Semester/July 2022/Software Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:38:54.840090+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/MECH/IV%20Semester/July%202022/Applied%20Thermodynamics.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/MECH/IV Semester/July 2022/Applied Thermodynamics.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:39:08.671320+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/MECH/IV%20Semester/July%202022/Basic%20Electrical%20&%20Electronic%20Engineering.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/MECH/IV Semester/July 2022/Basic Electrical & Electronic Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:39:22.442683+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/MECH/IV%20Semester/July%202022/Economic%20and%20Finance%20for%20Engineers.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/MECH/IV Semester/July 2022/Economic and Finance for Engineers.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:39:36.167972+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/MECH/IV%20Semester/July%202022/Heat%20Transfer.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/MECH/IV Semester/July 2022/Heat Transfer.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:39:49.727500+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/MECH/IV%20Semester/July%202022/Kinematics%20of%20Machines.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/MECH/IV Semester/July 2022/Kinematics of Machines.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:40:03.407044+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/MECH/IV%20Semester/July%202022/Materials%20Engineering.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/MECH/IV Semester/July 2022/Materials Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:40:16.943201+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/MECH/IV%20Semester/July%202022/Mechanics%20of%20Fluids%20and%20Hydraulic%20Machines.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/MECH/IV Semester/July 2022/Mechanics of Fluids and Hydraulic Machines.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:40:30.830711+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/MECH/IV%20Semester/July%202022/Optimization%20Methods.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/MECH/IV Semester/July 2022/Optimization Methods.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:40:44.402599+00:00"
     }
   }
 }
