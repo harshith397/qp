@@ -8381,6 +8381,168 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T11:28:11.098948+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/MECHANICAL/III%20SEMESTER/February%202024/Mechanics%20for%20Engineers,%20Mech,%20B.E.%20III-Semester%20Bridge%20Course,%20Feb-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/MECHANICAL/III SEMESTER/February 2024/Mechanics for Engineers, Mech, B.E. III-Semester Bridge Course, Feb-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:28:26.892117+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/MECHANICAL/III%20SEMESTER/February%202024/Mechanics%20of%20Materials%20%20B.E.%20(Mech.%20Engg.)%20III-Semr%20%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/MECHANICAL/III SEMESTER/February 2024/Mechanics of Materials  B.E. (Mech. Engg.) III-Semr  Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:28:41.047247+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/MECHANICAL/III%20SEMESTER/February%202024/Programming%20for%20Engineers%20%20B.E.%20(Mech.%20Engg.)%20III-Semester%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/MECHANICAL/III SEMESTER/February 2024/Programming for Engineers  B.E. (Mech. Engg.) III-Semester Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:28:55.401060+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/MECHANICAL/III%20SEMESTER/February%202024/Thermodynamics%20B.E.%20(Mech.%20Engg.)%20III-Semester%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/MECHANICAL/III SEMESTER/February 2024/Thermodynamics B.E. (Mech. Engg.) III-Semester Feb.-2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|MECH|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-27T11:29:09.725141+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/AIML/V%20SEMESTER/February%202024/Artificial%20Intelligence%20%20B.E.%20(AIML)%20V-Sem%20%20Jan%20&%20Feb%20%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/AIML/V SEMESTER/February 2024/Artificial Intelligence  B.E. (AIML) V-Sem  Jan & Feb  2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:29:24.050562+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/AIML/V%20SEMESTER/February%202024/Full%20Stack%20Web%20Development%20%20%20B.E.%20(AIML)%20V-Sem%20Main,%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/AIML/V SEMESTER/February 2024/Full Stack Web Development   B.E. (AIML) V-Sem Main, Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:29:38.077137+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/CIVIL/V%20SEMESTER/Febraury%202024/Basics%20of%20Entrepreneurship%20(OE-III),%20Civil%20%20B.E.%20V-Sem%20%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/CIVIL/V SEMESTER/Febraury 2024/Basics of Entrepreneurship (OE-III), Civil  B.E. V-Sem  Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:29:52.867767+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/CIVIL/V%20SEMESTER/Febraury%202024/Design%20Thinking%20(OE-III)%20%20B.E.%20V-Semester%20Main%20&%20Backlog.%20Feb-2024,%20Civil.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/CIVIL/V SEMESTER/Febraury 2024/Design Thinking (OE-III)  B.E. V-Semester Main & Backlog. Feb-2024, Civil.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:30:07.837467+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/CIVIL/V%20SEMESTER/Febraury%202024/Economics%20and%20Finance%20for%20Engineers,%20V%20Sem%20Civil,%20Feb%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/CIVIL/V SEMESTER/Febraury 2024/Economics and Finance for Engineers, V Sem Civil, Feb 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:30:21.857091+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/THIRD%20YEAR/CIVIL/V%20SEMESTER/Febraury%202024/Environmental%20Engineering%20%20B.E.%20(Civil%20Engg.)%20V-Semester%20Main,%20Feb.-2024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/THIRD YEAR/CIVIL/V SEMESTER/Febraury 2024/Environmental Engineering  B.E. (Civil Engg.) V-Semester Main, Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:30:36.295732+00:00"
     }
   }
 }
