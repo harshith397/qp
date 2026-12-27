@@ -22468,6 +22468,166 @@
         "missing_year"
       ],
       "updated_at": "2026-12-27T17:18:29.674892+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20VII-Semester%20Supple%20May-2025.%20Distributed%20Systems%20and%20Cloud%20Computing.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) VII-Semester Supple May-2025. Distributed Systems and Cloud Computing.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|IT|VII|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:18:44.287241+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20VIII-Semester%20Main%20&%20Backlog%20%20May-2025%20Information%20Security%20(PE-III).pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) VIII-Semester Main & Backlog  May-2025 Information Security (PE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:18:57.498536+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Computer%20Vision%20(PE-III).pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) VIII-Semester Main & Backlog May-2025 Computer Vision (PE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:19:10.701392+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Generative%20AI%20(PE-IV).pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) VIII-Semester Main & Backlog May-2025 Generative AI (PE-IV).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:19:23.997647+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Software%20Project%20Management%20(PE-III).pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) VIII-Semester Main & Backlog May-2025 Software Project Management (PE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:19:37.509968+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Software%20Reuse%20Techniques%20(PE-IV).pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) VIII-Semester Main & Backlog May-2025 Software Reuse Techniques (PE-IV).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:19:50.950439+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(IT)%20VII-Semester%20Supplementary%20Exams,%20May-2025%20Digital%20Image%20and%20Video%20Processing.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (IT) VII-Semester Supplementary Exams, May-2025 Digital Image and Video Processing.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:20:04.379994+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(IT.)%20II-Semester%20Main%20&%20Backlog%20July-2025%20Basic%20Electronics.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (IT.) II-Semester Main & Backlog July-2025 Basic Electronics.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:20:17.827245+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(IT.)%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2025%20Full%20Stack%20Development.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (IT.) IV-Semester Main & Backlog Examinations, MayJune-2025 Full Stack Development.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:20:31.355233+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(IT.)%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Computer%20Organization.pdf": {
+      "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (IT.) IV-Semester Main & Backlog Exams, May June-2025 Computer Organization.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T17:20:45.052044+00:00"
     }
   }
 }
