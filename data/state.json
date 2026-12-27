@@ -1680,6 +1680,170 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T09:52:31.538836+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/I%20T/II%20SEMESTER/SEPTEMBER%202023/Basic%20Electronics,%20I.T,%20II%20Sem,%20Sept%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/I T/II SEMESTER/SEPTEMBER 2023/Basic Electronics, I.T, II Sem, Sept 2023.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|IT,I T|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-27T09:52:46.951251+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/I%20T/II%20SEMESTER/SEPTEMBER%202023/Basic%20Electronics,%20IT,%20II%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/I T/II SEMESTER/SEPTEMBER 2023/Basic Electronics, IT, II Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:53:00.786843+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/I%20T/II%20SEMESTER/SEPTEMBER%202023/Basic%20Engineering%20Mechanics,%20IT,%20II%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/I T/II SEMESTER/SEPTEMBER 2023/Basic Engineering Mechanics, IT, II Sem, Aug 2023.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|IT,I|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-27T09:53:14.797984+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/I%20T/II%20SEMESTER/SEPTEMBER%202023/Differential%20Equation%20&%20Linear%20Algebra,%20I%20T,%20II%20Sem,%20Sep%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/I T/II SEMESTER/SEPTEMBER 2023/Differential Equation & Linear Algebra, I T, II Sem, Sep 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:53:28.715606+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/I%20T/II%20SEMESTER/SEPTEMBER%202023/Environmental%20Science,%20I%20T,%20II%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/I T/II SEMESTER/SEPTEMBER 2023/Environmental Science, I T, II Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ALL|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:53:42.508642+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/I%20T/II%20SEMESTER/SEPTEMBER%202023/Human%20Values%20and%20Professional%20Ethics-I,%20IT,%20II%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/I T/II SEMESTER/SEPTEMBER 2023/Human Values and Professional Ethics-I, IT, II Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:53:56.581801+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/I%20T/II%20SEMESTER/SEPTEMBER%202023/Python%20Programming,%20I%20T,%20II%20Sem,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/I T/II SEMESTER/SEPTEMBER 2023/Python Programming, I T, II Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:54:10.511169+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/MECH/II%20SEMESTER/AUGUST%202023/Engineering%20Drawing-II,%20II%20Sem,%20Mech,%20Aug%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/MECH/II SEMESTER/AUGUST 2023/Engineering Drawing-II, II Sem, Mech, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|I|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "I",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:54:24.642742+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/MECH/II%20SEMESTER/AUGUST%202023/Engineering%20Mathematics-II,%20Mech,%20II%20Sem,%20Sept%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/MECH/II SEMESTER/AUGUST 2023/Engineering Mathematics-II, Mech, II Sem, Sept 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|I|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "I",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:54:38.553859+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/MECH/II%20SEMESTER/AUGUST%202023/Engineering%20Mechanics,%20II%20Sem,%20Supply%20Sept%202023,%20Mech.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/MECH/II SEMESTER/AUGUST 2023/Engineering Mechanics, II Sem, Supply Sept 2023, Mech.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:54:52.472990+00:00"
     }
   }
 }
