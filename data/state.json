@@ -7370,6 +7370,170 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T11:14:13.073793+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/I%20T/VII%20SEMESTER/January%202024/Digital%20Image%20and%20Video%20Processing,%20IT,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/I T/VII SEMESTER/January 2024/Digital Image and Video Processing, IT, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:14:27.883667+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/I%20T/VII%20SEMESTER/January%202024/Information%20Retrievel%20Systems,%20IT,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/I T/VII SEMESTER/January 2024/Information Retrievel Systems, IT, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:14:41.755298+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/I%20T/VII%20SEMESTER/January%202024/Information%20Storage%20and%20Managament,%20IT,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/I T/VII SEMESTER/January 2024/Information Storage and Managament, IT, VII Sem, Jan 2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|IT|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T11:14:55.381079+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/I%20T/VII%20SEMESTER/January%202024/Neural%20Networks%20and%20Deep%20Learning,%20IT,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/I T/VII SEMESTER/January 2024/Neural Networks and Deep Learning, IT, VII Sem, Jan 2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|IT|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-27T11:15:09.252566+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/I%20T/VII%20SEMESTER/January%202024/Software%20Quality%20and%20Assurance,%20IT,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/I T/VII SEMESTER/January 2024/Software Quality and Assurance, IT, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:15:23.355980+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/I%20T/VII%20SEMESTER/January%202024/Software%20Testing,%20IT,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/I T/VII SEMESTER/January 2024/Software Testing, IT, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:15:37.129697+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/MECHANICAL/VII%20SEMESTER/January%202024/Additive%20Manufacturing%20Technology,%20Mech,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/MECHANICAL/VII SEMESTER/January 2024/Additive Manufacturing Technology, Mech, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:15:51.064799+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/MECHANICAL/VII%20SEMESTER/January%202024/Finite%20Element%20Analysis,%20Mech,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/MECHANICAL/VII SEMESTER/January 2024/Finite Element Analysis, Mech, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:16:05.052900+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/MECHANICAL/VII%20SEMESTER/January%202024/Nano-Technology,%20Mech,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/MECHANICAL/VII SEMESTER/January 2024/Nano-Technology, Mech, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:16:19.135834+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/MECHANICAL/VII%20SEMESTER/January%202024/Refrigeration%20and%20Air%20Conditioning,%20Mech,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/MECHANICAL/VII SEMESTER/January 2024/Refrigeration and Air Conditioning, Mech, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:16:33.242994+00:00"
     }
   }
 }
