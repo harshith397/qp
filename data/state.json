@@ -16184,6 +16184,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T13:22:02.304590+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/ECE/V%20SEMESTER/JULY%202024/BE-V%20Sem%20Supply%20June%20July%202024-Design%20Thinking%20(OE-III)%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/ECE/V SEMESTER/JULY 2024/BE-V Sem Supply June July 2024-Design Thinking (OE-III) ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:22:17.095876+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/ECE/VI%20SEMESTER/JUNE%202024/BE%20(ECE)%20VI%20Sem%20June-2024-Control%20Systems%20Engineering.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/ECE/VI SEMESTER/JUNE 2024/BE (ECE) VI Sem June-2024-Control Systems Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:22:30.689275+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/ECE/VI%20SEMESTER/JUNE%202024/BE%20(ECE)%20VI-Sem%20June%202024-Computer%20Organization%20and%20Architecture.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/ECE/VI SEMESTER/JUNE 2024/BE (ECE) VI-Sem June 2024-Computer Organization and Architecture.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:22:43.957464+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/ECE/VI%20SEMESTER/JUNE%202024/BE%20(ECE)%20VI-Sem%20June-2024-Computer%20Networks.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/ECE/VI SEMESTER/JUNE 2024/BE (ECE) VI-Sem June-2024-Computer Networks.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:22:57.395133+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/ECE/VI%20SEMESTER/JUNE%202024/BE%20(ECE)%20VI-Sem%20June-2024-Digital%20Signal%20Processing.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/ECE/VI SEMESTER/JUNE 2024/BE (ECE) VI-Sem June-2024-Digital Signal Processing.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:23:10.624217+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/ECE/VI%20SEMESTER/JUNE%202024/BE%20(ECE-Honours)%20VI-Sem%20June-2024-Advanced%20System%20Design.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/ECE/VI SEMESTER/JUNE 2024/BE (ECE-Honours) VI-Sem June-2024-Advanced System Design.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:23:23.825255+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/ECE/VI%20SEMESTER/JUNE%202024/BE%20VI-Sem%20June%202024-Introduction%20to%20Nano%20Technology%20(OE-IV)%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/ECE/VI SEMESTER/JUNE 2024/BE VI-Sem June 2024-Introduction to Nano Technology (OE-IV) ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:23:37.124189+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/ECE/VI%20SEMESTER/JUNE%202024/BE-VI%20Sem%20June%202024-Automatic%20Train%20Protection%20System-Kavach%20(OE-IV)%20ECE.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/ECE/VI SEMESTER/JUNE 2024/BE-VI Sem June 2024-Automatic Train Protection System-Kavach (OE-IV) ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:23:50.828009+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/EEE/V%20SEMESTER/JULY%202024/BE%20(EEE)%20V-Sem%20Supply%20%20June%20July%202024%20AC%20Machines.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/EEE/V SEMESTER/JULY 2024/BE (EEE) V-Sem Supply  June July 2024 AC Machines.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|EEE|V|2024",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:24:04.362410+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/EEE/V%20SEMESTER/JULY%202024/BE%20(EEE)%20V-Sem%20Supply%20June%20July%202024-Control%20Systems.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/EEE/V SEMESTER/JULY 2024/BE (EEE) V-Sem Supply June July 2024-Control Systems.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|EEE|V|2024",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T13:24:17.833233+00:00"
     }
   }
 }
