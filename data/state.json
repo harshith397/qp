@@ -5400,6 +5400,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T10:45:58.610598+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/EEE/V%20SEMESTER/JUNE%202023/Digital%20Electronics,%20EEE,%20V%20sem,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/EEE/V SEMESTER/JUNE 2023/Digital Electronics, EEE, V sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:46:12.968964+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/EEE/V%20SEMESTER/JUNE%202023/Environmental%20Science,%20EEE,%20June%202023,%20V%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/EEE/V SEMESTER/JUNE 2023/Environmental Science, EEE, June 2023, V Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:46:26.505114+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/EEE/V%20SEMESTER/JUNE%202023/Linear%20Integrated%20Circuits%20and%20Applications,%20June%202023,%20EEE,%20V%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/EEE/V SEMESTER/JUNE 2023/Linear Integrated Circuits and Applications, June 2023, EEE, V Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:46:39.967005+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/EEE/VI%20SEMESTER/JULY%202023/Digital%20Signal%20Processing,%20EEE,%20June%202023,%20VI%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/EEE/VI SEMESTER/JULY 2023/Digital Signal Processing, EEE, June 2023, VI Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:46:53.555494+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/EEE/VI%20SEMESTER/JULY%202023/Human%20Values%20and%20Professional%20Ethics-II,%20EEE,%20June%202023,%20VI%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/EEE/VI SEMESTER/JULY 2023/Human Values and Professional Ethics-II, EEE, June 2023, VI Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:47:07.283695+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/EEE/VI%20SEMESTER/JULY%202023/Introduction%20to%20Machine%20Learning,%20June%202023,%20VI%20Sem,%20EEE.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/EEE/VI SEMESTER/JULY 2023/Introduction to Machine Learning, June 2023, VI Sem, EEE.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:47:20.675265+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/EEE/VI%20SEMESTER/JULY%202023/Introduction%20to%20Machine%20Learning,%20VI%20Sem,%20EEE,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/EEE/VI SEMESTER/JULY 2023/Introduction to Machine Learning, VI Sem, EEE, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:47:34.093994+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/EEE/VI%20SEMESTER/JULY%202023/Linear%20Integrated%20Circuits%20&%20Application,%20EEE,%20July%202023,%20VI%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/EEE/VI SEMESTER/JULY 2023/Linear Integrated Circuits & Application, EEE, July 2023, VI Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:47:47.670809+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/EEE/VI%20SEMESTER/JULY%202023/Microporcessors%20and%20Microcontroller%20Applications,%20EEE,%20June%202023,%20VI%20Sem.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/EEE/VI SEMESTER/JULY 2023/Microporcessors and Microcontroller Applications, EEE, June 2023, VI Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:48:01.332551+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/EEE/VI%20SEMESTER/JULY%202023/Microprocessors%20and%20Microcontrollers%20Applications,%20V%20Sem,%20EEE,%20June%202023.pdf": {
+      "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/EEE/VI SEMESTER/JULY 2023/Microprocessors and Microcontrollers Applications, V Sem, EEE, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T10:48:14.924037+00:00"
     }
   }
 }
