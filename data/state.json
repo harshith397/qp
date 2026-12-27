@@ -6890,6 +6890,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T11:07:11.962846+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/CIVIL/VII%20SEMESTER/February%202024/Advanced%20Design%20of%20Steel%20Strucures,%20VII%20Sem,%20Civil%20Jan,%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/CIVIL/VII SEMESTER/February 2024/Advanced Design of Steel Strucures, VII Sem, Civil Jan, 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:07:27.744585+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/CIVIL/VII%20SEMESTER/February%202024/Application%20of%20Artificial%20Intelligence%20and%20Machine%20Learning,%20VII%20Sem,%20Civil,%20Feb%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/CIVIL/VII SEMESTER/February 2024/Application of Artificial Intelligence and Machine Learning, VII Sem, Civil, Feb 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:07:41.826654+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/CIVIL/VII%20SEMESTER/February%202024/Estimation%20and%20Specifications,%20Civil,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/CIVIL/VII SEMESTER/February 2024/Estimation and Specifications, Civil, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:07:55.890025+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/CIVIL/VII%20SEMESTER/February%202024/Foundation%20Engineering,%20Civil,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/CIVIL/VII SEMESTER/February 2024/Foundation Engineering, Civil, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:08:09.544306+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/CIVIL/VII%20SEMESTER/February%202024/Geo-Informatics,%20VII%20Sem,%20Civil,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/CIVIL/VII SEMESTER/February 2024/Geo-Informatics, VII Sem, Civil, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:08:23.433812+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/CIVIL/VII%20SEMESTER/February%202024/Water%20Resource%20Engineering,%20Civil,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/CIVIL/VII SEMESTER/February 2024/Water Resource Engineering, Civil, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:08:37.551978+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/CSE/VII%20SEMESTER/February%202024/Block%20Chain%20Plotforms%20and%20Applications,%20CSE,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/CSE/VII SEMESTER/February 2024/Block Chain Plotforms and Applications, CSE, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:08:51.468250+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/CSE/VII%20SEMESTER/February%202024/Distributed%20Systems%20and%20Cloud%20Computing,%20CSE,%20VII%20Semn,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/CSE/VII SEMESTER/February 2024/Distributed Systems and Cloud Computing, CSE, VII Semn, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:09:05.499446+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/ECE/VII%20SEMESTER/January%202024/Advanced%20Embedded%20Systems,%20ECE,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/ECE/VII SEMESTER/January 2024/Advanced Embedded Systems, ECE, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:09:19.303980+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FOURTH%20YEAR/ECE/VII%20SEMESTER/January%202024/Biomedical%20Signal%20Processing,%20ECE,%20VII%20Sem,%20Jan%202024.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FOURTH YEAR/ECE/VII SEMESTER/January 2024/Biomedical Signal Processing, ECE, VII Sem, Jan 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T11:09:33.264200+00:00"
     }
   }
 }
