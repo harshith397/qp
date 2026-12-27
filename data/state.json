@@ -240,6 +240,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T09:31:36.684745+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/CSE/IV%20Semester/July%202022/Operating%20Sysgtems.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/CSE/IV Semester/July 2022/Operating Sysgtems.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:31:51.415600+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/CSE/IV%20Semester/July%202022/Skill%20Develolment%20Course-I%20%20Communication%20Skills%20in%20English-I.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/CSE/IV Semester/July 2022/Skill Develolment Course-I  Communication Skills in English-I.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:32:05.367493+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/ECE/IV%20Semester/July%202022/Computer%20Organization%20and%20Architecture.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/ECE/IV Semester/July 2022/Computer Organization and Architecture.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:32:18.805853+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/ECE/IV%20Semester/July%202022/Control%20Systems%20Engineering.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/ECE/IV Semester/July 2022/Control Systems Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:32:32.075385+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/ECE/IV%20Semester/July%202022/Electro%20Magnetic%20Field%20Theory.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/ECE/IV Semester/July 2022/Electro Magnetic Field Theory.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:32:45.733411+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/ECE/IV%20Semester/July%202022/Electronic%20Circuits.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/ECE/IV Semester/July 2022/Electronic Circuits.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:32:59.240225+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/ECE/IV%20Semester/July%202022/Introduction%20to%20Communication%20Systems.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/ECE/IV Semester/July 2022/Introduction to Communication Systems.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:33:12.689433+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/ECE/IV%20Semester/July%202022/Linear%20Algebra%20and%20its%20applications.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/ECE/IV Semester/July 2022/Linear Algebra and its applications.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:33:26.408369+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/ECE/IV%20Semester/July%202022/Satillite%20Communication.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/ECE/IV Semester/July 2022/Satillite Communication.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:33:40.009242+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/ECE/IV%20Semester/July%202022/Signal%20Analysis%20and%20Transform%20Techniques.pdf": {
+      "path": "BE/Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/ECE/IV Semester/July 2022/Signal Analysis and Transform Techniques.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T09:33:53.598650+00:00"
     }
   }
 }
