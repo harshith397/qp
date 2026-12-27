@@ -14249,6 +14249,167 @@
       },
       "reasons": [],
       "updated_at": "2026-12-27T12:53:13.617354+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE-II-Sem%20June-2024-Basic%20Engineering%20Mechanics%20(IT,%20CSE).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FIRST YEAR/II SEMESTER/JUNE 2024/BE-II-Sem June-2024-Basic Engineering Mechanics (IT, CSE).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,IT|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "IT"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:53:29.084375+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FOURTH%20YEAR/AIML/VIII%20SEMESTER/MAY%202024/BE%20(CSE-AIML)%20VIII%20Sem%20%20May-2024-Advanced%20Databses%20(PE-VI).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FOURTH YEAR/AIML/VIII SEMESTER/MAY 2024/BE (CSE-AIML) VIII Sem  May-2024-Advanced Databses (PE-VI).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|VIII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VIII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:53:43.485073+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FOURTH%20YEAR/AIML/VIII%20SEMESTER/MAY%202024/BE%20(CSE-AIML)%20VIII-Sem%20May-2024-Image%20Processing%20(PE-V).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FOURTH YEAR/AIML/VIII SEMESTER/MAY 2024/BE (CSE-AIML) VIII-Sem May-2024-Image Processing (PE-V).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|VIII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VIII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:53:57.769370+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FOURTH%20YEAR/CIVIL/VII%20SEMESTER/MAY%202024/BE%20(Civil)%20VII-Sem%20Supply%20May%20June%202024-Water%20Resource%20Engineering.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FOURTH YEAR/CIVIL/VII SEMESTER/MAY 2024/BE (Civil) VII-Sem Supply May June 2024-Water Resource Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:54:12.046439+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FOURTH%20YEAR/CIVIL/VII%20SEMESTER/MAY%202024/BE%20(Civil)%20VII-Sem%20Suppy%20May%20June%202024-Finite%20Element%20Method.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FOURTH YEAR/CIVIL/VII SEMESTER/MAY 2024/BE (Civil) VII-Sem Suppy May June 2024-Finite Element Method.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:54:26.425174+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FOURTH%20YEAR/CIVIL/VII%20SEMESTER/MAY%202024/BE-VII%20Sem%20Supply%20May%20June%202024-Economics%20and%20Finance%20for%20Engineers%20(Civil).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FOURTH YEAR/CIVIL/VII SEMESTER/MAY 2024/BE-VII Sem Supply May June 2024-Economics and Finance for Engineers (Civil).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:54:41.067363+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FOURTH%20YEAR/CIVIL/VIII%20SEMESTER/MAY%202024/BE%20(Civil)%20VIII-Sem%20%20May-2024%20Advanced%20Reinforced%20Concrete%20Design.pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FOURTH YEAR/CIVIL/VIII SEMESTER/MAY 2024/BE (Civil) VIII-Sem  May-2024 Advanced Reinforced Concrete Design.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VIII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VIII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:54:56.028807+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FOURTH%20YEAR/CIVIL/VIII%20SEMESTER/MAY%202024/BE%20(Civil)%20VIII-Sem%20%20May-2024-Ground%20Improvement%20Techniques%20(PE-VI).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FOURTH YEAR/CIVIL/VIII SEMESTER/MAY 2024/BE (Civil) VIII-Sem  May-2024-Ground Improvement Techniques (PE-VI).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VIII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VIII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:55:10.827996+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FOURTH%20YEAR/CIVIL/VIII%20SEMESTER/MAY%202024/BE%20(Civil)%20VIII-Sem%20%20May-2024-Soft%20Computing%20in%20Civil%20Engineering%20(PE-VI).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FOURTH YEAR/CIVIL/VIII SEMESTER/MAY 2024/BE (Civil) VIII-Sem  May-2024-Soft Computing in Civil Engineering (PE-VI).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VIII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VIII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:55:25.277909+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FOURTH%20YEAR/CSE/VIII%20SEMESTER/MAY%202024/BE%20(CSE)%20VIII-Sem%20%20May-2024%20Adhoc%20and%20Sensor%20Networks%20(PE-V).pdf": {
+      "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FOURTH YEAR/CSE/VIII SEMESTER/MAY 2024/BE (CSE) VIII-Sem  May-2024 Adhoc and Sensor Networks (PE-V).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VIII|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VIII",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-27T12:55:39.213038+00:00"
     }
   }
 }
