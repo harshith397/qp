@@ -62648,6 +62648,208 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T17:44:56.649638+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Discrete%20Structures%20(R-20%20to%20R-23)%20(Common%20for%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Advanced Supplementary Examinations, July-2026 – Discrete Structures (R-20 to R-23) (Common for CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:45:13.161139+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Essentials%20of%20Mathematics%20for%20Machine%20Learning%20using%20Python%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Advanced Supplementary Examinations, July-2026 – Essentials of Mathematics for Machine Learning using Python (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T17:45:42.503642+00:00",
+      "first_raw": "BE|CSE|IV|2026",
+      "first_reasons": [
+        "dept_not_in_path(CSE)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Fluid%20Mechanics.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Advanced Supplementary Examinations, July-2026 – Fluid Mechanics.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:45:55.478209+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Human%20Values%20and%20Professional%20Ethics-II%20(Common%20for%20EEE%20&%20IT).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Advanced Supplementary Examinations, July-2026 – Human Values and Professional Ethics-II (Common for EEE & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE,IT|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE",
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:46:08.986656+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Kinematics%20and%20Dynamics%20of%20Robotics%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Advanced Supplementary Examinations, July-2026 – Kinematics and Dynamics of Robotics (OE-II).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ROBOTICS|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ROBOTICS"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:46:39.130309+00:00",
+      "first_raw": "BE|MECH|IV|2026",
+      "first_reasons": [
+        "dept_not_in_path(MECH)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Machine%20Learning%20(Common%20for%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Advanced Supplementary Examinations, July-2026 – Machine Learning (Common for CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:46:53.376544+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Mathematical%20Computing%20for%20AI%20&%20ML%20with%20Python%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Advanced Supplementary Examinations, July-2026 – Mathematical Computing for AI & ML with Python (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T17:47:22.857084+00:00",
+      "first_raw": "BE|CSE|IV|2026",
+      "first_reasons": [
+        "dept_not_in_path(CSE)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Numerical%20Methods,%20Probability%20&%20Statistics.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Advanced Supplementary Examinations, July-2026 – Numerical Methods, Probability & Statistics.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T17:47:35.986680+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Operating%20Systems%20(Common%20for%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Advanced Supplementary Examinations, July-2026 – Operating Systems (Common for CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:47:49.921640+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Probability%20&%20Statistics%20(R-20%20to%20R-23)%20(IT)%20(2).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Advanced Supplementary Examinations, July-2026 – Probability & Statistics (R-20 to R-23) (IT) (2).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:48:02.798031+00:00"
     }
   }
 }
