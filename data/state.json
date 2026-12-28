@@ -34167,6 +34167,172 @@
         "missing_year"
       ],
       "updated_at": "2026-12-28T09:34:19.306147+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20II-Semester%20Main%20&%20Backlog%20July-2025%20Basic%20Circuit%20Analysis.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) II-Semester Main & Backlog July-2025 Basic Circuit Analysis.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:34:35.786032+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20II-Semester%20Main%20&%20Backlog%20July-2025%20Problem%20Solving%20through%20Object%20Oriented%20Programming.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) II-Semester Main & Backlog July-2025 Problem Solving through Object Oriented Programming.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:34:51.290541+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20II-Semester%20Main%20&%20Backlog%20JuneJ%202025%20Problem%20Solving%20through%20Object%20Oriented%20Programming.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) II-Semester Main & Backlog JuneJ 2025 Problem Solving through Object Oriented Programming.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:35:06.777225+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20IV-Semester%20Adv%20Supply,%20July-2025%20Probability%20Theory%20and%20Stochastic%20Process.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) IV-Semester Adv Supply, July-2025 Probability Theory and Stochastic Process.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|IV|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:35:21.114315+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20Electronic%20Circuits%20(R-22,%20R-23)%20July-2025.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) IV-Semester Advanced Supplementary Examinations, Electronic Circuits (R-22, R-23) July-2025.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|IV|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:35:36.536268+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2025%20Data%20Structures.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) IV-Semester Advanced Supplementary Examinations, July-2025 Data Structures.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:35:51.207621+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2025%20Electromagnetic%20Field%20Theory.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) IV-Semester Advanced Supplementary Examinations, July-2025 Electromagnetic Field Theory.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:36:05.960206+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2025%20Probability%20Theory%20and%20Stochastic%20Process.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) IV-Semester Advanced Supplementary Examinations, July-2025 Probability Theory and Stochastic Process.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:36:21.568794+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20IV-Semester%20Advanced%20Supply%20Exams,%20July-2025.%20Probability%20Theory%20and%20Stochastic%20Process.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) IV-Semester Advanced Supply Exams, July-2025. Probability Theory and Stochastic Process.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|IV|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:36:37.065356+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2025%20Electronic%20Circuits%20(R-22,%20R-23).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) IV-Semester Main & Backlog Examinations, MayJune-2025 Electronic Circuits (R-22, R-23).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:36:52.932899+00:00"
     }
   }
 }
