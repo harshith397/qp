@@ -26256,6 +26256,188 @@
         "dept_not_in_path(ECON)"
       ],
       "updated_at": "2026-12-28T07:28:11.297526+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20V-Semester%20Supple%20%20July-2025.%20Introduction%20to%20Robotics%20(OE-III).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. V-Semester Supple  July-2025. Introduction to Robotics (OE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T07:28:28.091299+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20V-Semester%20Supple%20July-2025,%20Introduction%20to%20Robotics%20(OE-III).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. V-Semester Supple July-2025, Introduction to Robotics (OE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T07:28:43.630344+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20V-Semester%20Supple%20July-2025.%20Basics%20of%20Entrepreneurship%20(OE-III).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. V-Semester Supple July-2025. Basics of Entrepreneurship (OE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ENTREPRENEURSHIP|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T07:29:00.112870+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20V-Semester%20Supple%20July-2025.%20Economics%20and%20Finance%20for%20Engineers.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. V-Semester Supple July-2025. Economics and Finance for Engineers.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECON|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECON"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ECON)"
+      ],
+      "updated_at": "2026-12-28T07:29:15.376018+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20V-Semester%20Supple%20July-2025.%20Modeling%20and%20Simulation%20of%20Basic%20Photovoltaic%20Systems%20(OE-III).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. V-Semester Supple July-2025. Modeling and Simulation of Basic Photovoltaic Systems (OE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(CSE)"
+      ],
+      "updated_at": "2026-12-28T07:29:30.832804+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20V-Semester%20Supple%20July-2025.%20Signal%20Engineering%20(OE-III).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. V-Semester Supple July-2025. Signal Engineering (OE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|E&TC|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T07:29:46.572791+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20V-Semester%20Supple%20July-2025.%20Skill%20Development%20Course-V%20Communication%20Skills-II.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. V-Semester Supple July-2025. Skill Development Course-V Communication Skills-II.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T07:30:02.227958+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20V-Semester%20Supple%20July-2025.Design%20Thinking%20(OE-III).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. V-Semester Supple July-2025.Design Thinking (OE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T07:30:17.832351+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20V-Semester%20Supple%20June%202025.Basics%20of%20Entrepreneurship%20(OE-III).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. V-Semester Supple June 2025.Basics of Entrepreneurship (OE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ENTREPRENEURSHIP|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T07:30:34.240953+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20VI-Semester%20Advanced%20Supply,%20July-2025%20Economics%20and%20Finance%20for%20Engineers%20(EEE,%20ECE%20&%20IT).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. VI-Semester Advanced Supply, July-2025 Economics and Finance for Engineers (EEE, ECE & IT).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|EEE,ECE,IT|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE",
+          "ECE",
+          "IT"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T07:30:49.977791+00:00"
     }
   }
 }
