@@ -63266,6 +63266,212 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T17:54:41.412569+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Sensors%20for%20Engineering%20Applications%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Main & Backlog Examinations, MayJune-2026 – Sensors for Engineering Applications (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T17:55:12.921102+00:00",
+      "first_raw": "BE|ELECTRICAL|IV|UNIDENTIFIED",
+      "first_reasons": [
+        "missing_year",
+        "dept_not_in_path(ELECTRICAL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Skill%20Development%20Course%20III%20%E2%80%93%20Aptitude%20(Common%20for%20CSE,%20AIML%20&%20IT).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Main & Backlog Examinations, MayJune-2026 – Skill Development Course III – Aptitude (Common for CSE, AIML & IT).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML,IT|IV|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "IV",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T17:55:27.695595+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Skill%20Development%20Course%20III%20%E2%80%93%20Aptitude-II%20(Common%20for%20Civil,%20EEE,%20ECE%20&%20Mech.).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Main & Backlog Examinations, MayJune-2026 – Skill Development Course III – Aptitude-II (Common for Civil, EEE, ECE & Mech.).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL,EEE,ECE,MECH|IV|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "EEE",
+          "ECE",
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T17:55:43.310903+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Sociology%20(OE-II)%20(2).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Main & Backlog Examinations, MayJune-2026 – Sociology (OE-II) (2).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|SOCIOLOGY|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "SOCIOLOGY"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:55:57.265167+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Sociology%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Main & Backlog Examinations, MayJune-2026 – Sociology (OE-II).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|SOCIOLOGY|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "SOCIOLOGY"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:56:10.893555+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Solid%20Waste%20Management%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Main & Backlog Examinations, MayJune-2026 – Solid Waste Management (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|CIVIL|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [
+        "dept_not_in_path(CIVIL)"
+      ],
+      "updated_at": "2026-12-28T17:56:41.658624+00:00",
+      "first_raw": "BE|CIVIL|IV|UNIDENTIFIED",
+      "first_reasons": [
+        "missing_year",
+        "dept_not_in_path(CIVIL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Main%20Examinations,%20MayJune-2026%20%E2%80%93%20Probability%20&%20Statistics%20(R-24)%20(IT).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Main Examinations, MayJune-2026 – Probability & Statistics (R-24) (IT).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:56:54.568907+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20V-Semester%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Computer%20Networks%20(Common%20for%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. V-Semester Examinations, JuneJuly-2026 – Computer Networks (Common for CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|V|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "V",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:57:08.549584+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Artificial%20Intelligence%20(R-23)%20(Common%20for%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Artificial Intelligence (R-23) (Common for CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|V|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "V",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:57:22.726068+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Automata,%20Languages%20and%20Computation%20(Common%20for%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Automata, Languages and Computation (Common for CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|V|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "V",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:57:36.833977+00:00"
     }
   }
 }
