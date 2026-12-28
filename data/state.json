@@ -55486,6 +55486,225 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T18:45:38.901461+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CSE/III%20SEMESTER/February%202024/Computer%20Architecture%20%20B.E.%20(CSE)%20III-Semester%20,%20Jan.Feb.-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CSE/III SEMESTER/February 2024/Computer Architecture  B.E. (CSE) III-Semester , Jan.Feb.-2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|CSE|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [
+        "semester_not_in_path(IV)"
+      ],
+      "updated_at": "2026-12-28T18:46:22.706338+00:00",
+      "first_raw": "BE|CSE|IV|2024",
+      "first_reasons": [
+        "semester_not_in_path(IV)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CSE/III%20SEMESTER/February%202024/Computer%20Programming%20%20B.E.%20III-Semester,%20CSE,%20Feb-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CSE/III SEMESTER/February 2024/Computer Programming  B.E. III-Semester, CSE, Feb-2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|CSE|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [
+        "semester_not_in_path(IV)"
+      ],
+      "updated_at": "2026-12-28T18:47:04.944764+00:00",
+      "first_raw": "BE|CSE|IV|2024",
+      "first_reasons": [
+        "semester_not_in_path(IV)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CSE/III%20SEMESTER/February%202024/Computing%20Using%20Python%20%20B.E.%20III-Semester,%20Feb,%202024,%20CSE.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CSE/III SEMESTER/February 2024/Computing Using Python  B.E. III-Semester, Feb, 2024, CSE.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|CSE|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:47:48.256744+00:00",
+      "first_raw": "BE|CSE|VI|2024",
+      "first_reasons": [
+        "semester_not_in_path(VI)",
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CSE/III%20SEMESTER/February%202024/Computing%20Using%20Python%20%20B.E.%20III-Semester,%20Feb~-2024,%20CSE.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CSE/III SEMESTER/February 2024/Computing Using Python  B.E. III-Semester, Feb~-2024, CSE.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|CSE|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [
+        "semester_not_in_path(VI)",
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-28T18:48:31.458068+00:00",
+      "first_raw": "BE|CSE|VI|2024",
+      "first_reasons": [
+        "semester_not_in_path(VI)",
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CSE/III%20SEMESTER/February%202024/Data%20Structures%20%20B.E.%20(CSE%20&%20AIML)%20III-Sem%20Main%20&%20Backlog%20Feb.-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CSE/III SEMESTER/February 2024/Data Structures  B.E. (CSE & AIML) III-Sem Main & Backlog Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:48:50.869931+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CSE/III%20SEMESTER/February%202024/Introduction%20to%20Python%20Programming%20(OE-I),%20CSE,%20B.E.%20III-Sem%20%20Jan%20&%20Feb.-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CSE/III SEMESTER/February 2024/Introduction to Python Programming (OE-I), CSE, B.E. III-Sem  Jan & Feb.-2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|CSE|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [
+        "semester_not_in_path(IV)"
+      ],
+      "updated_at": "2026-12-28T18:49:33.425435+00:00",
+      "first_raw": "BE|CSE|IV|2024",
+      "first_reasons": [
+        "semester_not_in_path(IV)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CSE/III%20SEMESTER/February%202024/Introduction%20to%20Python%20Programming,%20CSE%20III-Semester%20Feb-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CSE/III SEMESTER/February 2024/Introduction to Python Programming, CSE III-Semester Feb-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|CSE|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:50:16.362959+00:00",
+      "first_raw": "BE|CSE|VI|2024",
+      "first_reasons": [
+        "semester_not_in_path(VI)",
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CSE/III%20SEMESTER/February%202024/Mathematical%20Programming%20for%20Engineers,%20CSE%20%20B.E.%20III-Semester%20Feb.-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CSE/III SEMESTER/February 2024/Mathematical Programming for Engineers, CSE  B.E. III-Semester Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:50:35.094570+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CSE/III%20SEMESTER/February%202024/Microprocessors,%20Microcontrollers%20&%20Interfacing%20%20%20B.E.%20(CSE%20&%20AIML)%20III-Sem,%20Feb.-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CSE/III SEMESTER/February 2024/Microprocessors, Microcontrollers & Interfacing   B.E. (CSE & AIML) III-Sem, Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:50:54.802489+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/CSE/III%20SEMESTER/February%202024/Object%20Oriented%20Programming%20%20B.E.%20(CSE%20&%20AIML)%20III-Semester%20Main%20Feb.-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/CSE/III SEMESTER/February 2024/Object Oriented Programming  B.E. (CSE & AIML) III-Semester Main Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:51:14.189007+00:00"
     }
   }
 }
