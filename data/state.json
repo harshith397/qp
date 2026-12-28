@@ -57803,6 +57803,208 @@
         "missing_departments"
       ],
       "updated_at": "2026-12-28T16:35:45.920781+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2045%20Papers-23122025%20OK-Completed/B.E.%20II-Semester%20Advanced%20Supple%20Aug.-2025.%20Basic%20Engineering%20Mechanics.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 45 Papers-23122025 OK-Completed/B.E. II-Semester Advanced Supple Aug.-2025. Basic Engineering Mechanics.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T16:36:04.362383+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2045%20Papers-23122025%20OK-Completed/B.E.%20II-Semester%20Advanced%20Supple%20Aug.-2025.%20Engineering%20Mechanics.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 45 Papers-23122025 OK-Completed/B.E. II-Semester Advanced Supple Aug.-2025. Engineering Mechanics.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T16:36:20.745846+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2045%20Papers-23122025%20OK-Completed/B.E.%20II-Semester%20Advanced%20Supple%20Aug.-2025.%20Material%20Chemistry.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 45 Papers-23122025 OK-Completed/B.E. II-Semester Advanced Supple Aug.-2025. Material Chemistry.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|CIVIL|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(CIVIL)"
+      ],
+      "updated_at": "2026-12-28T16:36:59.451085+00:00",
+      "first_raw": "BE|CIVIL|II|2025",
+      "first_reasons": [
+        "dept_not_in_path(CIVIL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2045%20Papers-23122025%20OK-Completed/B.E.%20II-Semester%20Advanced%20Supple%20Aug.-2025.%20Optics,%20Acoustics%20and%20Sensors%20(R-24)%20(Civil%20Engg.).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 45 Papers-23122025 OK-Completed/B.E. II-Semester Advanced Supple Aug.-2025. Optics, Acoustics and Sensors (R-24) (Civil Engg.).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T16:37:16.730637+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2045%20Papers-23122025%20OK-Completed/B.E.%20II-Semester%20Main%20&%20Backlog%20July-2025%20Human%20Values%20and%20Professional%20Ethics-I.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 45 Papers-23122025 OK-Completed/B.E. II-Semester Main & Backlog July-2025 Human Values and Professional Ethics-I.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T16:37:33.195242+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2045%20Papers-23122025%20OK-Completed/B.E.%20II-Semester%20Main%20&%20Backlog%20July-2025%20Introduction%20to%20Entrepreneurship.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 45 Papers-23122025 OK-Completed/B.E. II-Semester Main & Backlog July-2025 Introduction to Entrepreneurship.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ENTREPRENEURSHIP|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T16:37:49.957995+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2045%20Papers-23122025%20OK-Completed/B.E.%20II-Semester%20Main%20&%20Backlog%20June%202025%20Python%20Programming.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 45 Papers-23122025 OK-Completed/B.E. II-Semester Main & Backlog June 2025 Python Programming.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T16:38:28.158341+00:00",
+      "first_raw": "BE|CSE|II|2025",
+      "first_reasons": [
+        "dept_not_in_path(CSE)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2045%20Papers-23122025%20OK-Completed/B.E.%20II-Semester%20Supple%20July-2025.%20Object%20Oriented%20Programming.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 45 Papers-23122025 OK-Completed/B.E. II-Semester Supple July-2025. Object Oriented Programming.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T16:38:44.773069+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2045%20Papers-23122025%20OK-Completed/B.E.%20III-Semester%20Supple%20July-2025%20%20Partial%20Differential%20Equations%20and%20Numerical%20Methods.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 45 Papers-23122025 OK-Completed/B.E. III-Semester Supple July-2025  Partial Differential Equations and Numerical Methods.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T16:39:01.289287+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2045%20Papers-23122025%20OK-Completed/B.E.%20III-Semester%20Supple%20July-2025,%20Partial%20Differential%20Equations%20&%20Transform%20Techniques.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 45 Papers-23122025 OK-Completed/B.E. III-Semester Supple July-2025, Partial Differential Equations & Transform Techniques.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T16:39:17.694082+00:00"
     }
   }
 }
