@@ -35352,6 +35352,178 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T09:52:01.683407+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20VI-Semester%20Main%20&%20Backlog%20May-2025Power%20Systems-II.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) VI-Semester Main & Backlog May-2025Power Systems-II.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:52:18.516807+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20VII-Semester%20Supple%20May-2025%20Digital%20Signal%20Processing.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) VII-Semester Supple May-2025 Digital Signal Processing.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|EEE|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:52:33.779920+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20VII-Semester%20Supple,%20May-2025.%20Switchgear%20and%20Protection.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) VII-Semester Supple, May-2025. Switchgear and Protection.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|EEE|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:52:48.724762+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20VII-Semester%20Supplementary%20Examinations,%20May-2025%20Electric%20Drives%20&%20Static%20Control%20(PE-I).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) VII-Semester Supplementary Examinations, May-2025 Electric Drives & Static Control (PE-I).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|EEE|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:53:05.016473+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20VII-Semester%20Supplementary%20Exams,%20May-2025%20Power%20System%20Operation%20and%20Control%20(PE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) VII-Semester Supplementary Exams, May-2025 Power System Operation and Control (PE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|EEE|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:53:21.344428+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20VIII-Semester%20Main%20&%20Backlog%20%20May-2025%20Al%20Applications%20to%20Power%20Systems%20(PE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) VIII-Semester Main & Backlog  May-2025 Al Applications to Power Systems (PE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|EEE|VIII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VIII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:53:37.764101+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Al%20Applications%20to%20Power%20Systems%20(PE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) VIII-Semester Main & Backlog May-2025 Al Applications to Power Systems (PE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|EEE|VIII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VIII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:53:54.064768+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Switched%20Mode%20Power%20Conversion%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) VIII-Semester Main & Backlog May-2025 Switched Mode Power Conversion (PE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:54:10.346680+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20%5BI-Semester%20Advanced%20Supplementary%20Examinations,%20JulyAug.-2025%20Basic%20Electronics.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) [I-Semester Advanced Supplementary Examinations, JulyAug.-2025 Basic Electronics.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:54:25.427595+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20I-Semester%20Supply%20Exams,%20July.-2025.Python%20Programming.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) I-Semester Supply Exams, July.-2025.Python Programming.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:54:40.549452+00:00"
     }
   }
 }
