@@ -61244,6 +61244,200 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T17:27:12.990997+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I%20Semester%20Supplementary%20Examinations,%20July%202026%20%E2%80%93%20Engineering%20Mechanics%20%E2%80%93%20Statics%20(Common%20for%20Civil%20&%20Mechanics).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I Semester Supplementary Examinations, July 2026 – Engineering Mechanics – Statics (Common for Civil & Mechanics).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL,MECH|I|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "MECH"
+        ],
+        "semester": "I",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:27:28.125865+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I%20Semester%20Supplementary%20Examinations,%20July%202026%20%E2%80%93%20Environmental%20Science%20(Common%20for%20Civil,%20Mechanics,%20ECE,%20EEE).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I Semester Supplementary Examinations, July 2026 – Environmental Science (Common for Civil, Mechanics, ECE, EEE).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL,MECH,ECE,EEE|I|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "MECH",
+          "ECE",
+          "EEE"
+        ],
+        "semester": "I",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:27:43.232742+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I%20Semester%20Supplementary%20Examinations,%20July%202026%20%E2%80%93%20Human%20Values%20and%20Professional%20Ethics-I%20(NO%20Civil,%20CSE,%20Mech,%20AIML%20O-ECE).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I Semester Supplementary Examinations, July 2026 – Human Values and Professional Ethics-I (NO Civil, CSE, Mech, AIML O-ECE).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL,CSE,MECH,AIML,O-ECE|I|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "I",
+        "year": 2026
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T17:27:59.221532+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Applied%20Chemistry%20(R-20%20to%20R-24)%20(Common%20for%20Civil%20&%20Mech.).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Applied Chemistry (R-20 to R-24) (Common for Civil & Mech.).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL,MECH|I|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "MECH"
+        ],
+        "semester": "I",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:28:13.208604+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Basic%20Electrical%20and%20Electronics%20Engineering%20(Mech.%20Engg.).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Basic Electrical and Electronics Engineering (Mech. Engg.).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|I|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "I",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:28:26.026126+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Basic%20Electrical%20Engineering%20(I.T.).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Basic Electrical Engineering (I.T.).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|I|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "I",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:28:38.147372+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Basic%20Electrical%20Engineering%20for%20Civil%20Engineers%20(Civil%20Engg.)%20(2).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Basic Electrical Engineering for Civil Engineers (Civil Engg.) (2).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|I|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "I",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:28:51.315913+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Basic%20Electrical%20Engineering%20for%20Civil%20Engineers%20(Civil%20Engg.).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Basic Electrical Engineering for Civil Engineers (Civil Engg.).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|I|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "I",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:29:04.395069+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Basic%20Engineering%20Drawing%20(Common%20for%20CSE,%20AIML%20&%20IT).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Basic Engineering Drawing (Common for CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML,IT|I|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "I",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:29:18.517943+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Basic%20Engineering%20Mechanics%20(Common%20for%20NO%20CSE,%20AIML,%20ECE%20&%20IT%3B%20O%20Civil%20&%20Mech.).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Basic Engineering Mechanics (Common for NO CSE, AIML, ECE & IT; O Civil & Mech.).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML,ECE,IT,CIVIL,MECH|I|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "ECE",
+          "IT",
+          "CIVIL",
+          "MECH"
+        ],
+        "semester": "I",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:29:34.382895+00:00"
     }
   }
 }
