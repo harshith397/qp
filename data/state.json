@@ -54537,6 +54537,206 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T18:26:07.106918+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CSE/III%20SEMESTER/AUGUST%202023/Cyber%20Security,%20III%20Sem,%20Supply,%20Aug%202023,%20CSE.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CSE/III SEMESTER/AUGUST 2023/Cyber Security, III Sem, Supply, Aug 2023, CSE.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE|III|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "III",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:26:28.602501+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CSE/III%20SEMESTER/AUGUST%202023/Data%20Structures,%20CSE,%20III%20Sem,%20Aug%202023.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CSE/III SEMESTER/AUGUST 2023/Data Structures, CSE, III Sem, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE|III|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "III",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:26:48.712807+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CSE/III%20SEMESTER/AUGUST%202023/Microprocessors,%20Microcontrollers%20&%20Interfacing,%20CSE,%20III%20Sem,%20Supply,%20Aug%202023.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CSE/III SEMESTER/AUGUST 2023/Microprocessors, Microcontrollers & Interfacing, CSE, III Sem, Supply, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE|III|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "III",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:27:09.037164+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/III%20SEMESTER/AUGUST%202023/Complex%20Variables,%20III%20Sem,%20Supply,%20Aug%202023%20ECE.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/III SEMESTER/AUGUST 2023/Complex Variables, III Sem, Supply, Aug 2023 ECE.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ECE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [
+        "semester_not_in_path(IV)"
+      ],
+      "updated_at": "2026-12-28T18:27:53.609891+00:00",
+      "first_raw": "BE|ECE|IV|2023",
+      "first_reasons": [
+        "semester_not_in_path(IV)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/III%20SEMESTER/AUGUST%202023/Electronic%20Devices,%20III%20Sem,%20Supply%20Aug%202023,%20ECE.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/III SEMESTER/AUGUST 2023/Electronic Devices, III Sem, Supply Aug 2023, ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|III|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "III",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:28:13.702503+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/III%20SEMESTER/AUGUST%202023/Electronic%20Devices,%20III%20Sem,%20Supply,%20Aug%202023,%20ECE.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/III SEMESTER/AUGUST 2023/Electronic Devices, III Sem, Supply, Aug 2023, ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|III|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "III",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:28:33.569943+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/III%20SEMESTER/AUGUST%202023/Network%20Analysis%20and%20Transmission%20Lines,%20ECE,%20III%20Sem,%20supply,%20Aug%202023.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/III SEMESTER/AUGUST 2023/Network Analysis and Transmission Lines, ECE, III Sem, supply, Aug 2023.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ECE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [
+        "semester_not_in_path(IV)"
+      ],
+      "updated_at": "2026-12-28T18:29:18.225493+00:00",
+      "first_raw": "BE|ECE|IV|2023",
+      "first_reasons": [
+        "semester_not_in_path(IV)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/III%20SEMESTER/AUGUST%202023/Non-Conventional%20Energy%20Sources,%20III%20Sem,%20Supply,%20Aug%202023,%20ECE.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/III SEMESTER/AUGUST 2023/Non-Conventional Energy Sources, III Sem, Supply, Aug 2023, ECE.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ECE|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [
+        "semester_not_in_path(VI)",
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ],
+      "updated_at": "2026-12-28T18:30:04.340392+00:00",
+      "first_raw": "BE|ECE|VI|2023",
+      "first_reasons": [
+        "semester_not_in_path(VI)",
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/III%20SEMESTER/AUGUST%202023/Principles%20of%20Communication%20Engineering,%20III%20Sem,%20Supply,%20Aug%202023,%20ECE.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/III SEMESTER/AUGUST 2023/Principles of Communication Engineering, III Sem, Supply, Aug 2023, ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|III|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "III",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:30:23.442540+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/EEE/III%20SEMESTER/AUGUST%202023/Electronics%20Engineering-I,%20III%20Sem,%20supply%20Aug%202023,%20EEE.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/EEE/III SEMESTER/AUGUST 2023/Electronics Engineering-I, III Sem, supply Aug 2023, EEE.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|III|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "III",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:30:42.360050+00:00"
     }
   }
 }
