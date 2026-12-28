@@ -33654,6 +33654,174 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T09:26:37.966598+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Civil%20Engg.)%20IV-Semester%20Main%20&%20Backlog%20May%202025%20Fluid%20Mechanics.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Civil Engg.) IV-Semester Main & Backlog May 2025 Fluid Mechanics.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:26:54.273165+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Civil%20Engg.)%20V-Semester%20Supple%20July-2025.%20Hydraulics%20and%20Hydraulic%20Machinery.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Civil Engg.) V-Semester Supple July-2025. Hydraulics and Hydraulic Machinery.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:27:09.337354+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Civil%20Engg.)%20V-Semester%20Supple%20July-2025.%20Reinforced%20Concrete%20Design.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Civil Engg.) V-Semester Supple July-2025. Reinforced Concrete Design.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:27:24.411715+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Civil%20Engg.)%20VI-Semester%20Advanced%20Supply,%20July-2025%20Construction%20Management%20and%20Administration.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Civil Engg.) VI-Semester Advanced Supply, July-2025 Construction Management and Administration.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:27:39.227277+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Civil%20Engg.)%20VI-Semester%20Advanced%20Supply,%20July-2025%20Design%20of%20Steel%20Structures.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Civil Engg.) VI-Semester Advanced Supply, July-2025 Design of Steel Structures.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:27:54.074035+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Civil%20Engg.)%20VI-Semester%20Advanced%20Supply,%20July-2025%20Highway%20Engineering.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Civil Engg.) VI-Semester Advanced Supply, July-2025 Highway Engineering.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:28:08.866608+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Civil%20Engg.)%20VI-Semester%20Advanced%20Supply,%20July-2025%20Soil%20Mechanics.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Civil Engg.) VI-Semester Advanced Supply, July-2025 Soil Mechanics.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:28:23.651600+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Civil%20Engg.)%20VI-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2025%20Highway%20Engineering.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Civil Engg.) VI-Semester Main & Backlog Examinations, MayJune-2025 Highway Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:28:38.722534+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Civil%20Engg.)%20VI-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2025%20Soil%20Mechanics.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Civil Engg.) VI-Semester Main & Backlog Examinations, MayJune-2025 Soil Mechanics.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:28:53.775657+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Civil%20Engg.)%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Design%20of%20Steel%20Structures.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Civil Engg.) VI-Semester Main & Backlog May 2025 Design of Steel Structures.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:29:08.752505+00:00"
     }
   }
 }
