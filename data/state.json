@@ -56742,6 +56742,191 @@
         "missing_departments"
       ],
       "updated_at": "2026-12-28T19:16:54.671412+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/CSE/V%20SEMESTER/JULY%202024/BE%20V-Sem%20Supply%20June%20July%202024-Computer%20Networks%20(Common%20to%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/CSE/V SEMESTER/JULY 2024/BE V-Sem Supply June July 2024-Computer Networks (Common to CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:17:15.347096+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/CSE/V%20SEMESTER/JULY%202024/BE-V-Sem%20Supply%20June%20July%202024-Artificial%20Intelligence%20(CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/CSE/V SEMESTER/JULY 2024/BE-V-Sem Supply June July 2024-Artificial Intelligence (CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:17:34.538256+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/ECE/V%20SEMESTER/JULY%202024/BE%20(ECE)%20V-Sem%20Supply%20June%20July%202024%20Integrated%20Circuits%20and%20Applications.pdf": {
+      "path": "Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/ECE/V SEMESTER/JULY 2024/BE (ECE) V-Sem Supply June July 2024 Integrated Circuits and Applications.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:17:53.110524+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/ECE/V%20SEMESTER/JULY%202024/BE%20(ECE)%20V-Sem%20Supply%20June%20July%202024-Computer%20Organization%20and%20Architecture.pdf": {
+      "path": "Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/ECE/V SEMESTER/JULY 2024/BE (ECE) V-Sem Supply June July 2024-Computer Organization and Architecture.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:18:11.659042+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/EEE/V%20SEMESTER/JULY%202024/BE%20(EEE)%20V-Sem%20Supply%20%20June%20July%202024%20AC%20Machines.pdf": {
+      "path": "Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/EEE/V SEMESTER/JULY 2024/BE (EEE) V-Sem Supply  June July 2024 AC Machines.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:18:30.009359+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/I%20T/V%20SEMESTER/JULY%202024/BE-V-Sem%20Supply%20June%20July%202024-Artificial%20Intelligence%20(I%20T).pdf": {
+      "path": "Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/I T/V SEMESTER/JULY 2024/BE-V-Sem Supply June July 2024-Artificial Intelligence (I T).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:18:48.471502+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/THIRD%20YEAR/I%20T/VI%20SEMESTER/JUNE%202024/BE-VI%20Sem%20June-2024%20Skill%20Development%20Course-VII%20(Verbal%20Aptitude)%20I%20T.pdf": {
+      "path": "Bachelor of Engineering/2024/Library-Question June - July 2024/THIRD YEAR/I T/VI SEMESTER/JUNE 2024/BE-VI Sem June-2024 Skill Development Course-VII (Verbal Aptitude) I T.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VI|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:19:07.051554+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II%20Sem%20June-2024%20-%20Engineering%20Physics%20(R-21)%20(Mech.%20Engg).pdf": {
+      "path": "Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II Sem June-2024 - Engineering Physics (R-21) (Mech. Engg).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:19:26.045078+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem%20%20June-2024-Basic%20Engineering%20Drawing%20(Common%20to%20EEE%20&%20ECE).pdf": {
+      "path": "Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem  June-2024-Basic Engineering Drawing (Common to EEE & ECE).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE,ECE|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE",
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:19:45.212319+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem%20June-2024%20%20Advanced%20Calculus%20(Common%20to%20CSE,%20AIML%20&%20IT).pdf": {
+      "path": "Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem June-2024  Advanced Calculus (Common to CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML,IT|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:20:04.943955+00:00"
     }
   }
 }
