@@ -37788,6 +37788,194 @@
         "missing_departments"
       ],
       "updated_at": "2026-12-28T10:29:18.447015+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20III-Semester%20Supple%20July-2025%20%20Data%20Structures.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. III-Semester Supple July-2025  Data Structures.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year",
+        "dept_not_in_path(CSE)"
+      ],
+      "updated_at": "2026-12-28T10:29:34.592451+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20III-Semester%20Supple%20July-2025%20%20Partial%20Differential%20Equations%20and%20Numerical%20Methods.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. III-Semester Supple July-2025  Partial Differential Equations and Numerical Methods.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T10:29:50.082468+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20III-Semester%20Supple%20July-2025,%20Partial%20Differential%20Equations%20&%20Transform%20Techniques.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. III-Semester Supple July-2025, Partial Differential Equations & Transform Techniques.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T10:30:05.493254+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20III-Semester%20Supple%20July-2025,Discrete%20Mathematics%20(R-23)%20(IT).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. III-Semester Supple July-2025,Discrete Mathematics (R-23) (IT).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|IT|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T10:30:20.151453+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20III-Semester%20Supple%20July-2025.%20Partial%20Differential%20Equations%20and%20Numerical%20Methods.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. III-Semester Supple July-2025. Partial Differential Equations and Numerical Methods.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T10:30:35.620693+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20III-Semester%20Supple%20July-2025.Polymeric%20Materials%20(OE-I).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. III-Semester Supple July-2025.Polymeric Materials (OE-I).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T10:30:51.052590+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20III-Semester%20Supply%20Exams,%20June%20July-2025.%20Skill%20Development%20Course-I%20Communication%20Skills%20in%20English-I.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. III-Semester Supply Exams, June July-2025. Skill Development Course-I Communication Skills in English-I.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T10:31:06.598693+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20III-Semester%20Supply%20Exams,%20June%20July-2025.%20Skill%20Development%20Course-II%20-%20Aptitude-I%20(Civil,%20EEE,%20ECE%20&%20Mech.).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. III-Semester Supply Exams, June July-2025. Skill Development Course-II - Aptitude-I (Civil, EEE, ECE & Mech.).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL,EEE,ECE,MECH|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "EEE",
+          "ECE",
+          "MECH"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T10:31:24.813131+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20III-Semester%20Supply%20Exams,%20June%20July-2025.%20Skill%20Development%20Course-II%20--%20Aptitude-I%20(Civil,%20EEE,%20ECE%20&%20Mech.).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. III-Semester Supply Exams, June July-2025. Skill Development Course-II -- Aptitude-I (Civil, EEE, ECE & Mech.).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL,EEE,ECE,MECH|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "EEE",
+          "ECE",
+          "MECH"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T10:31:43.029300+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20III-Semester%20Supply%20Exams,%20JuneJuly-2025%20Computer%20Architecture%20(Common%20for%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. III-Semester Supply Exams, JuneJuly-2025 Computer Architecture (Common for CSE & AIML).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE,AIML|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T10:31:58.964670+00:00"
     }
   }
 }
