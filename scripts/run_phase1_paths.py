@@ -75,6 +75,8 @@ _STUDY_YEAR_TO_SEMS: dict[str, set[str]] = {
     "IV": {"VII", "VIII"},
 }
 
+VALID_BE_DEPTS: set[str] = {"CIVIL", "CSE", "AIML", "ECE", "EEE", "IT", "MECH", "ALL"}
+
 
 def is_pdf_url(url: str) -> bool:
     parsed = urllib.parse.urlsplit(url)
@@ -272,10 +274,12 @@ def verify_against_path(path: str, parsed: dict[str, Any]) -> list[str]:
         elif has_pg_fn and not has_ug_fn:
             reasons.append("pg_cue_in_filename_but_classified_BE")
 
-    # Department grounding (each extracted dept must actually appear in the path)
+    # Department grounding (each extracted dept must be valid & actually appear in the path)
     if parsed["departments"] != ["UNIDENTIFIED"]:
         for dept in parsed["departments"]:
-            if not _is_dept_grounded(dept, path_real):
+            if parsed["programme"] == "BE" and dept not in VALID_BE_DEPTS:
+                reasons.append(f"invalid_be_dept({dept})")
+            elif not _is_dept_grounded(dept, path_real):
                 reasons.append(f"dept_not_in_path({dept})")
 
     # Semester grounding + study-year sanity check
@@ -337,6 +341,8 @@ def call_ollama_path(
 
 
 def _describe_reason(reason: str) -> str:
+    if reason.startswith("invalid_be_dept("):
+        return f"{reason} — NOT one of the 7 valid BE dept codes (CIVIL, CSE, AIML, ECE, EEE, IT, MECH) or ALL. For Open Electives (OE) use ALL; never use a subject name"
     if reason.startswith("dept_not_in_path("):
         return f"{reason} — extracted department was NOT found in the path (check exact branch folder/code, e.g. 'I T' means IT, not CSE/ALL)"
     if reason.startswith("semester_not_in_path("):
