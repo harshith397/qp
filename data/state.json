@@ -60325,6 +60325,196 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T17:16:32.598161+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.E.E.)%20II-Semester%20Backlog%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Basic%20Electrical%20Engineering%20(R-20%20to%20R-24)%20(Common%20for%20CSE,%20AIML%20&%20ECE).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.E.E.) II-Semester Backlog Examinations, JuneJuly-2026 – Basic Electrical Engineering (R-20 to R-24) (Common for CSE, AIML & ECE).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE,CSE,AIML|II|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE",
+          "CSE",
+          "AIML"
+        ],
+        "semester": "II",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:16:48.138581+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.E.E.)%20II-Semester%20Backlog%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Power%20System-I.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.E.E.) II-Semester Backlog Examinations, JuneJuly-2026 – Power System-I.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|II|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "II",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:17:00.409300+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.E.E.)%20II-Semester%20Main%20&%20Backlog%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Electrical%20Network%20Analysis.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.E.E.) II-Semester Main & Backlog Examinations, JuneJuly-2026 – Electrical Network Analysis.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|II|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "II",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:17:13.091379+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.E.E.)%20II-Semester%20Main%20&%20Backlog%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Object%20Oriented%20Programming%20using%20C++.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.E.E.) II-Semester Main & Backlog Examinations, JuneJuly-2026 – Object Oriented Programming using C++.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|II|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "II",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:17:25.737891+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.E.E.)%20II-Semester%20Main%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Basic%20Electrical%20Engineering%20(R-25)%20(Common%20for%20CSE,%20AIML%20&%20ECE).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.E.E.) II-Semester Main Examinations, JuneJuly-2026 – Basic Electrical Engineering (R-25) (Common for CSE, AIML & ECE).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE,CSE,AIML|II|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE",
+          "CSE",
+          "AIML"
+        ],
+        "semester": "II",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T17:17:39.405848+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.E.E.)%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20DC%20Machines%20&%20Transformers.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.E.E.) III-Semester Supplementary Examinations, JuneJuly-2026 – DC Machines & Transformers.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T17:17:51.398599+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.E.E.)%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Electrical%20Network%20Analysis.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.E.E.) III-Semester Supplementary Examinations, JuneJuly-2026 – Electrical Network Analysis.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|III|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "III",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:18:03.683245+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.E.E.)%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Electromagnetic%20Field%20Theory.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.E.E.) III-Semester Supplementary Examinations, JuneJuly-2026 – Electromagnetic Field Theory.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|III|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "III",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:18:16.291702+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.E.E.)%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Electronic%20Devices%20and%20Circuits%20(R-24).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.E.E.) III-Semester Supplementary Examinations, JuneJuly-2026 – Electronic Devices and Circuits (R-24).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|III|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "III",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:18:28.972744+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.E.E.)%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Electronics%20Engineering-I.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.E.E.) III-Semester Supplementary Examinations, JuneJuly-2026 – Electronics Engineering-I.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T17:18:40.957446+00:00"
     }
   }
 }
