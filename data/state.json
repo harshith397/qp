@@ -56799,6 +56799,202 @@
       "first_reasons": [
         "dept_not_in_path(CSE)"
       ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2039%20Papers-23122025%20OK-Completed/B.E.%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Image%20Processing.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 39 Papers-23122025 OK-Completed/B.E. VI-Semester Main & Backlog May 2025 Image Processing.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|IM|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IM"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(IM)"
+      ],
+      "updated_at": "2026-12-28T16:19:18.772001+00:00",
+      "first_raw": "BE|CSE|VI|2025",
+      "first_reasons": [
+        "dept_not_in_path(CSE)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2040%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E)%20III-Semester%20Supple%20July-2025%20Digital%20Logic%20Design.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 40 Papers-23122025 OK-Completed/B.E. (E.C.E) III-Semester Supple July-2025 Digital Logic Design.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T16:19:34.760266+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2040%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E)%20lII-Semester%20Supple%20July-2025%20Digital%20Logic%20Design-Duplicate.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 40 Papers-23122025 OK-Completed/B.E. (E.C.E) lII-Semester Supple July-2025 Digital Logic Design-Duplicate.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ECE|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year",
+        "semester_not_in_path(III)"
+      ],
+      "updated_at": "2026-12-28T16:20:12.021219+00:00",
+      "first_raw": "BE|ECE|III|UNIDENTIFIED",
+      "first_reasons": [
+        "missing_year",
+        "semester_not_in_path(III)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2040%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20V-Semester%20Suppl%20July-2025%20Microprocessors%20and%20Microcontrollers.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 40 Papers-23122025 OK-Completed/B.E. (E.C.E.) V-Semester Suppl July-2025 Microprocessors and Microcontrollers.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T16:20:28.208652+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2040%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20V-Semester%20Supple%20July-2025%20%20Analog%20and%20Digital%20Communication%20Systems.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 40 Papers-23122025 OK-Completed/B.E. (E.C.E.) V-Semester Supple July-2025  Analog and Digital Communication Systems.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T16:20:44.495694+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2040%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20V-Semester%20Supple%20July-2025.%20Analog%20and%20Digital%20Communication%20Systems.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 40 Papers-23122025 OK-Completed/B.E. (E.C.E.) V-Semester Supple July-2025. Analog and Digital Communication Systems.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T16:21:00.738158+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2040%20Papers-23122025%20OK-Completed/B.E.%20(E.E.E)%20III-Semester%20Supple%20July-2025.%20Electrical%20Network%20Analysis.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 40 Papers-23122025 OK-Completed/B.E. (E.E.E) III-Semester Supple July-2025. Electrical Network Analysis.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T16:21:16.903678+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2040%20Papers-23122025%20OK-Completed/B.E.%20(E.E.E.)%20V-Semester%20Supple%20July-2025%20%20Digital%20Electronics.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 40 Papers-23122025 OK-Completed/B.E. (E.E.E.) V-Semester Supple July-2025  Digital Electronics.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T16:21:32.962464+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2040%20Papers-23122025%20OK-Completed/B.E.%20(I.T.)%20V-Semester%20Supple%20July-2025%20Microprocessors%20and%20Interfacing.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 40 Papers-23122025 OK-Completed/B.E. (I.T.) V-Semester Supple July-2025 Microprocessors and Interfacing.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T16:21:49.224962+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2040%20Papers-23122025%20OK-Completed/B.E.%20(IT.)%20V-Semester%20Supple%20July-2025%20Operating%20Systems.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 40 Papers-23122025 OK-Completed/B.E. (IT.) V-Semester Supple July-2025 Operating Systems.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T16:22:05.476228+00:00"
     }
   }
 }
