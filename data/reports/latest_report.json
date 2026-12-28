@@ -1,13 +1,15 @@
 {
-  "timestamp": "2026-12-28T17:59:19.152338+00:00",
-  "phase": "phase1",
-  "job_status": "success",
-  "run_id": "52340106652",
-  "run_url": "https://github.com/harshith397/qp/actions/runs/52340106652",
+  "timestamp": "2026-12-28T18:00:39.483905+00:00",
+  "phase": "phase2",
+  "job_status": "cancelled",
+  "run_id": "52353086379",
+  "run_url": "https://github.com/harshith397/qp/actions/runs/52353086379",
   "new_failed": 0,
   "new_vision_unid_pages": 0,
-  "alert_triggered": false,
-  "alert_reasons": [],
+  "alert_triggered": true,
+  "alert_reasons": [
+    "job_cancelled"
+  ],
   "counts": {
     "total_seen": 3564,
     "done_path": 2040,
