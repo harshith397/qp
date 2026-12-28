@@ -60141,6 +60141,190 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T17:14:24.568355+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.C.E.)%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Electronic%20Devices%20(R-24).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.C.E.) III-Semester Supplementary Examinations, JuneJuly-2026 – Electronic Devices (R-24).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|III|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "III",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:14:39.154813+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.C.E.)%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Signal%20Analysis%20and%20Transform%20Techniques.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.C.E.) III-Semester Supplementary Examinations, JuneJuly-2026 – Signal Analysis and Transform Techniques.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T17:14:51.624268+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.C.E.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Data%20Structures.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.C.E.) IV-Semester Advanced Supplementary Examinations, July-2026 – Data Structures.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:15:04.173858+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.C.E.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Electromagnetic%20Field%20Theory.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.C.E.) IV-Semester Advanced Supplementary Examinations, July-2026 – Electromagnetic Field Theory.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:15:16.874132+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.C.E.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Probability%20Theory%20and%20Stochastic%20Process.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.C.E.) IV-Semester Advanced Supplementary Examinations, July-2026 – Probability Theory and Stochastic Process.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:15:29.683456+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.C.E.)%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20July-2023%20%E2%80%93%20Probability%20Theory%20and%20Stochastic%20Process.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.C.E.) IV-Semester Main & Backlog Examinations, July-2023 – Probability Theory and Stochastic Process.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:15:42.547823+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.C.E.)%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Electromagnetic%20Field%20Theory.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.C.E.) IV-Semester Main & Backlog Examinations, MayJune-2026 – Electromagnetic Field Theory.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:15:55.366149+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.C.E.)%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Electronic%20Circuits%20(R-23,%20R-24).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.C.E.) IV-Semester Main & Backlog Examinations, MayJune-2026 – Electronic Circuits (R-23, R-24).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|IV|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T17:16:07.775095+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.E.E.)%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Circuit%20Theory.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.E.E.) I-Semester Supplementary Examinations, July-2026 – Circuit Theory.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|I|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "I",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:16:19.883817+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.E.E.)%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Programming%20and%20Problem%20Solving%20for%20EEE.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.E.E.) I-Semester Supplementary Examinations, July-2026 – Programming and Problem Solving for EEE.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|I|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "I",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:16:32.598161+00:00"
     }
   }
 }
