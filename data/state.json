@@ -59980,6 +59980,234 @@
       "first_reasons": [
         "semester_not_in_path(VI)"
       ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20VI-Sernester%20Main%20&%20Backlog%20May%202025%20Automiatic%20Train%20Protection%20System%20%E2%80%94%20Kavach%20(OE-IV).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. VI-Sernester Main & Backlog May 2025 Automiatic Train Protection System — Kavach (OE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "semester_not_in_path(VI)"
+      ],
+      "updated_at": "2026-12-28T20:30:40.963364+00:00",
+      "first_raw": "BE|ALL|VI|2025",
+      "first_reasons": [
+        "semester_not_in_path(VI)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20VII-Semester%20Supply,%20May-2025%20Economics%20and%20Finance%20for%20Engineers.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. VII-Semester Supply, May-2025 Economics and Finance for Engineers.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T20:31:19.326934+00:00",
+      "first_raw": "BE|ALL|VII|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/M.E.%20(Mech.%20Engg.%20%20AD&M)%20II-Semester%20Main%20Exams,%20June%20July-2025%20Design%20for%20Manufacture%20and%20Assembly.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/M.E. (Mech. Engg.  AD&M) II-Semester Main Exams, June July-2025 Design for Manufacture and Assembly.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "ME|MECH|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T20:31:36.769059+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/M.E.%20(Mech.%20Engg.%20%20AD&M)%20II-Semester%20Main%20Exams,%20JuneJuly-2025%20Metallurgy%20of%20Casting%20and%20Welding%20(Advanced%20Design%20&%20Manufacturing).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/M.E. (Mech. Engg.  AD&M) II-Semester Main Exams, JuneJuly-2025 Metallurgy of Casting and Welding (Advanced Design & Manufacturing).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "ME|MECH|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T20:31:54.622759+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-31012025/BE%20III-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(LT.)%20VII-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025%20Data%20Analytics%20with%20Visualization%20(PE-II).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-31012025/BE III-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (LT.) VII-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025 Data Analytics with Visualization (PE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T20:32:38.586378+00:00",
+      "first_raw": "BE|ALL|VII|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-31012025/BE%20III-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20II-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Microprocessors,%20Microcontrollers%20&%20Interfacing%20(Com.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-31012025/BE III-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. II-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Microprocessors, Microcontrollers & Interfacing (Com.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|MECH|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(MECH)"
+      ],
+      "updated_at": "2026-12-28T20:33:22.900862+00:00",
+      "first_raw": "BE|MECH|II|2025",
+      "first_reasons": [
+        "dept_not_in_path(MECH)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-31012025/BE%20III-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20III-Semester%20Main%20%20Backlog%20Examinations%20%20Dec.-2024%20Jan-2025%20%24kill%20Development%20Course-I%20Communication%20Skills%20in%20E.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-31012025/BE III-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. III-Semester Main  Backlog Examinations  Dec.-2024 Jan-2025 $kill Development Course-I Communication Skills in E.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T20:34:06.455133+00:00",
+      "first_raw": "BE|ALL|III|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-31012025/BE%20III-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20III-Semester%20Main%20%20Backlog%20Examinations%20%20Dec.2024%20Jan-2025%20%24kill%20Development%20Course-I%20Communication%20Skills%20in%20En.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-31012025/BE III-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. III-Semester Main  Backlog Examinations  Dec.2024 Jan-2025 $kill Development Course-I Communication Skills in En.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T20:34:50.172801+00:00",
+      "first_raw": "BE|ALL|III|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-31012025/BE%20III-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20III-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025%20Microprocessors,%20Microcontrollers%20&%20Interfacing%20(Com.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-31012025/BE III-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. III-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025 Microprocessors, Microcontrollers & Interfacing (Com.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T20:35:34.451936+00:00",
+      "first_raw": "BE|MECH|III|2025",
+      "first_reasons": [
+        "dept_not_in_path(MECH)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-31012025/BE%20III-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20III-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Human%20Values%20and%20Professional%20Ethics-II%20(R-23)%20(Com.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-31012025/BE III-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. III-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Human Values and Professional Ethics-II (R-23) (Com.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T20:36:18.762581+00:00",
+      "first_raw": "BE|ALL|III|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
     }
   }
 }
