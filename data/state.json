@@ -63053,6 +63053,219 @@
       "first_reasons": [
         "dept_not_in_path(CSE)"
       ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Finance%20Management%20for%20Engineers%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Main & Backlog Examinations, MayJune-2026 – Finance Management for Engineers (OE-II).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|FINANCE|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "FINANCE"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:51:19.693247+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20FinTech-BFSI%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Main & Backlog Examinations, MayJune-2026 – FinTech-BFSI (OE-II).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|FINTECH|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "FINTECH"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:51:33.209519+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Human%20Values%20and%20Professional%20Ethics-II%20(Common%20for%20EEE%20&%20IT).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Main & Backlog Examinations, MayJune-2026 – Human Values and Professional Ethics-II (Common for EEE & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE,IT|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE",
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:51:46.838137+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Kinematics%20and%20Dynamics%20of%20Robotics%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Main & Backlog Examinations, MayJune-2026 – Kinematics and Dynamics of Robotics (OE-II).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ROBOTICS|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ROBOTICS"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:52:16.195134+00:00",
+      "first_raw": "BE|MECH|IV|UNIDENTIFIED",
+      "first_reasons": [
+        "missing_year",
+        "dept_not_in_path(MECH)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Machine%20Learning%20(Common%20for%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Main & Backlog Examinations, MayJune-2026 – Machine Learning (Common for CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:52:29.954292+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Mathematical%20Computing%20for%20AI%20&%20ML%20with%20Python%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Main & Backlog Examinations, MayJune-2026 – Mathematical Computing for AI & ML with Python (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T17:52:59.101993+00:00",
+      "first_raw": "BE|CSE|IV|2026",
+      "first_reasons": [
+        "dept_not_in_path(CSE)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Mathematical%20Programming%20for%20Numerical%20Computation%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Main & Backlog Examinations, MayJune-2026 – Mathematical Programming for Numerical Computation (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T17:53:28.159164+00:00",
+      "first_raw": "BE|CSE|IV|2026",
+      "first_reasons": [
+        "dept_not_in_path(CSE)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Numerical%20Methods%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Main & Backlog Examinations, MayJune-2026 – Numerical Methods (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|NUMMETH|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "NUMMETH"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [
+        "dept_not_in_path(NUMMETH)"
+      ],
+      "updated_at": "2026-12-28T17:53:57.811517+00:00",
+      "first_raw": "BE|NUMMETH|IV|2026",
+      "first_reasons": [
+        "dept_not_in_path(NUMMETH)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Numerical%20Methods,%20Probability%20&%20Statistics.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Main & Backlog Examinations, MayJune-2026 – Numerical Methods, Probability & Statistics.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|NUMMETH|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "NUMMETH"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [
+        "dept_not_in_path(NUMMETH)"
+      ],
+      "updated_at": "2026-12-28T17:54:27.587598+00:00",
+      "first_raw": "BE|NUMMETH|IV|UNIDENTIFIED",
+      "first_reasons": [
+        "missing_year",
+        "dept_not_in_path(NUMMETH)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Operating%20Systems%20(Common%20for%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Main & Backlog Examinations, MayJune-2026 – Operating Systems (Common for CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:54:41.412569+00:00"
     }
   }
 }
