@@ -42056,6 +42056,172 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T11:34:27.732039+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%202%20Papers-23122025%20OK/B.E.%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2025%20Basics%20of%20Java%20Programming%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 2 Papers-23122025 OK/B.E. IV-Semester Advanced Supplementary Examinations, July-2025 Basics of Java Programming (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(CSE)"
+      ],
+      "updated_at": "2026-12-28T11:34:45.313713+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%202%20Papers-23122025%20OK/B.E.%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2025%20Critical%20Thinking%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 2 Papers-23122025 OK/B.E. IV-Semester Advanced Supplementary Examinations, July-2025 Critical Thinking (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T11:35:01.675312+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2020%20Papers-23122025%20OK/B.E.%20(Civil%20Engg.)%20VII-Semester%20Supplementary%20Exams,%20May-2025%20Finite%20Element%20Method.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 20 Papers-23122025 OK/B.E. (Civil Engg.) VII-Semester Supplementary Exams, May-2025 Finite Element Method.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T11:35:17.616476+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2020%20Papers-23122025%20OK/B.E.%20(Civil)%20VI-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Construction%20Management%20and%20Administration.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 20 Papers-23122025 OK/B.E. (Civil) VI-Semester Main & Backlog Exams, May June-2025 Construction Management and Administration.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:35:34.175917+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2020%20Papers-23122025%20OK/B.E.%20(E.C.E.)%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Electronic%20Circuits%20(R-22,R-23).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 20 Papers-23122025 OK/B.E. (E.C.E.) IV-Semester Main & Backlog Exams, May June-2025 Electronic Circuits (R-22,R-23).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:35:50.327071+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2020%20Papers-23122025%20OK/B.E.%20(E.C.E.)%20VI-Semester%20Main%20&%20Backlog%20Exams,%20MayJune-2025%20Computer%20Networks.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 20 Papers-23122025 OK/B.E. (E.C.E.) VI-Semester Main & Backlog Exams, MayJune-2025 Computer Networks.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:36:06.500550+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2020%20Papers-23122025%20OK/B.E.%20(E.E.E.)%20VI-Semester%20Main%20&%20Backlog%20Exams,%20MayJune-2025%20Signals%20and%20Systems.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 20 Papers-23122025 OK/B.E. (E.E.E.) VI-Semester Main & Backlog Exams, MayJune-2025 Signals and Systems.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:36:22.607621+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2020%20Papers-23122025%20OK/B.E.%20(IT.)%20IV-Semester%20Main%20&%20Backlog%20Exams,%20MayJune-2025%20Full%20Stack%20Development.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 20 Papers-23122025 OK/B.E. (IT.) IV-Semester Main & Backlog Exams, MayJune-2025 Full Stack Development.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:36:38.815303+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2020%20Papers-23122025%20OK/B.E.%20(Mech.%20Engg)%20VI-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Dynamics%20of%20Machines.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 20 Papers-23122025 OK/B.E. (Mech. Engg) VI-Semester Main & Backlog Exams, May June-2025 Dynamics of Machines.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:36:55.640962+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2020%20Papers-23122025%20OK/B.E.%20(Mech.%20Engg.)%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Fluid%20Mechanics%20and%20Hydraulic%20Machines.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 20 Papers-23122025 OK/B.E. (Mech. Engg.) IV-Semester Main & Backlog Exams, May June-2025 Fluid Mechanics and Hydraulic Machines.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:37:12.402594+00:00"
     }
   }
 }
