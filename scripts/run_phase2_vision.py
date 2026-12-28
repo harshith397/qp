@@ -64,9 +64,9 @@ Output format — EXACTLY one line and nothing else:
 
 Field rules (use UNIDENTIFIED for ANY missing/unreadable field; never guess):
 - PROGRAMME: "BE" (B.E./B.Tech.) or "ME" (M.E./M.Tech.). Merge M.Tech. into "ME".
-- DEPT: uppercase short codes (e.g. CSE, AIML, ECE, EEE, MECH, CIVIL, IT). Remove dots (e.g. C.S.E. -> CSE, Mech. Engg. -> MECH). Comma-separated for multiple. Use ALL for all branches.
+- DEPT: use exact uppercase BE codes CIVIL, CSE (also CS), AIML (also CSM/CSE-AIML/AI&ML), ECE, EEE, IT (also I T / I.T.), MECH (also Mech. Engg.). Comma-separated for multiple. Use ALL for Open Electives (OE, OE-I..IV) or all branches.
 - SEMESTER: Roman numeral I, II, III, IV, V, VI, VII, or VIII (convert 1-8; ignore codes after SEM).
-- YEAR: 4-digit exam calendar year (e.g. 2023, 2024). Do NOT confuse with year of study.
+- YEAR: 4-digit exam calendar year (e.g. 2023, 2024, 2025). If TWO exam years appear (e.g. Dec-2024 Jan-2025), pick the LATER year (2025). Do NOT confuse with year of study.
 - SUBJECT: exact subject title from the header (no pipes "|")."""
 
 SYSTEM_PROMPT_PAGE_TEXT = SYSTEM_PROMPT_PAGE_VISION.replace(
@@ -201,9 +201,15 @@ def parse_page_output(raw_text: str) -> dict[str, Any]:
     if raw_depts.strip().upper() in UNKNOWN_TOKENS:
         depts = ["UNIDENTIFIED"]
     else:
-        norm_d = re.sub(r"\.", "", raw_depts)
+        norm_d = re.sub(r"\bI\s*\.?\s*T\s*\.?\b", "IT", raw_depts, flags=re.IGNORECASE)
+        norm_d = re.sub(r"\bCSM\b", "AIML", norm_d, flags=re.IGNORECASE)
+        norm_d = re.sub(r"\bCS\b", "CSE", norm_d, flags=re.IGNORECASE)
+        norm_d = re.sub(r"\.", "", norm_d)
         norm_d = re.sub(r"\bMECH(?:ANICAL)?\s*ENGG?\b", "MECH", norm_d, flags=re.IGNORECASE)
-        depts = normalize_departments(norm_d) or ["UNIDENTIFIED"]
+        cleaned_parts = [pt.strip() for pt in re.split(r"[,;/]+", norm_d) if pt.strip() and pt.strip().upper() not in {"I", "T"}]
+        depts = normalize_departments(",".join(cleaned_parts)) if cleaned_parts else ["UNIDENTIFIED"]
+        if depts is None:
+            depts = ["UNIDENTIFIED"]
 
     sem = "UNIDENTIFIED" if raw_sem.strip().upper() in UNKNOWN_TOKENS else (normalize_semester(raw_sem) or "UNIDENTIFIED")
     year: Any = "UNIDENTIFIED" if raw_year.strip().upper() in UNKNOWN_TOKENS else (normalize_year(raw_year) or "UNIDENTIFIED")
@@ -221,6 +227,48 @@ def parse_page_output(raw_text: str) -> dict[str, Any]:
         "year": year,
         "subject": subj,
     }
+
+
+def _subject_norm_key(name: str) -> str:
+    """Case/whitespace/punctuation-insensitive key that preserves Roman/Arabic numbers (e.g. Math-I != Math-II)."""
+    return re.sub(r"[^a-z0-9]+", " ", name.lower()).strip()
+
+
+def _collect_known_subjects(items: dict[str, Any]) -> dict[str, str]:
+    """Return {norm_key -> canonical_subject_name} from completed/in-progress vision pages."""
+    known: dict[str, str] = {}
+    for rec in items.values():
+        pages = (rec.get("vision") or {}).get("pages") or {}
+        for p in pages.values():
+            if p.get("kind") != "PAPER":
+                continue
+            subj = str(p.get("subject") or "").strip()
+            if not subj or subj.upper() in UNKNOWN_TOKENS:
+                continue
+            known.setdefault(_subject_norm_key(subj), subj)
+    return known
+
+
+def _match_known_subject(subject: str, known_map: dict[str, str]) -> str:
+    """Match exact normalized key against known subjects; otherwise register & return as new."""
+    if not subject or subject.upper() in UNKNOWN_TOKENS:
+        return subject
+    key = _subject_norm_key(subject)
+    if key in known_map:
+        return known_map[key]
+    known_map[key] = subject
+    return subject
+
+
+def _build_subject_hint(known_map: dict[str, str], max_items: int = 80) -> str:
+    if not known_map:
+        return ""
+    names = sorted(known_map.values())[:max_items]
+    return (
+        "\nExisting subjects (if this paper matches one, reuse its exact name; "
+        "only introduce a new name if it is genuinely a new subject):\n- "
+        + "\n- ".join(names)
+    )
 
 
 def call_ollama(
@@ -334,6 +382,7 @@ def main() -> None:
     since_commit = 0
 
     completed_urls, completed_shas = _build_completed_lookup(items)
+    known_subjects = _collect_known_subjects(items)
 
     for url in pending_urls:
         if time.monotonic() >= deadline or (args.max_pages > 0 and total_pages_done >= args.max_pages):
@@ -397,13 +446,14 @@ def main() -> None:
             page = doc[page_num - 1]
             txt = page.get_text().strip()
             rotation_used = 0
+            subj_hint = _build_subject_hint(known_subjects)
 
             if len(txt) >= args.text_threshold:
                 raw, ms = call_ollama(
                     args.ollama_url,
                     args.model,
                     SYSTEM_PROMPT_PAGE_TEXT,
-                    f"Extract header metadata from this page text.\n\n{txt[:3000]}",
+                    f"Extract header metadata from this page text.{subj_hint}\n\n{txt[:3000]}",
                     None,
                     args.num_ctx,
                     48,
@@ -417,7 +467,7 @@ def main() -> None:
                     args.ollama_url,
                     args.model,
                     SYSTEM_PROMPT_PAGE_VISION,
-                    "Extract header metadata from this page image.",
+                    f"Extract header metadata from this page image.{subj_hint}",
                     crop_png,
                     args.num_ctx,
                     48,
@@ -438,7 +488,7 @@ def main() -> None:
                             args.ollama_url,
                             args.model,
                             SYSTEM_PROMPT_PAGE_VISION,
-                            "Extract header metadata from this upright page image.",
+                            f"Extract header metadata from this upright page image.{subj_hint}",
                             rotated_crop,
                             args.num_ctx,
                             48,
@@ -455,7 +505,7 @@ def main() -> None:
                             args.ollama_url,
                             args.model,
                             SYSTEM_PROMPT_PAGE_VISION,
-                            "Extract header metadata from this full page image.",
+                            f"Extract header metadata from this full page image.{subj_hint}",
                             full_png,
                             args.num_ctx,
                             48,
@@ -463,6 +513,10 @@ def main() -> None:
                         )
                         ms += ms3
                         raw, parsed, mode = raw3, parse_page_output(raw3), f"full-rot{rotation_used}"
+
+            # Match against existing subjects list first; only add genuinely new names
+            if parsed.get("kind") == "PAPER" and parsed.get("subject"):
+                parsed["subject"] = _match_known_subject(parsed["subject"], known_subjects)
 
             vision["pages"][str(page_num)] = {
                 **parsed,

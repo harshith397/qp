@@ -50,11 +50,20 @@ SYSTEM_PROMPT_PHASE1 = """\
 Extract metadata from an academic question-paper file path.
 Note: Even under a "Bachelor of Engineering" folder, individual paths/filenames may contain ME or M.Tech. papers. Trust the specific folder names and PDF filename over generic top-level folders.
 
+Valid BE departments and codes (always output these exact uppercase codes):
+- CIVIL: Civil Engineering
+- CSE: Computer Science and Engg. (also written CS)
+- AIML: CSE - AI & ML (also written CSM, CSE-AIML, AI&ML)
+- ECE: Electronics and Communications Engineering
+- EEE: Electrical and Electronics Engg.
+- IT: Information Technology (also written "I T", "I.T", "I.T.")
+- MECH: Mechanical Engineering (also written Mech. Engg.)
+
 Rules:
 - programme: "BE" (undergraduate B.E./B.Tech.) or "ME" (postgraduate M.E./ME/M.Tech./MTech). Merge M.Tech. into "ME". If conflicting, missing, or unclear, output UNIDENTIFIED.
-- departments: uppercase short codes (e.g. CSE, AIML, ECE, EEE, MECH, CIVIL, IT). Remove dots and programme prefixes (e.g. "M.E - ECE" -> ECE, "C.S.E." -> CSE). List multiple comma-separated. Use ALL only if explicitly common to all branches/departments. Use UNIDENTIFIED if missing or unclear.
+- departments: use the exact uppercase codes above (deduplicated; comma-separated if multiple). Normalize "I T" / "I.T" -> "IT" (output it ONCE, never "IT,I.T"). Normalize "CSM" / "CSE-AIML" -> "AIML". If a subject is an Open Elective (e.g. OE, OE-I, OE-II, OE-III, OE-IV, Open Elective) or explicitly common to all branches, output ALL. Never invent a department code from a subject name (e.g. ENTREPRENEURSHIP is a subject, not a dept). Use UNIDENTIFIED only if truly missing.
 - semester: Roman numeral I, II, III, IV, V, VI, VII, or VIII. Convert Arabic 1-8 to Roman. Ignore trailing set/paper numbers after SEM (e.g. "1-SEM-3" -> I), dates, Supply, CBCS. Do NOT confuse with year of study (e.g. "III Year" is NOT semester III). Use UNIDENTIFIED if missing or unclear.
-- year: 4-digit exam calendar year (e.g. 2024, 2018). Do NOT confuse with year of study. Use UNIDENTIFIED if missing or unclear.
+- year: 4-digit exam calendar year (e.g. 2023, 2024, 2025). Multiple months in the SAME year (e.g. "July 2023" and "Aug 2023") are NOT ambiguous -> output 2023. If TWO exam years appear (e.g. "Dec-2024 Jan-2025"), pick the LATER year (2025). Do NOT confuse with year of study. Use UNIDENTIFIED only if no 4-digit exam year exists.
 
 Output format: EXACTLY one line with 4 pipe-separated fields and nothing else:
 PROGRAMME|DEPT1,DEPT2|SEMESTER|YEAR"""
@@ -65,6 +74,8 @@ _STUDY_YEAR_TO_SEMS: dict[str, set[str]] = {
     "III": {"V", "VI"},
     "IV": {"VII", "VIII"},
 }
+
+VALID_BE_DEPTS: set[str] = {"CIVIL", "CSE", "AIML", "ECE", "EEE", "IT", "MECH", "ALL"}
 
 
 def is_pdf_url(url: str) -> bool:
@@ -122,9 +133,17 @@ def parse_phase1_output(raw_text: str) -> tuple[dict[str, Any] | None, str | Non
     if raw_depts.strip().upper() in UNKNOWN_TOKENS:
         depts = ["UNIDENTIFIED"]
     else:
-        norm_d = re.sub(r"\.", "", raw_depts)
+        norm_d = raw_depts
+        # Normalize spaced/dotted dept variants BEFORE splitting & deduplicating
+        norm_d = re.sub(r"\bI\s*\.?\s*T\s*\.?\b", "IT", norm_d, flags=re.IGNORECASE)
+        norm_d = re.sub(r"\bCSM\b", "AIML", norm_d, flags=re.IGNORECASE)
+        norm_d = re.sub(r"\bCSE\s*[-–/]\s*AI\s*(?:&|AND)?\s*ML\b", "AIML", norm_d, flags=re.IGNORECASE)
+        norm_d = re.sub(r"\bCS\b", "CSE", norm_d, flags=re.IGNORECASE)
+        norm_d = re.sub(r"\.", "", norm_d)
         norm_d = re.sub(r"\bMECH(?:ANICAL)?\s*ENGG?\b", "MECH", norm_d, flags=re.IGNORECASE)
-        parsed_depts = normalize_departments(norm_d)
+        # Drop stray single-letter fragments (e.g. from "IT,I")
+        cleaned_parts = [pt.strip() for pt in re.split(r"[,;/]+", norm_d) if pt.strip() and pt.strip().upper() not in {"I", "T"}]
+        parsed_depts = normalize_departments(",".join(cleaned_parts)) if cleaned_parts else None
         depts = parsed_depts if parsed_depts is not None else ["UNIDENTIFIED"]
 
     if raw_sem.strip().upper() in UNKNOWN_TOKENS:
@@ -145,8 +164,8 @@ def parse_phase1_output(raw_text: str) -> tuple[dict[str, Any] | None, str | Non
 _ROMAN_TO_INT = {"I": "1", "II": "2", "III": "3", "IV": "4", "V": "5", "VI": "6", "VII": "7", "VIII": "8"}
 
 _DEPT_EXPANSIONS: dict[str, list[str]] = {
-    "CSE": [r"computer\s+science"],
-    "AIML": [r"ai\s*(?:&|and|\-|/)?\s*ml", r"artificial\s+intelligence\s+(?:&|and)\s+machine\s+learning", r"cs\s*\(\s*aiml\s*\)"],
+    "CSE": [r"computer\s+science", r"(?<![A-Za-z])cs(?![A-Za-z])"],
+    "AIML": [r"\bcsm\b", r"ai\s*(?:&|and|\-|/)?\s*ml", r"artificial\s+intelligence\s+(?:&|and)\s+machine\s+learning", r"cs\s*\(\s*aiml\s*\)"],
     "ECE": [r"electronics?\s*(?:&|and)?\s*comm"],
     "EEE": [r"electrical\s*(?:&|and)?\s*electronics?"],
     "MECH": [r"mech(?:anical)?"],
@@ -167,7 +186,9 @@ def _is_dept_grounded(dept: str, path_no_prefix: str) -> bool:
         cleaned = re.sub(r"\ball\s+files\b", " ", path_no_prefix, flags=re.IGNORECASE)
         return bool(
             re.search(
-                r"\b(?:all\s+branch(?:es)?|all\s+dept(?:s|artments)?|common\s+(?:to|for)\s+all|all\s+eng(?:g|ineering)?|all\s+ug|all\s+pg)\b|\(\s*all\s*\)",
+                r"\b(?:all\s+branch(?:es)?|all\s+dept(?:s|artments)?|common\s+(?:to|for)\s+all|all\s+eng(?:g|ineering)?|all\s+ug|all\s+pg|open\s+elective)\b"
+                r"|\(\s*all\s*\)"
+                r"|\bOE(?:\s*[-–—]?\s*(?:I|II|III|IV|V|VI|[1-6]))?\b",
                 cleaned,
                 re.IGNORECASE,
             )
@@ -254,10 +275,12 @@ def verify_against_path(path: str, parsed: dict[str, Any]) -> list[str]:
         elif has_pg_fn and not has_ug_fn:
             reasons.append("pg_cue_in_filename_but_classified_BE")
 
-    # Department grounding (each extracted dept must actually appear in the path)
+    # Department grounding (each extracted dept must be valid & actually appear in the path)
     if parsed["departments"] != ["UNIDENTIFIED"]:
         for dept in parsed["departments"]:
-            if not _is_dept_grounded(dept, path_real):
+            if parsed["programme"] == "BE" and dept not in VALID_BE_DEPTS:
+                reasons.append(f"invalid_be_dept({dept})")
+            elif not _is_dept_grounded(dept, path_real):
                 reasons.append(f"dept_not_in_path({dept})")
 
     # Semester grounding + study-year sanity check
@@ -290,7 +313,7 @@ def call_ollama_path(
     user_content: str,
     keep_alive: str,
     num_ctx: int,
-    temperature: float = 0.0,
+    temperature: float = 0.2,
 ) -> dict[str, Any]:
     payload = {
         "model": model,
@@ -319,6 +342,8 @@ def call_ollama_path(
 
 
 def _describe_reason(reason: str) -> str:
+    if reason.startswith("invalid_be_dept("):
+        return f"{reason} — NOT one of the 7 valid BE dept codes (CIVIL, CSE, AIML, ECE, EEE, IT, MECH) or ALL. For Open Electives (OE) use ALL; never use a subject name"
     if reason.startswith("dept_not_in_path("):
         return f"{reason} — extracted department was NOT found in the path (check exact branch folder/code, e.g. 'I T' means IT, not CSE/ALL)"
     if reason.startswith("semester_not_in_path("):
@@ -502,7 +527,7 @@ def main() -> None:
                 retry_prompt,
                 args.keep_alive,
                 args.num_ctx,
-                temperature=0.0,
+                temperature=0.2,
             )
             wall_ms += retry_call["wall_ms"]
             final_raw = retry_call["content"]
