@@ -55705,6 +55705,233 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T18:51:14.189007+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/ECE/III%20SEMESTER/February%202024/Complex%20Variables%20(OE-I)%20%20B.E.%20III-Sem,%20ECE%20%20Jan%20&%20Feb.-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/ECE/III SEMESTER/February 2024/Complex Variables (OE-I)  B.E. III-Sem, ECE  Jan & Feb.-2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ECE|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [
+        "semester_not_in_path(IV)"
+      ],
+      "updated_at": "2026-12-28T18:51:57.807881+00:00",
+      "first_raw": "BE|ECE|IV|2024",
+      "first_reasons": [
+        "semester_not_in_path(IV)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/ECE/III%20SEMESTER/February%202024/Digital%20Logic%20Design%20%20%20B.E.%20(E.C.E.)%20III-Semester,%20Feb-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/ECE/III SEMESTER/February 2024/Digital Logic Design   B.E. (E.C.E.) III-Semester, Feb-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ECE|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:52:39.966972+00:00",
+      "first_raw": "BE|ECE|IV|2024",
+      "first_reasons": [
+        "semester_not_in_path(IV)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/ECE/III%20SEMESTER/February%202024/Electronic%20Devices%20%20B.E.%20(E.C.E.)%20III-Semester,%20Jan.Feb.-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/ECE/III SEMESTER/February 2024/Electronic Devices  B.E. (E.C.E.) III-Semester, Jan.Feb.-2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ECE|IV|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2024
+      },
+      "reasons": [
+        "semester_not_in_path(IV)"
+      ],
+      "updated_at": "2026-12-28T18:53:22.039268+00:00",
+      "first_raw": "BE|ECE|IV|2024",
+      "first_reasons": [
+        "semester_not_in_path(IV)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/ECE/III%20SEMESTER/February%202024/Network%20Analysis%20and%20Transmission%20Line%20%20B.E.%20(E.C.E.)%20III-Semester,%20Feb.-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/ECE/III SEMESTER/February 2024/Network Analysis and Transmission Line  B.E. (E.C.E.) III-Semester, Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ECE|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:54:04.159434+00:00",
+      "first_raw": "BE|ECE|IV|2024",
+      "first_reasons": [
+        "semester_not_in_path(IV)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/ECE/III%20SEMESTER/February%202024/Non-Conventional%20Energy%20Sources%20(OE-I)%20%20B.E.%20III-Sem%20%20Jan%20&%20Feb.-2024,%20ECE.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/ECE/III SEMESTER/February 2024/Non-Conventional Energy Sources (OE-I)  B.E. III-Sem  Jan & Feb.-2024, ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ECE|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:54:47.834064+00:00",
+      "first_raw": "BE|ECE|VI|2024",
+      "first_reasons": [
+        "semester_not_in_path(VI)",
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/ECE/III%20SEMESTER/February%202024/Partial%20Differential%20Equations%20and%20Numerical%20Methods,%20ECE,%20%20%20B.E.%20III-Sem%20Feb.-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/ECE/III SEMESTER/February 2024/Partial Differential Equations and Numerical Methods, ECE,   B.E. III-Sem Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ECE|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:55:29.962467+00:00",
+      "first_raw": "BE|ECE|IV|2024",
+      "first_reasons": [
+        "semester_not_in_path(IV)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/ECE/III%20SEMESTER/February%202024/Programming%20Techniques%20to%20Problem%20Solving,%20ECE,%20III%20Sem%20%20B.E.%20III-Sem,%20Feb%20%202024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/ECE/III SEMESTER/February 2024/Programming Techniques to Problem Solving, ECE, III Sem  B.E. III-Sem, Feb  2024.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ECE|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:56:12.381148+00:00",
+      "first_raw": "BE|ECE|IV|2024",
+      "first_reasons": [
+        "semester_not_in_path(IV)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/ECE/III%20SEMESTER/February%202024/Signal%20Analysis%20and%20Transform%20Techniques%20B.E.%20(E.C.E.)%20III-Semester%20Feb.-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/ECE/III SEMESTER/February 2024/Signal Analysis and Transform Techniques B.E. (E.C.E.) III-Semester Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ECE|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:56:55.375460+00:00",
+      "first_raw": "BE|ECE|VI|2024",
+      "first_reasons": [
+        "semester_not_in_path(VI)",
+        "sem_year_mismatch(II_Year_vs_VI)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/ECE/III%20SEMESTER/February%202024/Skill%20Development%20Course-II%20--Aptitude-I%20%20B.E.%20III-Sem%20%20Feb%20-2024,%20ECE.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/ECE/III SEMESTER/February 2024/Skill Development Course-II --Aptitude-I  B.E. III-Sem  Feb -2024, ECE.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ECE|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:57:38.717061+00:00",
+      "first_raw": "BE|ECE|II|2024",
+      "first_reasons": [
+        "semester_not_in_path(II)",
+        "sem_year_mismatch(II_Year_vs_II)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/EEE/III%20SEMESTER/February%202024/Electrical%20Network%20Analysis%20%20B.E.%20(E.E.E.)%20III-Sem%20Feb.-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/EEE/III SEMESTER/February 2024/Electrical Network Analysis  B.E. (E.E.E.) III-Sem Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|EEE|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:58:20.626187+00:00",
+      "first_raw": "BE|EEE|IV|2024",
+      "first_reasons": [
+        "semester_not_in_path(IV)"
+      ]
     }
   }
 }
