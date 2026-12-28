@@ -55932,6 +55932,210 @@
       "first_reasons": [
         "semester_not_in_path(IV)"
       ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/EEE/III%20SEMESTER/February%202024/Electromagnetic%20Field%20Theor%20%20B.E.%20(E.E.E.)%20III-Semester%20%20Feb.-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/EEE/III SEMESTER/February 2024/Electromagnetic Field Theor  B.E. (E.E.E.) III-Semester  Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|EEE|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:59:04.517782+00:00",
+      "first_raw": "BE|EEE|IV|2024",
+      "first_reasons": [
+        "semester_not_in_path(IV)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/EEE/III%20SEMESTER/February%202024/Electronics%20Engineering-I%20%20%20B.E.%20(E.E.E.)%20III-Semester,%20Feb-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/EEE/III SEMESTER/February 2024/Electronics Engineering-I   B.E. (E.E.E.) III-Semester, Feb-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|EEE|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:59:46.443380+00:00",
+      "first_raw": "BE|EEE|IV|2024",
+      "first_reasons": [
+        "semester_not_in_path(IV)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/I%20T/III%20SEMESTER/Febraury%202024/Data%20Structures%20%20B.E.%20III-Sem%20%20Feb.-2024,%20IT.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/I T/III SEMESTER/Febraury 2024/Data Structures  B.E. III-Sem  Feb.-2024, IT.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:00:04.747408+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/I%20T/III%20SEMESTER/Febraury%202024/Object%20Oriented%20Programming%20%20B.E.%20(I.T.)%20III-Semr%20Main%20%20Feb.-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/I T/III SEMESTER/Febraury 2024/Object Oriented Programming  B.E. (I.T.) III-Semr Main  Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:00:23.465965+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/MECHANICAL/III%20SEMESTER/February%202024/Applied%20Thermodynamics%20B.E.%20(Mech.%20Engg.)%20III-Semester%20Backlog%20Feb.-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/MECHANICAL/III SEMESTER/February 2024/Applied Thermodynamics B.E. (Mech. Engg.) III-Semester Backlog Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|MECH|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:01:06.281051+00:00",
+      "first_raw": "BE|MECH|IV|2024",
+      "first_reasons": [
+        "semester_not_in_path(IV)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/MECHANICAL/III%20SEMESTER/February%202024/Fundamentals%20of%20Unmanned%20Aerial%20Vehicles%20(OE-I)%20%20B.E.%20III-Sem%20%20Jan%20&%20Feb.-2024,%20MECH.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/MECHANICAL/III SEMESTER/February 2024/Fundamentals of Unmanned Aerial Vehicles (OE-I)  B.E. III-Sem  Jan & Feb.-2024, MECH.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:01:25.420375+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/MECHANICAL/III%20SEMESTER/February%202024/Introduction%20to%20Industrial%20Robotics%20%20B.E.%20III-Semester,%20Feb.%202024,%20Mech.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/MECHANICAL/III SEMESTER/February 2024/Introduction to Industrial Robotics  B.E. III-Semester, Feb. 2024, Mech.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:01:44.432873+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/MECHANICAL/III%20SEMESTER/February%202024/Materials%20Engineering%20%20B.E.%20(Mech.%20Engg.)%20III-Semester,%20Feb.-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/MECHANICAL/III SEMESTER/February 2024/Materials Engineering  B.E. (Mech. Engg.) III-Semester, Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|MECH|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:02:27.107747+00:00",
+      "first_raw": "BE|MECH|IV|2024",
+      "first_reasons": [
+        "semester_not_in_path(IV)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/MECHANICAL/III%20SEMESTER/February%202024/Mechanics%20for%20Engineers,%20Mech,%20B.E.%20III-Semester%20Bridge%20Course,%20Feb-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/MECHANICAL/III SEMESTER/February 2024/Mechanics for Engineers, Mech, B.E. III-Semester Bridge Course, Feb-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|MECH|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:03:09.967995+00:00",
+      "first_raw": "BE|MECH|IV|2024",
+      "first_reasons": [
+        "semester_not_in_path(IV)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/SECOND%20YEAR/MECHANICAL/III%20SEMESTER/February%202024/Mechanics%20of%20Materials%20%20B.E.%20(Mech.%20Engg.)%20III-Semr%20%20Feb.-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/SECOND YEAR/MECHANICAL/III SEMESTER/February 2024/Mechanics of Materials  B.E. (Mech. Engg.) III-Semr  Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|MECH|III|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "III",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:03:53.045770+00:00",
+      "first_raw": "BE|MECH|IV|2024",
+      "first_reasons": [
+        "semester_not_in_path(IV)"
+      ]
     }
   }
 }
