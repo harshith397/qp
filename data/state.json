@@ -42554,6 +42554,89 @@
         "missing_departments"
       ],
       "updated_at": "2026-12-28T11:42:46.799538+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2022%20Papers-23122025%20OK/B.E.%20VI-Sernester%20Main%20&%20Backlog%20Exams,%20MayJune-2025%20Automiatic%20Train%20Protection%20System%20%E2%80%94%20Kavach%20(OE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 22 Papers-23122025 OK/B.E. VI-Sernester Main & Backlog Exams, MayJune-2025 Automiatic Train Protection System — Kavach (OE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|AUTOMATION|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AUTOMATION"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(AUTOMATION)",
+        "semester_not_in_path(VI)"
+      ],
+      "updated_at": "2026-12-28T11:43:05.497505+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2023%20Papers-23122025%20OK/B.E.%20(Civil%20Engg.)%20IV-Semester%20Main%20&%20Backlog%20Exams,%20MayJune-2025%20Strength%20of%20Materials-II.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 23 Papers-23122025 OK/B.E. (Civil Engg.) IV-Semester Main & Backlog Exams, MayJune-2025 Strength of Materials-II.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:43:22.498781+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2023%20Papers-23122025%20OK/B.E.%20(E.C.E.)%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2025%20Electronic%20Circuits%20(R-22,%20R-23).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 23 Papers-23122025 OK/B.E. (E.C.E.) IV-Semester Main & Backlog Examinations, MayJune-2025 Electronic Circuits (R-22, R-23).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:43:38.726845+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2023%20Papers-23122025%20OK/B.E.%20(E.C.E.)%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June%202025%20Probability%20Theory%20and%20Stochastic%20Process.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 23 Papers-23122025 OK/B.E. (E.C.E.) IV-Semester Main & Backlog Exams, May June 2025 Probability Theory and Stochastic Process.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:43:55.033117+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2023%20Papers-23122025%20OK/B.E.%20(E.C.E.)%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Data%20Structures.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 23 Papers-23122025 OK/B.E. (E.C.E.) IV-Semester Main & Backlog Exams, May June-2025 Data Structures.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:44:11.340372+00:00"
     }
   }
 }
