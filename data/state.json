@@ -43582,6 +43582,192 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T12:05:22.389698+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2028%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20VI-Semester%20Main%20&%20Backlog%20%20May%202025%20Digital%20Signal%20Processing.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 28 Papers-23122025 OK-Completed/B.E. (E.C.E.) VI-Semester Main & Backlog  May 2025 Digital Signal Processing.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T12:05:46.836337+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2028%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Digital%20Signal%20Processing-Dulicate%202.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 28 Papers-23122025 OK-Completed/B.E. (E.C.E.) VI-Semester Main & Backlog May 2025 Digital Signal Processing-Dulicate 2.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:06:10.197419+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2028%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Digital%20Signal%20Processing-Duplicate%201.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 28 Papers-23122025 OK-Completed/B.E. (E.C.E.) VI-Semester Main & Backlog May 2025 Digital Signal Processing-Duplicate 1.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:06:33.442514+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2028%20Papers-23122025%20OK-Completed/B.E.%20(E.E.E.)%20VI-Semester%20Main%20&%20Backlog%20%20May%202025%20Power%20Systems-II.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 28 Papers-23122025 OK-Completed/B.E. (E.E.E.) VI-Semester Main & Backlog  May 2025 Power Systems-II.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:06:56.426141+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2028%20Papers-23122025%20OK-Completed/B.E.%20(E.E.E.)%20VI-Semester%20Main%20&%20Backlog%20,MayJune-2025%20Power%20Systems-IT.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 28 Papers-23122025 OK-Completed/B.E. (E.E.E.) VI-Semester Main & Backlog ,MayJune-2025 Power Systems-IT.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:07:19.645578+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2028%20Papers-23122025%20OK-Completed/B.E.%20(E.E.E.)%20VI-Semester%20Main%20&%20Backlog%20May-2025Power%20Systems-II.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 28 Papers-23122025 OK-Completed/B.E. (E.E.E.) VI-Semester Main & Backlog May-2025Power Systems-II.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:07:42.892583+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2028%20Papers-23122025%20OK-Completed/B.E.%20(I.T.)%20IV-Semester%20Main%20&%20Backlog%20MayJune-2025%20Design%20and%20Analysis%20of%20Algorithms.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 28 Papers-23122025 OK-Completed/B.E. (I.T.) IV-Semester Main & Backlog MayJune-2025 Design and Analysis of Algorithms.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:08:06.036599+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2028%20Papers-23122025%20OK-Completed/B.E.%20(I.T.)%20VIII-Semester%20Main%20&%20Backlog%20%20May-2025%20Information%20Security%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 28 Papers-23122025 OK-Completed/B.E. (I.T.) VIII-Semester Main & Backlog  May-2025 Information Security (PE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:08:29.169270+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2028%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20%20May-2025%205Skill%20Development%20Course-III%20%E2%80%93%20Aptitude%20(Common%20for%20CSE,%20AIML%20&%20IT).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 28 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog  May-2025 5Skill Development Course-III – Aptitude (Common for CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML,IT|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:08:53.831428+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2028%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20May%202025%20Skill%20Development%20Course-III%20%E2%80%94%20Aptitude-II.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 28 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog May 2025 Skill Development Course-III — Aptitude-II.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|SKILL DEV|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T12:09:17.142378+00:00"
     }
   }
 }
