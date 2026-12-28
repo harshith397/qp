@@ -41361,6 +41361,181 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T11:23:16.025288+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2015%20Papers-23122025%20OK/B.E.%20(Mech.%20Engg.)%20I-Semester%20Supply%20Exams,%20July.-2025%20Materials%20Engineering.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 15 Papers-23122025 OK/B.E. (Mech. Engg.) I-Semester Supply Exams, July.-2025 Materials Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:23:33.874354+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2015%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply%20Exams,%20July-2025.%20Basic%20Engineering%20Drawing%20(CSE,%20AIML%20&%20IT).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 15 Papers-23122025 OK/B.E. I-Semester Supply Exams, July-2025. Basic Engineering Drawing (CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML,IT|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:23:51.732766+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2015%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply%20Exams,%20July.-2025.%20Basic%20Engineering%20Mechanics%20(Civil,%20CSE,%20AIML,%20EEE,%20ECE%20&%20Mech.).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 15 Papers-23122025 OK/B.E. I-Semester Supply Exams, July.-2025. Basic Engineering Mechanics (Civil, CSE, AIML, EEE, ECE & Mech.).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL,CSE,AIML,EEE,ECE,MECH|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "CSE",
+          "AIML",
+          "EEE",
+          "ECE",
+          "MECH"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:24:11.091199+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2015%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply%20Exams,%20July.-2025.%20Engineering%20Chemistry%20(R-24)%20(EEE%20&%20ECE).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 15 Papers-23122025 OK/B.E. I-Semester Supply Exams, July.-2025. Engineering Chemistry (R-24) (EEE & ECE).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE,ECE|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE",
+          "ECE"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:24:27.685321+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2015%20Papers-23122025%20OK/M.E.%20(E.C.E.%20%20ES&VLSID)%20II-Semester%20Main%20Examinations,%20JuneJuly-2025%20VLSI%20Physical%20Design.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 15 Papers-23122025 OK/M.E. (E.C.E.  ES&VLSID) II-Semester Main Examinations, JuneJuly-2025 VLSI Physical Design.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|ECE|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:24:43.584665+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2015%20Papers-23122025%20OK/M.E.%20(Mech.%20Engg.%20%20AD&M)%20II-Semester%20Main%20Exams,%20June%20July-2025%20Design%20for%20Manufacture%20and%20Assembly.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 15 Papers-23122025 OK/M.E. (Mech. Engg.  AD&M) II-Semester Main Exams, June July-2025 Design for Manufacture and Assembly.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|MECH|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:24:59.653545+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2015%20Papers-23122025%20OK/M.Tech.%20(C.S.E.)%20%5BI-Semester%20Main%20Examinations,%20June%20July-2025%20Advanced%20Algorithms.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 15 Papers-23122025 OK/M.Tech. (C.S.E.) [I-Semester Main Examinations, June July-2025 Advanced Algorithms.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|CSE|I|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:25:15.725671+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2015%20Papers-23122025%20OK/ML.E.%20(E.C.E.%20%20ES&VLSID)%20II-Semester%20Main%20Exams,%20June%20July-2025%20VLSI%20Physical%20Design.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 15 Papers-23122025 OK/ML.E. (E.C.E.  ES&VLSID) II-Semester Main Exams, June July-2025 VLSI Physical Design.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|ECE|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "programme_ME_not_in_path"
+      ],
+      "updated_at": "2026-12-28T11:25:31.734642+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2016%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply%20Exams,%20July.-2025.%20Applied%20Chemistry%20(R-19%20to%20R-23).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 16 Papers-23122025 OK/B.E. I-Semester Supply Exams, July.-2025. Applied Chemistry (R-19 to R-23).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CHEM|I|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CHEM"
+        ],
+        "semester": "I",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year",
+        "dept_not_in_path(CHEM)"
+      ],
+      "updated_at": "2026-12-28T11:25:47.623905+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2016%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply,%20July.-2025.Physics%20of%20Semiconductors%20&%20Optoelectronic%20Devices%20(CSE,%20AIML%20&%20IT).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 16 Papers-23122025 OK/B.E. I-Semester Supply, July.-2025.Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML,IT|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:26:05.179788+00:00"
     }
   }
 }
