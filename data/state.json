@@ -59272,6 +59272,240 @@
         "missing_departments"
       ],
       "updated_at": "2026-12-28T20:11:17.418430+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20III-Semester%20Supply%20Exams,%20June%20July-2025.%20Skill%20Development%20Course-I%20Communication%20Skills%20in%20English-I.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. III-Semester Supply Exams, June July-2025. Skill Development Course-I Communication Skills in English-I.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T20:11:59.535250+00:00",
+      "first_raw": "BE|ALL|III|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20Il-Semester%20Main%20&%20Backlog%20July-2025.%20Basic%20Engineering%20Drawing.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. Il-Semester Main & Backlog July-2025. Basic Engineering Drawing.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|CIVIL|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(CIVIL)",
+        "semester_not_in_path(I)"
+      ],
+      "updated_at": "2026-12-28T20:12:40.627007+00:00",
+      "first_raw": "BE|CIVIL|I|2025",
+      "first_reasons": [
+        "dept_not_in_path(CIVIL)",
+        "semester_not_in_path(I)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IT-Semester%20Backlog%20July-2025%20Differential%20Equations%20and%20Vector%20Calculus.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IT-Semester Backlog July-2025 Differential Equations and Vector Calculus.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|IT|UNIDENTIFIED|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_semester"
+      ],
+      "updated_at": "2026-12-28T20:13:19.387691+00:00",
+      "first_raw": "BE|IT|VII|2025",
+      "first_reasons": [
+        "semester_not_in_path(VII)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Ad%20Supply%20Examinations,%20July-2025%20Technical%20Writing%20and%20Professional%20Presentations.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Ad Supply Examinations, July-2025 Technical Writing and Professional Presentations.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T20:13:58.781734+00:00",
+      "first_raw": "BE|ALL|IV|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Bridge%20Course%20Main%20&%20Backlog%20June-2025%20English%20Language%20and%20Communication.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Bridge Course Main & Backlog June-2025 English Language and Communication.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T20:14:38.126361+00:00",
+      "first_raw": "BE|ALL|IV|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Numerical%20Methods,%20Probability%20&%20Statistics.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog Exams, May June-2025 Numerical Methods, Probability & Statistics.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T20:14:55.842613+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025Design%20and%20Analysis%20of%20Algorithms.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog Exams, May June-2025Design and Analysis of Algorithms.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|CSE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(CSE)"
+      ],
+      "updated_at": "2026-12-28T20:15:35.822004+00:00",
+      "first_raw": "BE|CSE|IV|2025",
+      "first_reasons": [
+        "dept_not_in_path(CSE)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20Exams,%20MayJune-2025%20Probability%20&%20Statistics%20(R-23).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog Exams, MayJune-2025 Probability & Statistics (R-23).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T20:15:53.452951+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20June-2025%20Human%20Values%20and%20Professional%20Ethics-II.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog June-2025 Human Values and Professional Ethics-II.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T20:16:32.540664+00:00",
+      "first_raw": "BE|ALL|IV|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20June-2025%20Skill%20Development%20Course-III%20-%20Aptitude-II.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog June-2025 Skill Development Course-III - Aptitude-II.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T20:17:12.143922+00:00",
+      "first_raw": "BE|ALL|IV|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
     }
   }
 }
