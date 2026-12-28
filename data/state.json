@@ -4904,11 +4904,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-28T23:31:14.555430+00:00",
+      "updated_at": "2026-12-28T23:36:42.972295+00:00",
       "pdf_sha256": "6610e0652eeb83112ab68d437cddff6b75787c83d20be16dba7afccbf6890b42",
       "vision": {
         "total_pages": 27,
-        "next_page": 6,
+        "next_page": 11,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -4958,6 +4958,48 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 64309.8
+          },
+          "6": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 65057.0
+          },
+          "7": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 64521.9
+          },
+          "8": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 64621.6
+          },
+          "9": {
+            "kind": "PAPER",
+            "programme": "ME",
+            "departments": [
+              "CSE"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Data Mining",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "ME|CSE|II|2023|Data Mining",
+            "wall_ms": 67357.7
+          },
+          "10": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 64755.6
           }
         }
       }
