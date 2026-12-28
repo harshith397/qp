@@ -40491,6 +40491,168 @@
         "missing_departments"
       ],
       "updated_at": "2026-12-28T11:09:33.420323+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/M.E.M.Tech.%20II-Semester%20Main%20July-2025%20Audit%20Course-II%20Pedagogy%20Studies.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/M.E.M.Tech. II-Semester Main July-2025 Audit Course-II Pedagogy Studies.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|PEDAGOGY|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "PEDAGOGY"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:09:50.503464+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/M.E.M.Tech.%20II-Semester%20Main%20July-2025%20Fundamentals%20of%20Python%20Programming%20(OE).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/M.E.M.Tech. II-Semester Main July-2025 Fundamentals of Python Programming (OE).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|UNIDENTIFIED|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T11:10:05.757462+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/M.Tech.%20(C.S.E.)%20%5BI-Semester%20Main%20Examinations,%20June%20July-2025%20Advanced%20Algorithms.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/M.Tech. (C.S.E.) [I-Semester Main Examinations, June July-2025 Advanced Algorithms.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|CSE|I|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:10:20.812057+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/M.Tech.%20(C.S.E.)%20II-Semester%20Main,%20June%20July-2025%20Data%20Mining.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/M.Tech. (C.S.E.) II-Semester Main, June July-2025 Data Mining.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|CSE|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:10:35.799360+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/ML.E.%20(E.C.E.%20%20ES&VLSID)%20II-Semester%20Main%20Exams,%20June%20July-2025%20VLSI%20Physical%20Design.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/ML.E. (E.C.E.  ES&VLSID) II-Semester Main Exams, June July-2025 VLSI Physical Design.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:10:51.615103+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%201%20Papers-23122025%20OK/B.E.%20(Civil%20Engg.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20Concrete%20Technology%20July-2025.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 1 Papers-23122025 OK/B.E. (Civil Engg.) IV-Semester Advanced Supplementary Examinations, Concrete Technology July-2025.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:11:08.023806+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%201%20Papers-23122025%20OK/B.E.%20(E.C.E.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20Electronic%20Circuits%20(R-22,%20R-23)%20July-2025.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 1 Papers-23122025 OK/B.E. (E.C.E.) IV-Semester Advanced Supplementary Examinations, Electronic Circuits (R-22, R-23) July-2025.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:11:23.835603+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%201%20Papers-23122025%20OK/B.E.%20(E.E.E.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20Analog%20Electronic%20Circuits%20July-2025.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 1 Papers-23122025 OK/B.E. (E.E.E.) IV-Semester Advanced Supplementary Examinations, Analog Electronic Circuits July-2025.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:11:39.520692+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%201%20Papers-23122025%20OK/B.E.%20(I.T.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20%20Full%20Stack%20Development%20July-2025.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 1 Papers-23122025 OK/B.E. (I.T.) IV-Semester Advanced Supplementary Examinations,  Full Stack Development July-2025.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:11:55.511031+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%201%20Papers-23122025%20OK/B.E.%20(Mech.%20Engg.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2025%20Fluid%20Mechanics%20and%20Hydraulic%20Machines.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 1 Papers-23122025 OK/B.E. (Mech. Engg.) IV-Semester Advanced Supplementary Examinations, July-2025 Fluid Mechanics and Hydraulic Machines.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:12:11.477438+00:00"
     }
   }
 }
