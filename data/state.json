@@ -62232,6 +62232,218 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T17:39:12.045265+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Computer%20Architecture%20(Common%20for%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Computer Architecture (Common for CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|III|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "III",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:39:27.530394+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Constitution%20of%20India%20-%20Basic%20Features%20&%20Fundamental%20Principles%20(OE-I).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Constitution of India - Basic Features & Fundamental Principles (OE-I).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|III|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "III",
+        "year": 2026
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T17:39:40.949043+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Data%20Structures%20(Common%20for%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Data Structures (Common for CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|III|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "III",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:39:54.883565+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Fundamentals%20of%20Python%20Programming%20(OE-I).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Fundamentals of Python Programming (OE-I).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|III|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "III",
+        "year": 2026
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T17:40:23.568636+00:00",
+      "first_raw": "BE|CSE|III|UNIDENTIFIED",
+      "first_reasons": [
+        "missing_year",
+        "dept_not_in_path(CSE)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Human%20Values%20and%20Professional%20Ethics-II%20(Common%20for%20Civil,%20CSE,%20AIML,%20ECE%20&%20Mech.).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Human Values and Professional Ethics-II (Common for Civil, CSE, AIML, ECE & Mech.).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL,CSE,AIML,ECE,MECH|III|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "CSE",
+          "AIML",
+          "ECE",
+          "MECH"
+        ],
+        "semester": "III",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:40:39.522580+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Introduction%20Python%20Programming%20(OE-I).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Introduction Python Programming (OE-I).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|III|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "III",
+        "year": 2026
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T17:41:08.218569+00:00",
+      "first_raw": "BE|CSE|III|UNIDENTIFIED",
+      "first_reasons": [
+        "missing_year",
+        "dept_not_in_path(CSE)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Object%20Oriented%20Programming%20through%20Java%20(Common%20for%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Object Oriented Programming through Java (Common for CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|III|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "III",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:41:22.323319+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Partial%20Differential%20Equations%20&%20Numerical%20Methods%20(E.C.E.).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Partial Differential Equations & Numerical Methods (E.C.E.).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|III|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "III",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:41:35.390405+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Programming%20for%20Engineers%20(R-21%20to%20R-24)%20(NO%20Mech.%3B%20O%20Civil%20Engg.%20(R-21%20Batch)).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Programming for Engineers (R-21 to R-24) (NO Mech.; O Civil Engg. (R-21 Batch)).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|III|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "III",
+        "year": 2026
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T17:42:04.890432+00:00",
+      "first_raw": "BE|CSE|III|UNIDENTIFIED",
+      "first_reasons": [
+        "missing_year",
+        "dept_not_in_path(CSE)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Skill%20Development%20Course%20I%20-%20Communication%20Skills%20in%20English-I%20(Common%20for%20All%20Branches).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course I - Communication Skills in English-I (Common for All Branches).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|III|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "III",
+        "year": 2026
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T17:42:18.479559+00:00"
     }
   }
 }
