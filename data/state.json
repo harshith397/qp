@@ -27162,6 +27162,175 @@
         "semester_not_in_path(VI)"
       ],
       "updated_at": "2026-12-28T07:41:08.843558+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20VI-Sernester%20Main%20&%20Backlog%20May%202025%20Automatic%20Train%20Protection%20System%E2%80%94Kavach%20(OE-IV).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. VI-Sernester Main & Backlog May 2025 Automatic Train Protection System—Kavach (OE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments",
+        "semester_not_in_path(VI)"
+      ],
+      "updated_at": "2026-12-28T07:41:25.523690+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20VI-Sernester%20Main%20&%20Backlog%20May%202025%20Automiatic%20Train%20Protection%20System%20%E2%80%94%20Kavach%20(OE-IV).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. VI-Sernester Main & Backlog May 2025 Automiatic Train Protection System — Kavach (OE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|AUTOMATION|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AUTOMATION"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(AUTOMATION)",
+        "semester_not_in_path(VI)"
+      ],
+      "updated_at": "2026-12-28T07:41:40.852147+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20VII-Semester%20Supplementary%20Exams,%20May-2025%20Distributed%20Systems%20and%20Cloud%20Computing%20(CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. VII-Semester Supplementary Exams, May-2025 Distributed Systems and Cloud Computing (CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:41:56.664109+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20VII-Semester%20Supply,%20May-2025%20Economics%20and%20Finance%20for%20Engineers.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. VII-Semester Supply, May-2025 Economics and Finance for Engineers.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T07:42:11.793711+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20VII-Semester%20Supply,%20May-2025%20Reinforcement%20Learning%20(PE-II)%20(AIML).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. VII-Semester Supply, May-2025 Reinforcement Learning (PE-II) (AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|AIML|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:42:26.646162+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.(E.C.E.)%20VI-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2025%20Control%20Systems%20Engineering.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E.(E.C.E.) VI-Semester Main & Backlog Examinations, MayJune-2025 Control Systems Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:42:41.357576+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.(I.T.)%20VI-Semester%20Main%20&%20Backlog%20Exams,%20MayJune-2025,%20Software%20Engineering.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E.(I.T.) VI-Semester Main & Backlog Exams, MayJune-2025, Software Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:42:55.940738+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/M.E.%20(E.C.E.%20%20ES&VLSID)%20II-Semester%20Main%20Examinations,%20JuneJuly-2025%20VLSI%20Physical%20Design.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/M.E. (E.C.E.  ES&VLSID) II-Semester Main Examinations, JuneJuly-2025 VLSI Physical Design.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|ECE|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:43:10.517378+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/M.E.%20(E.C.E.%20%20ES&VLSID)%20II-Semester%20Main%20Exams,%20June%20July-2025%20FPGA%20Architectures%20and%20Applications%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/M.E. (E.C.E.  ES&VLSID) II-Semester Main Exams, June July-2025 FPGA Architectures and Applications (PE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|ECE|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:43:25.238667+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/M.E.%20(E.C.E.%20%20ES&VLSID)%20II-Semester%20Main%20Exams,%20June%20July-2025.%20Embedded%20Real%20Time%20Operating%20System%20Embedded%20Systems%20&%20VLSI%20Design).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/M.E. (E.C.E.  ES&VLSID) II-Semester Main Exams, June July-2025. Embedded Real Time Operating System Embedded Systems & VLSI Design).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|ECE|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:43:41.293766+00:00"
     }
   }
 }
