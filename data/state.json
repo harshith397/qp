@@ -25368,6 +25368,182 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T07:15:20.028655+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025Design%20and%20Analysis%20of%20Algorithms.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog Exams, May June-2025Design and Analysis of Algorithms.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(CSE)"
+      ],
+      "updated_at": "2026-12-28T07:15:36.417611+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20Exams,%20MayJune-2025%20Design%20and%20Analysis%20of%20Algorithms%20(CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog Exams, MayJune-2025 Design and Analysis of Algorithms (CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:15:52.392883+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20Exams,%20MayJune-2025%20Discrete%20Structures%20(CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog Exams, MayJune-2025 Discrete Structures (CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:16:08.421708+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20Exams,%20MayJune-2025%20Numerical%20Methods,%20Probability%20&%20Statistics%20(Civil,%20EEE%20&%20Mech).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog Exams, MayJune-2025 Numerical Methods, Probability & Statistics (Civil, EEE & Mech).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL,EEE,MECH|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "EEE",
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:16:25.200953+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20Exams,%20MayJune-2025%20Probability%20&%20Statistics%20(R-23)%20(I.T.).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog Exams, MayJune-2025 Probability & Statistics (R-23) (I.T.).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:16:40.072483+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20Exams,%20MayJune-2025%20Probability%20&%20Statistics%20(R-23).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog Exams, MayJune-2025 Probability & Statistics (R-23).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T07:16:55.295409+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20June%202025%20Essentials%20of%20Mathematics%20for%20Machine%20Learning%20using%20Python%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog June 2025 Essentials of Mathematics for Machine Learning using Python (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(CSE)"
+      ],
+      "updated_at": "2026-12-28T07:17:10.275084+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20June%202025%20Introduction%20to%20Database%20Management%20Systems%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog June 2025 Introduction to Database Management Systems (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(CSE)"
+      ],
+      "updated_at": "2026-12-28T07:17:25.409028+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20June%202025%20Numerical%20Methods%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog June 2025 Numerical Methods (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(CSE)"
+      ],
+      "updated_at": "2026-12-28T07:17:40.382506+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20June%202025%20Solar%20Power%20and%20Applications%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog June 2025 Solar Power and Applications (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ELECTRICAL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ELECTRICAL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ELECTRICAL)"
+      ],
+      "updated_at": "2026-12-28T07:17:55.829177+00:00"
     }
   }
 }
