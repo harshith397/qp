@@ -66171,6 +66171,242 @@
       "first_reasons": [
         "dept_not_in_path(CSE)"
       ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2051%20Papers-23122025%20OK-Completed/B.E.%20V-Semester%20Supple%20July-2025.%20Economics%20and%20Finance%20for%20Engineers-Duplicate.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 51 Papers-23122025 OK-Completed/B.E. V-Semester Supple July-2025. Economics and Finance for Engineers-Duplicate.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T23:14:39.473718+00:00",
+      "first_raw": "BE|ALL|V|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2051%20Papers-23122025%20OK-Completed/B.E.%20V-Semester%20Supple%20July-2025.%20Economics%20and%20Finance%20for%20Engineers.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 51 Papers-23122025 OK-Completed/B.E. V-Semester Supple July-2025. Economics and Finance for Engineers.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T23:15:23.218049+00:00",
+      "first_raw": "BE|ALL|V|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2051%20Papers-23122025%20OK-Completed/M.E.M.Tech.%20II-Semester%20Main%20July-2025%20Audit%20Course-II%20Pedagogy%20Studies.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 51 Papers-23122025 OK-Completed/M.E.M.Tech. II-Semester Main July-2025 Audit Course-II Pedagogy Studies.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "ME|ALL|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T23:16:07.133649+00:00",
+      "first_raw": "ME|ALL|II|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2052%20Papers-23122025%20OK-Completed/B.E.%20II-Semester%20Main%20&%20Backlog%20July-2025%20Environmental%20Science.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 52 Papers-23122025 OK-Completed/B.E. II-Semester Main & Backlog July-2025 Environmental Science.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T23:16:50.486549+00:00",
+      "first_raw": "BE|ALL|II|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2052%20Papers-23122025%20OK-Completed/B.E.%20II-Semester%20Main%20&%20Backlog%20July-2025.Basic%20Engineering%20Drawing.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 52 Papers-23122025 OK-Completed/B.E. II-Semester Main & Backlog July-2025.Basic Engineering Drawing.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T23:17:33.998424+00:00",
+      "first_raw": "BE|ALL|II|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2052%20Papers-23122025%20OK-Completed/B.E.%20Il-Semester%20Main%20&%20Backlog%20July-2025.%20Basic%20Engineering%20Drawing.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 52 Papers-23122025 OK-Completed/B.E. Il-Semester Main & Backlog July-2025. Basic Engineering Drawing.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)",
+        "semester_not_in_path(I)"
+      ],
+      "updated_at": "2026-12-28T23:18:19.519977+00:00",
+      "first_raw": "BE|CIVIL|I|2025",
+      "first_reasons": [
+        "dept_not_in_path(CIVIL)",
+        "semester_not_in_path(I)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2053%20Papers-23122025%20OK-Completed/B.E.%20V-Semester%20Supple%20%20July-2025.%20Economics%20and%20Finance%20for%20Engineers.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 53 Papers-23122025 OK-Completed/B.E. V-Semester Supple  July-2025. Economics and Finance for Engineers.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T23:19:01.621936+00:00",
+      "first_raw": "BE|ALL|V|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I%20Semester%20Supplementary%20Examinations,%20July%202026%20%E2%80%93%20Human%20Values%20and%20Professional%20Ethics-I%20(NO%20Civil,%20CSE,%20Mech,%20AIML%20O-ECE).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I Semester Supplementary Examinations, July 2026 – Human Values and Professional Ethics-I (NO Civil, CSE, Mech, AIML O-ECE).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|I|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "I",
+        "year": 2026
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T23:19:43.860275+00:00",
+      "first_raw": "BE|ALL,I|I|2026",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Calculus%20(R-21%20&%20R-22)%20(Common%20for%20All).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Calculus (R-21 & R-22) (Common for All).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ALL|I|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "I",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T23:20:02.073690+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20II%20Semester%20Main%20&%20Backlog%20Examinations,%20JuneJuly%202026%20%E2%80%93%20Basic%20Engineering%20Drawing.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. II Semester Main & Backlog Examinations, JuneJuly 2026 – Basic Engineering Drawing.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|II|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "II",
+        "year": 2026
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T23:20:42.766547+00:00",
+      "first_raw": "BE|ALL|II|2026",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
     }
   }
 }
