@@ -49219,6 +49219,215 @@
         "missing_departments"
       ],
       "updated_at": "2026-12-28T13:59:32.038251+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2052%20Papers-23122025%20OK-Completed/B.E.%20II-Semester%20Main%20&%20Backlog%20July-2025.Basic%20Engineering%20Drawing.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 52 Papers-23122025 OK-Completed/B.E. II-Semester Main & Backlog July-2025.Basic Engineering Drawing.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T14:00:14.846098+00:00",
+      "first_raw": "BE|MECH|II|2025",
+      "first_reasons": [
+        "dept_not_in_path(MECH)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2052%20Papers-23122025%20OK-Completed/B.E.%20III-Semester%20Supple%20July-2025.Polymeric%20Materials%20(OE-I).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 52 Papers-23122025 OK-Completed/B.E. III-Semester Supple July-2025.Polymeric Materials (OE-I).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T14:00:33.096632+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2052%20Papers-23122025%20OK-Completed/B.E.%20Il-Semester%20Main%20&%20Backlog%20July-2025.%20Basic%20Engineering%20Drawing.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 52 Papers-23122025 OK-Completed/B.E. Il-Semester Main & Backlog July-2025. Basic Engineering Drawing.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)",
+        "semester_not_in_path(I)"
+      ],
+      "updated_at": "2026-12-28T14:01:15.767165+00:00",
+      "first_raw": "BE|MECH|I|2025",
+      "first_reasons": [
+        "dept_not_in_path(MECH)",
+        "semester_not_in_path(I)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2053%20Papers-23122025%20OK-Completed/B.E.%20(Civil%20Engg.)%20II-Semester%20Main%20&%20Backlog%20July-2025%20Building%20Materials%20and%20Construction.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 53 Papers-23122025 OK-Completed/B.E. (Civil Engg.) II-Semester Main & Backlog July-2025 Building Materials and Construction.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T14:01:34.256574+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2053%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20II-Semester%20Main%20&%20Backlog%20July-2025%20Basic%20Circuit%20Analysis-Duplicate.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 53 Papers-23122025 OK-Completed/B.E. (E.C.E.) II-Semester Main & Backlog July-2025 Basic Circuit Analysis-Duplicate.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T14:01:52.473217+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2053%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20II-Semester%20Main%20&%20Backlog%20July-2025%20Basic%20Circuit%20Analysis.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 53 Papers-23122025 OK-Completed/B.E. (E.C.E.) II-Semester Main & Backlog July-2025 Basic Circuit Analysis.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T14:02:10.633771+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2053%20Papers-23122025%20OK-Completed/B.E.%20(E.E.E)%20III-%20Semester%20Supple%20July-2025.%20Electromagnetic%20Field%20Theory.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 53 Papers-23122025 OK-Completed/B.E. (E.E.E) III- Semester Supple July-2025. Electromagnetic Field Theory.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T14:02:28.608554+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2053%20Papers-23122025%20OK-Completed/B.E.%20V-Semester%20Supple%20%20July-2025.%20Economics%20and%20Finance%20for%20Engineers.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 53 Papers-23122025 OK-Completed/B.E. V-Semester Supple  July-2025. Economics and Finance for Engineers.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ECON|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECON"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ECON)"
+      ],
+      "updated_at": "2026-12-28T14:03:10.404768+00:00",
+      "first_raw": "BE|ECON|V|2025",
+      "first_reasons": [
+        "dept_not_in_path(ECON)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%206%20Papers-23122025%20OK/B.E.%20(CSE-AIML)%20VI-Semester%20Advanced%20Supply,%20July-2025%20Computer%20Vision.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 6 Papers-23122025 OK/B.E. (CSE-AIML) VI-Semester Advanced Supply, July-2025 Computer Vision.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T14:03:28.852761+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%206%20Papers-23122025%20OK/B.E.%20(E.C.E.)%20II-Semester%20Advanced%20Supply,%20JulyAug.-2025%20Problem%20Solving%20through%20Object%20Oriented%20Programming.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 6 Papers-23122025 OK/B.E. (E.C.E.) II-Semester Advanced Supply, JulyAug.-2025 Problem Solving through Object Oriented Programming.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|II|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T14:03:46.899894+00:00"
     }
   }
 }
