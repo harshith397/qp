@@ -50604,6 +50604,207 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T14:24:18.621287+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-31012025/BE%20III-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(IT.)%20VII-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Distributed%20Systems%20and%20Cloud%20Computing.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-31012025/BE III-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (IT.) VII-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Distributed Systems and Cloud Computing.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T14:24:39.603290+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-31012025/BE%20III-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(LT.)%20VII-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025%20Data%20Analytics%20with%20Visualization%20(PE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-31012025/BE III-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (LT.) VII-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025 Data Analytics with Visualization (PE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|DATA SCIENCE|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_departments",
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T14:24:59.274244+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-31012025/BE%20III-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(Mech.%20Engg.)%20III-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Mechanics%20of%20Materials.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-31012025/BE III-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (Mech. Engg.) III-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Mechanics of Materials.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T14:25:18.843512+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-31012025/BE%20III-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(Mech.%20Engg.)%20III-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Programming%20for%20Engineers%20(R-22%20&%20R-2.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-31012025/BE III-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (Mech. Engg.) III-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Programming for Engineers (R-22 & R-2.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T14:25:38.780873+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-31012025/BE%20III-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(Mech.%20Engg.)%20VII-Semester%20Main%20&%20Backlog%20Examination%20Dec.%E2%80%942024%20Jan-2025.%20Finite%20Element%20Analysis.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-31012025/BE III-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (Mech. Engg.) VII-Semester Main & Backlog Examination Dec.—2024 Jan-2025. Finite Element Analysis.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T14:25:58.230407+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-31012025/BE%20III-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(Mech.%20Engg.)%20VII-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025%20Computational%20Fluid%20Dynamics%20(PE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-31012025/BE III-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (Mech. Engg.) VII-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025 Computational Fluid Dynamics (PE-II).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T14:26:18.074238+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-31012025/BE%20III-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(Mech.%20Engg.)%20VII-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025%20Unmanned%20Aerial%20Vehicles%20(PE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-31012025/BE III-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (Mech. Engg.) VII-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025 Unmanned Aerial Vehicles (PE-II).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T14:26:37.809200+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-31012025/BE%20III-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20II-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Microprocessors,%20Microcontrollers%20&%20Interfacing%20(Com.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-31012025/BE III-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. II-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Microprocessors, Microcontrollers & Interfacing (Com.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|UNIDENTIFIED|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T14:27:24.452186+00:00",
+      "first_raw": "BE|MECH|IV|2025",
+      "first_reasons": [
+        "dept_not_in_path(MECH)",
+        "semester_not_in_path(IV)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-31012025/BE%20III-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20III-Semester%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Programming%20for%20Engineers%20(R-21)%20(Common%20for%20Civil%20%20Mech.).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-31012025/BE III-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. III-Semester Backlog Examinations, Dec.-2024 Jan-2025. Programming for Engineers (R-21) (Common for Civil  Mech.).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL,MECH|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "MECH"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T14:27:43.778684+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-31012025/BE%20III-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20III-Semester%20Main%20%20Backlog%20Examinations%20%20Dec.-2024%20Jan-2025%20%24kill%20Development%20Course-I%20Communication%20Skills%20in%20E.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-31012025/BE III-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. III-Semester Main  Backlog Examinations  Dec.-2024 Jan-2025 $kill Development Course-I Communication Skills in E.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T14:28:26.490213+00:00",
+      "first_raw": "BE|CSE|III|2025",
+      "first_reasons": [
+        "dept_not_in_path(CSE)"
+      ]
     }
   }
 }
