@@ -33992,6 +33992,181 @@
         "missing_year"
       ],
       "updated_at": "2026-12-28T09:31:46.348876+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(CSE-AIML)%20VI-Semester%20Advanced%20Supply,%20July-2025%20Computer%20Vision.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (CSE-AIML) VI-Semester Advanced Supply, July-2025 Computer Vision.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE,AIML|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:32:03.774032+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(CSE-AIML)%20VI-Semester%20Advanced%20Supply,%20July-2025%20Deep%20Learning.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (CSE-AIML) VI-Semester Advanced Supply, July-2025 Deep Learning.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|AIML|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:32:18.589855+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(CSE-AIML)%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Computer%20Vision.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (CSE-AIML) VI-Semester Main & Backlog May 2025 Computer Vision.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:32:34.281194+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(CSE.-AIML)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Data%20Mining%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (CSE.-AIML) VIII-Semester Main & Backlog May-2025 Data Mining (PE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:32:51.181319+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.%20E.)%20IV-Semester%20Advanced%20SuppleJuly-2025.%20Probability%20Theory%20and%20Stochastic%20Process.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C. E.) IV-Semester Advanced SuppleJuly-2025. Probability Theory and Stochastic Process.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:33:05.874787+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E)%20III-Semester%20Supple%20July-2025%20Digital%20Logic%20Design.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E) III-Semester Supple July-2025 Digital Logic Design.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:33:20.272579+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E)%20III-Semester%20Supply,%20June%20July-2025%20Signal%20Analysis%20and%20Transform%20Techniques.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E) III-Semester Supply, June July-2025 Signal Analysis and Transform Techniques.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:33:34.645409+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E)%20III-Semester,%20Supply,%20June%20July-2025%20Signal%20Analysis%20and%20Transform%20Techniques.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E) III-Semester, Supply, June July-2025 Signal Analysis and Transform Techniques.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:33:49.228681+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20I-Semester%20Supply%20Exams,%20July.-2025%20Programming%20and%20Problem%20Solving%20for%20Engineers.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) I-Semester Supply Exams, July.-2025 Programming and Problem Solving for Engineers.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:34:03.961591+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20II-Semester%20Advanced%20Supply,%20JulyAug.-2025%20Problem%20Solving%20through%20Object%20Oriented%20Programming.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) II-Semester Advanced Supply, JulyAug.-2025 Problem Solving through Object Oriented Programming.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|II|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:34:19.306147+00:00"
     }
   }
 }
