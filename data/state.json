@@ -37976,6 +37976,185 @@
         "missing_year"
       ],
       "updated_at": "2026-12-28T10:31:58.964670+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20III-Semester%20Supply,%20June%20July-2025.%20Microprocessors,%20Microcontrollers%20&%20Interfacing%20(CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. III-Semester Supply, June July-2025. Microprocessors, Microcontrollers & Interfacing (CSE & AIML).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE,AIML|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T10:32:17.543733+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20Il-Semester%20Main%20&%20Backlog%20July-2025.%20Basic%20Engineering%20Drawing.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. Il-Semester Main & Backlog July-2025. Basic Engineering Drawing.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|MECH|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(MECH)",
+        "semester_not_in_path(I)"
+      ],
+      "updated_at": "2026-12-28T10:32:32.890391+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IT-Semester%20Backlog%20July-2025%20Differential%20Equations%20and%20Vector%20Calculus.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. IT-Semester Backlog July-2025 Differential Equations and Vector Calculus.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|IT|UNIDENTIFIED|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_semester"
+      ],
+      "updated_at": "2026-12-28T10:32:48.624635+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Ad%20Supply%20Examinations,%20July-2025%20Technical%20Writing%20and%20Professional%20Presentations.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Ad Supply Examinations, July-2025 Technical Writing and Professional Presentations.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T10:33:04.468857+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Adv%20Supplementary,%20July-2025%20Discrete%20Structures%20(Common%20for%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Adv Supplementary, July-2025 Discrete Structures (Common for CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T10:33:20.957106+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20Algebraic%20Structures%20(OE-II)%20July-2025.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Advanced Supplementary Examinations, Algebraic Structures (OE-II) July-2025.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T10:33:36.633980+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2025%20Basics%20of%20Java%20Programming%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Advanced Supplementary Examinations, July-2025 Basics of Java Programming (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(CSE)"
+      ],
+      "updated_at": "2026-12-28T10:33:52.249723+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2025%20Critical%20Thinking%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Advanced Supplementary Examinations, July-2025 Critical Thinking (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T10:34:08.053765+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2025%20Design%20and%20Analysis%20of%20Algorithms%20(CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Advanced Supplementary Examinations, July-2025 Design and Analysis of Algorithms (CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T10:34:25.603214+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2025%20Machine%20Learning%20(Common%20for%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Advanced Supplementary Examinations, July-2025 Machine Learning (Common for CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T10:34:43.262224+00:00"
     }
   }
 }
