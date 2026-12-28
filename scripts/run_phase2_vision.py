@@ -228,6 +228,48 @@ def parse_page_output(raw_text: str) -> dict[str, Any]:
     }
 
 
+def _subject_norm_key(name: str) -> str:
+    """Case/whitespace/punctuation-insensitive key that preserves Roman/Arabic numbers (e.g. Math-I != Math-II)."""
+    return re.sub(r"[^a-z0-9]+", " ", name.lower()).strip()
+
+
+def _collect_known_subjects(items: dict[str, Any]) -> dict[str, str]:
+    """Return {norm_key -> canonical_subject_name} from completed/in-progress vision pages."""
+    known: dict[str, str] = {}
+    for rec in items.values():
+        pages = (rec.get("vision") or {}).get("pages") or {}
+        for p in pages.values():
+            if p.get("kind") != "PAPER":
+                continue
+            subj = str(p.get("subject") or "").strip()
+            if not subj or subj.upper() in UNKNOWN_TOKENS:
+                continue
+            known.setdefault(_subject_norm_key(subj), subj)
+    return known
+
+
+def _match_known_subject(subject: str, known_map: dict[str, str]) -> str:
+    """Match exact normalized key against known subjects; otherwise register & return as new."""
+    if not subject or subject.upper() in UNKNOWN_TOKENS:
+        return subject
+    key = _subject_norm_key(subject)
+    if key in known_map:
+        return known_map[key]
+    known_map[key] = subject
+    return subject
+
+
+def _build_subject_hint(known_map: dict[str, str], max_items: int = 80) -> str:
+    if not known_map:
+        return ""
+    names = sorted(known_map.values())[:max_items]
+    return (
+        "\nExisting subjects (if this paper matches one, reuse its exact name; "
+        "only introduce a new name if it is genuinely a new subject):\n- "
+        + "\n- ".join(names)
+    )
+
+
 def call_ollama(
     ollama_url: str,
     model: str,
@@ -339,6 +381,7 @@ def main() -> None:
     since_commit = 0
 
     completed_urls, completed_shas = _build_completed_lookup(items)
+    known_subjects = _collect_known_subjects(items)
 
     for url in pending_urls:
         if time.monotonic() >= deadline or (args.max_pages > 0 and total_pages_done >= args.max_pages):
@@ -402,13 +445,14 @@ def main() -> None:
             page = doc[page_num - 1]
             txt = page.get_text().strip()
             rotation_used = 0
+            subj_hint = _build_subject_hint(known_subjects)
 
             if len(txt) >= args.text_threshold:
                 raw, ms = call_ollama(
                     args.ollama_url,
                     args.model,
                     SYSTEM_PROMPT_PAGE_TEXT,
-                    f"Extract header metadata from this page text.\n\n{txt[:3000]}",
+                    f"Extract header metadata from this page text.{subj_hint}\n\n{txt[:3000]}",
                     None,
                     args.num_ctx,
                     48,
@@ -422,7 +466,7 @@ def main() -> None:
                     args.ollama_url,
                     args.model,
                     SYSTEM_PROMPT_PAGE_VISION,
-                    "Extract header metadata from this page image.",
+                    f"Extract header metadata from this page image.{subj_hint}",
                     crop_png,
                     args.num_ctx,
                     48,
@@ -443,7 +487,7 @@ def main() -> None:
                             args.ollama_url,
                             args.model,
                             SYSTEM_PROMPT_PAGE_VISION,
-                            "Extract header metadata from this upright page image.",
+                            f"Extract header metadata from this upright page image.{subj_hint}",
                             rotated_crop,
                             args.num_ctx,
                             48,
@@ -460,7 +504,7 @@ def main() -> None:
                             args.ollama_url,
                             args.model,
                             SYSTEM_PROMPT_PAGE_VISION,
-                            "Extract header metadata from this full page image.",
+                            f"Extract header metadata from this full page image.{subj_hint}",
                             full_png,
                             args.num_ctx,
                             48,
@@ -468,6 +512,10 @@ def main() -> None:
                         )
                         ms += ms3
                         raw, parsed, mode = raw3, parse_page_output(raw3), f"full-rot{rotation_used}"
+
+            # Match against existing subjects list first; only add genuinely new names
+            if parsed.get("kind") == "PAPER" and parsed.get("subject"):
+                parsed["subject"] = _match_known_subject(parsed["subject"], known_subjects)
 
             vision["pages"][str(page_num)] = {
                 **parsed,
