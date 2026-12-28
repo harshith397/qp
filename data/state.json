@@ -41713,6 +41713,177 @@
         "missing_year"
       ],
       "updated_at": "2026-12-28T11:28:54.692387+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2018%20Papers-23122025%20OK/B.E.%20(Mech.%20Engg)%20VI-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2025%20Metrology%20&%20Instrumentation.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 18 Papers-23122025 OK/B.E. (Mech. Engg) VI-Semester Main & Backlog Examinations, MayJune-2025 Metrology & Instrumentation.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:29:12.701056+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2018%20Papers-23122025%20OK/B.E.%20I-Semester%20Main%20&%20Backlog%20Exams,%20Jan.Feb.-2025,%20English%20Language%20and%20Communication%20(EEE,%20ECE,%20&%20IT%20%20Mech.%20Engg.).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 18 Papers-23122025 OK/B.E. I-Semester Main & Backlog Exams, Jan.Feb.-2025, English Language and Communication (EEE, ECE, & IT  Mech. Engg.).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE,ECE,IT|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE",
+          "ECE",
+          "IT"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:29:29.610173+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2018%20Papers-23122025%20OK/B.E.%20II-Semester%20Main%20&%20Backlog%20Exams,%20June%20July-2025.%20Material%20Chemistry%20(CSE,%20AIML%20&%20IT).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 18 Papers-23122025 OK/B.E. II-Semester Main & Backlog Exams, June July-2025. Material Chemistry (CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML,IT|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:29:46.908052+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2018%20Papers-23122025%20OK/B.E.%20II-Semester%20Main%20&%20Backlog%20Exams,%20June%20July-2025.%20Quantum%20Mechanics%20and%20Materials%20Science%20(EEE%20&%20ECE).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 18 Papers-23122025 OK/B.E. II-Semester Main & Backlog Exams, June July-2025. Quantum Mechanics and Materials Science (EEE & ECE).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE,ECE|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE",
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:30:03.122465+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2018%20Papers-23122025%20OK/B.E.%20II-Semester%20Main%20&%20Backlog%20Exams,%20JuneJuly-2025.%20Engineering%20Physics%20(R-24)%20(Mech.%20Engg.).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 18 Papers-23122025 OK/B.E. II-Semester Main & Backlog Exams, JuneJuly-2025. Engineering Physics (R-24) (Mech. Engg.).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:30:19.270537+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2018%20Papers-23122025%20OK/B.E.%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Skill%20Development%20Course-III%20-%20Aptitude-II%20(Civil,%20EEE,%20ECE%20&%20Mech.%20IT).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 18 Papers-23122025 OK/B.E. IV-Semester Main & Backlog Exams, May June-2025 Skill Development Course-III - Aptitude-II (Civil, EEE, ECE & Mech. IT).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL,EEE,ECE,Mech,IT|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "EEE",
+          "ECE",
+          "MECH",
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:30:37.769558+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2018%20Papers-23122025%20OK/M.E.%20(E.E.E.%20%20PS%20&%20PE)%20II-Semester%20Main%20Exams,%20June%20July-2025.%20Programmable%20Logic%20Controllers%20and%20Applications%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 18 Papers-23122025 OK/M.E. (E.E.E.  PS & PE) II-Semester Main Exams, June July-2025. Programmable Logic Controllers and Applications (PE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|EEE|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:30:53.864801+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2019%20Papers-23122025%20OK/B.E.%20(E.E.E.)%20II-Semester%20Backlog%20Exams,%20JuneJuly-2025%20Power%20Systems-I.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 19 Papers-23122025 OK/B.E. (E.E.E.) II-Semester Backlog Exams, JuneJuly-2025 Power Systems-I.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:31:09.938605+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2019%20Papers-23122025%20OK/B.E.%20(E.E.E.)%20VI-Semester%20Main%20&%20Backlog%20Exams,%20MayJune-2025%20Signals%20and%20Systems.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 19 Papers-23122025 OK/B.E. (E.E.E.) VI-Semester Main & Backlog Exams, MayJune-2025 Signals and Systems.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|EEE|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T11:31:25.873729+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2019%20Papers-23122025%20OK/B.E.%20(I.T.)%20%5BI-Semester%20Advanced%20Supplementary%20Examinations,%20JulyAug.-2025%20Basic%20Electronics.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 19 Papers-23122025 OK/B.E. (I.T.) [I-Semester Advanced Supplementary Examinations, JulyAug.-2025 Basic Electronics.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:31:41.705762+00:00"
     }
   }
 }
