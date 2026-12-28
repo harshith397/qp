@@ -23591,6 +23591,166 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T06:49:08.563337+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg.)%20V-Semester%20Supple%20July-2025%20Manufacturing%20Processes.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg.) V-Semester Supple July-2025 Manufacturing Processes.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T06:49:24.672572+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg.)%20V-Semester%20Supple%20July-2025.%20Design%20of%20Machine%20Elements.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg.) V-Semester Supple July-2025. Design of Machine Elements.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T06:49:39.751094+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg.)%20V-Semester%20Supple%20July-2025.%20Dynamics%20of%20Machines.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg.) V-Semester Supple July-2025. Dynamics of Machines.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T06:49:54.821140+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg.)%20V-Semester%20Supple%20July-2025.%20Kinematics%20of%20Machines.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg.) V-Semester Supple July-2025. Kinematics of Machines.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T06:50:09.756332+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg.)%20V-Semester%20Supple%20July-2025.%20Manufacturing%20Processes.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg.) V-Semester Supple July-2025. Manufacturing Processes.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T06:50:24.482810+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg.)%20VII-Semester%20Suppl,%20May-2025%20Thermal%20Turbo%20Machines.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg.) VII-Semester Suppl, May-2025 Thermal Turbo Machines.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T06:50:39.459057+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg.)%20VII-Semester%20Supple%20May-2025%20Industrial%20Engineering-Duplicate.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg.) VII-Semester Supple May-2025 Industrial Engineering-Duplicate.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T06:50:54.381975+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg.)%20VII-Semester%20Supple%20May-2025%20Industrial%20Engineering.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg.) VII-Semester Supple May-2025 Industrial Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T06:51:09.373021+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg.)%20VII-Semester%20Supply%20Exams,%20May-2025%20Thermal%20Turbo%20Machines.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg.) VII-Semester Supply Exams, May-2025 Thermal Turbo Machines.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T06:51:24.376157+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Product%20Design%20and%20Development%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg.) VIII-Semester Main & Backlog May-2025 Product Design and Development (PE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T06:51:39.232871+00:00"
     }
   }
 }
