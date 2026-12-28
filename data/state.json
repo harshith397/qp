@@ -4904,11 +4904,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-28T23:42:14.309287+00:00",
+      "updated_at": "2026-12-28T23:47:57.849736+00:00",
       "pdf_sha256": "6610e0652eeb83112ab68d437cddff6b75787c83d20be16dba7afccbf6890b42",
       "vision": {
         "total_pages": 27,
-        "next_page": 16,
+        "next_page": 21,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -5042,6 +5042,56 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 65652.1
+          },
+          "16": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "EEE"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Power Systems-I",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|EEE|IV|2023|Power Systems-I",
+            "wall_ms": 69817.9
+          },
+          "17": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 66861.3
+          },
+          "18": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 67048.9
+          },
+          "19": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CSE",
+              "AIML"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Machine Learning",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CSE,AIML|IV|2023|Machine Learning",
+            "wall_ms": 70462.4
+          },
+          "20": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 67247.5
           }
         }
       }
