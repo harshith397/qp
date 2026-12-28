@@ -58351,6 +58351,218 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T16:45:51.087119+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2047%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20May%202025%20Mathematical%20Computing%20for%20AIML%20with%20Python%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 47 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog May 2025 Mathematical Computing for AIML with Python (OE-II).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|AIML|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T16:48:04.815863+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2047%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20May%202025,%20Introduction%20to%20Fintech%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 47 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog May 2025, Introduction to Fintech (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T16:48:20.171096+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2047%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20May%202025,%20Solid%20Waste%20Management%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 47 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog May 2025, Solid Waste Management (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|CIVIL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(CIVIL)"
+      ],
+      "updated_at": "2026-12-28T16:48:54.181090+00:00",
+      "first_raw": "BE|CIVIL|IV|2025",
+      "first_reasons": [
+        "dept_not_in_path(CIVIL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2047%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20MayJune-2025%20Solar%20Power%20and%20Applications%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 47 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog MayJune-2025 Solar Power and Applications (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T16:49:07.917610+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2047%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20Technical%20Writing%20and%20Professional%20Presentations%20May%202025%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 47 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog Technical Writing and Professional Presentations May 2025 (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T16:49:21.655887+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2048%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20June%202025%20Introduction%20to%20Database%20Management%20Systems%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 48 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog June 2025 Introduction to Database Management Systems (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T16:49:51.684396+00:00",
+      "first_raw": "BE|CSE|IV|2025",
+      "first_reasons": [
+        "dept_not_in_path(CSE)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2048%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20June-2025%20Algebraic%20Structures%20(OE-II)-Duplicate.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 48 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog June-2025 Algebraic Structures (OE-II)-Duplicate.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T16:50:05.583601+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2048%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20June-2025%20Algebraic%20Structures%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 48 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog June-2025 Algebraic Structures (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T16:50:19.565640+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2048%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20June-2025%20Basics%20of%20Java%20Programming%20(OE-II)-Duplicate.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 48 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog June-2025 Basics of Java Programming (OE-II)-Duplicate.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T16:50:50.100786+00:00",
+      "first_raw": "BE|CSE|IV|2025",
+      "first_reasons": [
+        "dept_not_in_path(CSE)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2048%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20June-2025%20Basics%20of%20Java%20Programming%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 48 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog June-2025 Basics of Java Programming (OE-II).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|JAVA|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "JAVA"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T16:51:20.341688+00:00",
+      "first_raw": "BE|CSE|IV|2025",
+      "first_reasons": [
+        "dept_not_in_path(CSE)"
+      ]
     }
   }
 }
