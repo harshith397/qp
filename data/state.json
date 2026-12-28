@@ -33313,6 +33313,181 @@
         "dept_not_in_path(CSE)"
       ],
       "updated_at": "2026-12-28T09:21:26.621374+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.(Civil%20Engg)%20VII-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025%20Applications%20of%20Artificial%20Intelligenc.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E.(Civil Engg) VII-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025 Applications of Artificial Intelligenc.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:21:44.736538+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.(E.C.E.%20VII-Semester%20Main%20&%20Backlog%20Examinations,%20Dec%202024%20Jan-2025.%20Software%20Defined%20Radio%20and%20its%20Applications.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E.(E.C.E. VII-Semester Main & Backlog Examinations, Dec 2024 Jan-2025. Software Defined Radio and its Applications.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:22:01.031758+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.III-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025,%20Introduction%20to%20Industrial%20Robotics%20(OE-I).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E.III-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025, Introduction to Industrial Robotics (OE-I).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T09:22:17.699084+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-08042025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.III-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Programming%20Essentials%20in%20Python%20(OE-I).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-08042025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E.III-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Programming Essentials in Python (OE-I).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year",
+        "dept_not_in_path(CSE)"
+      ],
+      "updated_at": "2026-12-28T09:22:33.686714+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E%20II-%20Semester%20AIML%20Main%20&%20Backlog%20July-2025%20Python%20Programming.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E II- Semester AIML Main & Backlog July-2025 Python Programming.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|AIML|II|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "II",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:22:48.250611+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(C.S.E.)%20VI-Semester%20Advanced%20Supply,%20July-2025%20Compiler%20Construction.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (C.S.E.) VI-Semester Advanced Supply, July-2025 Compiler Construction.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:23:02.827623+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(C.S.E.)%20VI-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2025%20Compiler%20Construction.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (C.S.E.) VI-Semester Main & Backlog Examinations, MayJune-2025 Compiler Construction.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:23:17.429489+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(C.S.E.)%20VI-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Compiler%20Construction.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (C.S.E.) VI-Semester Main & Backlog Exams, May June-2025 Compiler Construction.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:23:32.205001+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(C.S.E.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Adhoc%20and%20Sensor%20Networks%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (C.S.E.) VIII-Semester Main & Backlog May-2025 Adhoc and Sensor Networks (PE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|VIII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VIII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:23:47.755432+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(C.S.E.-AIML)%20VIII-Semester%20Main%20&%20Backlog%20May-2025Cyber%20Security%20(PE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (C.S.E.-AIML) VIII-Semester Main & Backlog May-2025Cyber Security (PE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|VIII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VIII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:24:03.387657+00:00"
     }
   }
 }
