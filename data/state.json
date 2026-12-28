@@ -23751,6 +23751,187 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T06:51:39.232871+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Renewable%20Energy%20Systems%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg.) VIII-Semester Main & Backlog May-2025 Renewable Energy Systems (PE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T06:51:55.483067+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg.)%20VIII-Semester%20Makeup%20Exams,%20July-2025.%20Product%20Design%20and%20Development%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg.) VIII-Semester Makeup Exams, July-2025. Product Design and Development (PE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T06:52:10.511625+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Minor)%20VI-Semester%20Main%20May%202025%20Database%20Management%20Systems.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (Minor) VI-Semester Main May 2025 Database Management Systems.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(CSE)"
+      ],
+      "updated_at": "2026-12-28T06:52:25.447611+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20%5BV-Semester%20Main%20&%20Backlog%20June-2025%20Critical%20Thinking%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. [V-Semester Main & Backlog June-2025 Critical Thinking (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T06:52:40.597608+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Basic%20Electrical%20and%20Electronics%20Engineering%20Supply,%20July-2025.%20(Mech.%20Engg.).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Basic Electrical and Electronics Engineering Supply, July-2025. (Mech. Engg.).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|MECH|I|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "I",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T06:52:55.421518+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Main%20&%20Backlog%20Exams,%20Jan.Feb.-2025,%20English%20Language%20and%20Communication%20(EEE,%20ECE,%20&%20IT%20%20Mech.%20Engg.).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Main & Backlog Exams, Jan.Feb.-2025, English Language and Communication (EEE, ECE, & IT  Mech. Engg.).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE,ECE,IT,MECH|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE",
+          "ECE",
+          "IT",
+          "MECH"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T06:53:12.028699+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply%20Exams,%20July-2025%20Physics%20of%20Semiconductors%20&%20Optoelectronic%20Devices%20(CSE,%20AIML%20&%20IT).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply Exams, July-2025 Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML,IT|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T06:53:28.322140+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply%20Exams,%20July-2025.%20Basic%20Engineering%20Drawing%20(CSE,%20AIML%20&%20IT).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply Exams, July-2025. Basic Engineering Drawing (CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML,IT|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T06:53:44.423003+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply%20Exams,%20July.-2025.%20Applied%20Chemistry%20(R-19%20to%20R-23).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply Exams, July.-2025. Applied Chemistry (R-19 to R-23).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CHEM|I|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CHEM"
+        ],
+        "semester": "I",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year",
+        "dept_not_in_path(CHEM)"
+      ],
+      "updated_at": "2026-12-28T06:53:59.088065+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply%20Exams,%20July.-2025.%20Basic%20Engineering%20Mechanics%20(Civil,%20CSE,%20AIML,%20EEE,%20ECE%20&%20Mech.).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply Exams, July.-2025. Basic Engineering Mechanics (Civil, CSE, AIML, EEE, ECE & Mech.).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL,CSE,AIML,EEE,ECE,MECH|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "CSE",
+          "AIML",
+          "EEE",
+          "ECE",
+          "MECH"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T06:54:17.385711+00:00"
     }
   }
 }
