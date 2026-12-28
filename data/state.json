@@ -40837,6 +40837,179 @@
         "missing_year"
       ],
       "updated_at": "2026-12-28T11:14:58.503648+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2011%20Papers-23122025%20OK/B.E.%20(Mech.%20Engg.)%20III-Semester%20Supply,%20June%20July-2025%20Programming%20for%20Engineers%20(R-22%20&%20R-23).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 11 Papers-23122025 OK/B.E. (Mech. Engg.) III-Semester Supply, June July-2025 Programming for Engineers (R-22 & R-23).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:15:15.835231+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2011%20Papers-23122025%20OK/B.E.%20I-Semester%20Basic%20Electrical%20and%20Electronics%20Engineering%20Supply,%20July-2025.%20(Mech.%20Engg.).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 11 Papers-23122025 OK/B.E. I-Semester Basic Electrical and Electronics Engineering Supply, July-2025. (Mech. Engg.).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|MECH|I|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "I",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T11:15:31.559819+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2011%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply,%20July.-2025,%20Calculus%20(R-21%20to%20R-22).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 11 Papers-23122025 OK/B.E. I-Semester Supply, July.-2025, Calculus (R-21 to R-22).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T11:15:47.696319+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2011%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply,%20July.-2025.%20Calculus%20&%20Linear%20Algebra%20(Common%20for%20CSE,%20AIML%20&%20IT).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 11 Papers-23122025 OK/B.E. I-Semester Supply, July.-2025. Calculus & Linear Algebra (Common for CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML,IT|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:16:04.781190+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2011%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply,%20July.-2025.%20Matrices%20and%20Calculus%20(Common%20for%20Civil,%20EEE,%20ECE%20&%20Mech.).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 11 Papers-23122025 OK/B.E. I-Semester Supply, July.-2025. Matrices and Calculus (Common for Civil, EEE, ECE & Mech.).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL,EEE,ECE,MECH|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "EEE",
+          "ECE",
+          "MECH"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:16:22.747642+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2012%20Papers-23122025%20OK/B.E.%20(Civil%20Engg.)%20ITI-Semester%20Supply,%20June%20July-2025.,%20Programming%20for%20Civil%20Engineering.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 12 Papers-23122025 OK/B.E. (Civil Engg.) ITI-Semester Supply, June July-2025., Programming for Civil Engineering.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL|UNIDENTIFIED|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_semester"
+      ],
+      "updated_at": "2026-12-28T11:16:39.407713+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2012%20Papers-23122025%20OK/B.E.%20(E.E.E.)%20III-Semester%20Supply,%20June%20July-2025.Electronics%20Engineering-I.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 12 Papers-23122025 OK/B.E. (E.E.E.) III-Semester Supply, June July-2025.Electronics Engineering-I.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|EEE|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T11:16:54.702796+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2012%20Papers-23122025%20OK/B.E.%20(E.E.E.)%20IT%20I-Semester%20Supply,%20JuneJuly-2025.%20Electronics%20Engineering-I.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 12 Papers-23122025 OK/B.E. (E.E.E.) IT I-Semester Supply, JuneJuly-2025. Electronics Engineering-I.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:17:10.389915+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2012%20Papers-23122025%20OK/B.E.%20(I.T.)%20I-Semester%20Supply%20Exams,%20July.-2025.Python%20Programming.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 12 Papers-23122025 OK/B.E. (I.T.) I-Semester Supply Exams, July.-2025.Python Programming.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:17:26.064609+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2012%20Papers-23122025%20OK/B.E.%20(Mech.%20Engg.)%20III-Semester%20Supply,%20June%20July-2025%20Programming%20for%20Engineers%20(R-22%20&%20R-23).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 12 Papers-23122025 OK/B.E. (Mech. Engg.) III-Semester Supply, June July-2025 Programming for Engineers (R-22 & R-23).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:17:42.004065+00:00"
     }
   }
 }
