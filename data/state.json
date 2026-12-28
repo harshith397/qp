@@ -4887,7 +4887,7 @@
     },
     "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers10-29092023.pdf": {
       "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers10-29092023.pdf",
-      "status": "vision_in_progress",
+      "status": "vision_done",
       "source": "path",
       "raw": "UNIDENTIFIED|ALL|UNIDENTIFIED|UNIDENTIFIED",
       "path_result": {
@@ -4904,11 +4904,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-28T23:53:41.552914+00:00",
+      "updated_at": "2026-12-28T23:55:56.242867+00:00",
       "pdf_sha256": "6610e0652eeb83112ab68d437cddff6b75787c83d20be16dba7afccbf6890b42",
       "vision": {
         "total_pages": 27,
-        "next_page": 26,
+        "next_page": 28,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -5144,13 +5144,27 @@
             "rotation_cw": 0,
             "raw": "BE|CSE,AIML|IV|2023|Design and Analysis of Algorithms",
             "wall_ms": 70579.5
+          },
+          "26": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 66499.2
+          },
+          "27": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 66470.2
           }
         }
       }
     },
     "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers2-29092023.pdf": {
       "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers2-29092023.pdf",
-      "status": "needs_vision",
+      "status": "vision_in_progress",
       "source": "path",
       "raw": "UNIDENTIFIED|ALL|UNIDENTIFIED|UNIDENTIFIED",
       "path_result": {
@@ -5167,7 +5181,49 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-27T10:59:16.546560+00:00"
+      "updated_at": "2026-12-28T23:59:31.007204+00:00",
+      "pdf_sha256": "f6662859553e837107807aa53a1a2841f2775fe80071ededb3c823357a485e44",
+      "vision": {
+        "total_pages": 42,
+        "next_page": 4,
+        "pages": {
+          "1": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CSE"
+            ],
+            "semester": "III",
+            "year": 2023,
+            "subject": "Principles of Python Programming (OE-I)",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CSE|III|2023|Principles of Python Programming (OE-I)",
+            "wall_ms": 71392.5
+          },
+          "2": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 68712.1
+          },
+          "3": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ALL"
+            ],
+            "semester": "III",
+            "year": 2023,
+            "subject": "Complex Variables (OE-I)",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ALL|III|2023|Complex Variables (OE-I)",
+            "wall_ms": 71291.2
+          }
+        }
+      }
     },
     "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers3-29092023.pdf": {
       "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers3-29092023.pdf",
