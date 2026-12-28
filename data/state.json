@@ -45970,6 +45970,206 @@
         "missing_year",
         "dept_not_in_path(AIML)"
       ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2039%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Computer%20Organization%20and%20Architecture-Duplicate.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 39 Papers-23122025 OK-Completed/B.E. (E.C.E.) VI-Semester Main & Backlog May 2025 Computer Organization and Architecture-Duplicate.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:55:22.596442+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2039%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Computer%20Organization%20and%20Architecture.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 39 Papers-23122025 OK-Completed/B.E. (E.C.E.) VI-Semester Main & Backlog May 2025 Computer Organization and Architecture.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T12:55:40.594255+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2039%20Papers-23122025%20OK-Completed/B.E.%20(I.T.)%20II-Semester%20Main%20&%20Backlog%20June%202025%20Structured%20Programming%20for%20Problem%20Solving.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 39 Papers-23122025 OK-Completed/B.E. (I.T.) II-Semester Main & Backlog June 2025 Structured Programming for Problem Solving.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:55:58.837195+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2039%20Papers-23122025%20OK-Completed/B.E.%20(I.T.)%20III-Semester%20Supple%20July-2025.%20Data%20Structures.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 39 Papers-23122025 OK-Completed/B.E. (I.T.) III-Semester Supple July-2025. Data Structures.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T12:56:16.574366+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2039%20Papers-23122025%20OK-Completed/B.E.%20(I.T.)%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Software%20Engineering.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 39 Papers-23122025 OK-Completed/B.E. (I.T.) VI-Semester Main & Backlog May 2025 Software Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:56:34.537599+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2039%20Papers-23122025%20OK-Completed/B.E.%20(Mech.%20Engg.)%20II-Semester%20Main%20&%20Backlog%20July-2025%20Thermodynamics.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 39 Papers-23122025 OK-Completed/B.E. (Mech. Engg.) II-Semester Main & Backlog July-2025 Thermodynamics.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:56:52.729478+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2039%20Papers-23122025%20OK-Completed/B.E.%20II-Semester%20Main%20&%20Backlog%20JJuly-2025%20Logic%20and%20Switching%20Theory.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 39 Papers-23122025 OK-Completed/B.E. II-Semester Main & Backlog JJuly-2025 Logic and Switching Theory.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T12:57:11.058210+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2039%20Papers-23122025%20OK-Completed/B.E.%20II-Semester%20Main%20&%20Backlog%20July-2025.%20Basic%20Engineering%20Drawing.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 39 Papers-23122025 OK-Completed/B.E. II-Semester Main & Backlog July-2025. Basic Engineering Drawing.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T12:57:52.427768+00:00",
+      "first_raw": "BE|MECH|II|2025",
+      "first_reasons": [
+        "dept_not_in_path(MECH)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2039%20Papers-23122025%20OK-Completed/B.E.%20V-Semester%20Supple%20June%202025.Basics%20of%20Entrepreneurship%20(OE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 39 Papers-23122025 OK-Completed/B.E. V-Semester Supple June 2025.Basics of Entrepreneurship (OE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T12:58:10.873390+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2039%20Papers-23122025%20OK-Completed/B.E.%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Image%20Processing-Duplicate.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 39 Papers-23122025 OK-Completed/B.E. VI-Semester Main & Backlog May 2025 Image Processing-Duplicate.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T12:58:52.157927+00:00",
+      "first_raw": "BE|CSE|VI|2025",
+      "first_reasons": [
+        "dept_not_in_path(CSE)"
+      ]
     }
   }
 }
