@@ -43016,6 +43016,201 @@
         "missing_year"
       ],
       "updated_at": "2026-12-28T11:53:35.906334+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2025%20Papers-23122025%20OK/B.E.%20(E.E.E.)%20VII-Semester%20Supplementary%20Exams,%20May-2025%20Power%20System%20Operation%20and%20Control%20(PE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 25 Papers-23122025 OK/B.E. (E.E.E.) VII-Semester Supplementary Exams, May-2025 Power System Operation and Control (PE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T11:54:00.536621+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2025%20Papers-23122025%20OK/B.E.%20(IT)%20VII-Semester%20Supplementary%20Exams,%20May-2025%20Digital%20Image%20and%20Video%20Processing.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 25 Papers-23122025 OK/B.E. (IT) VII-Semester Supplementary Exams, May-2025 Digital Image and Video Processing.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T11:54:23.520796+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2025%20Papers-23122025%20OK/B.E.%20(Mech.%20Engg.)%20VII-Semester%20Suppl,%20May-2025%20Thermal%20Turbo%20Machines.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 25 Papers-23122025 OK/B.E. (Mech. Engg.) VII-Semester Suppl, May-2025 Thermal Turbo Machines.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T11:54:46.632889+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2025%20Papers-23122025%20OK/B.E.%20(Mech.%20Engg.)%20VII-Semester%20Supply%20Exams,%20May-2025%20Thermal%20Turbo%20Machines.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 25 Papers-23122025 OK/B.E. (Mech. Engg.) VII-Semester Supply Exams, May-2025 Thermal Turbo Machines.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T11:55:09.867483+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2025%20Papers-23122025%20OK/B.E.%20IV-Semester%20Main%20&%20Backlog%20Exams,%20MayJune-2025%20Design%20and%20Analysis%20of%20Algorithms%20(CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 25 Papers-23122025 OK/B.E. IV-Semester Main & Backlog Exams, MayJune-2025 Design and Analysis of Algorithms (CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:55:33.705754+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2025%20Papers-23122025%20OK/B.E.%20IV-Semester%20Main%20&%20Backlog%20Exams,%20MayJune-2025%20Probability%20&%20Statistics%20(R-23)%20(I.T.).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 25 Papers-23122025 OK/B.E. IV-Semester Main & Backlog Exams, MayJune-2025 Probability & Statistics (R-23) (I.T.).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:55:57.052565+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2025%20Papers-23122025%20OK/B.E.%20VI-Semester%20Main%20&%20Backlog%20Exams,%20MayJune-2025%20Economics%20and%20Finance%20for%20Engineers%20(EEE,%20ECE%20&%20IT).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 25 Papers-23122025 OK/B.E. VI-Semester Main & Backlog Exams, MayJune-2025 Economics and Finance for Engineers (EEE, ECE & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE,ECE,IT|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE",
+          "ECE",
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:56:21.050829+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2025%20Papers-23122025%20OK/B.E.%20VI-Semester%20Main%20&%20Backlog,%20MayJune-2025%20Skill%20Development%20Course-VII%20%E2%80%94%20Verbal%20Ability%20(Common%20for%20all).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 25 Papers-23122025 OK/B.E. VI-Semester Main & Backlog, MayJune-2025 Skill Development Course-VII — Verbal Ability (Common for all).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T11:56:44.569041+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2025%20Papers-23122025%20OK/B.E.%20VII-Semester%20Supply,%20May-2025%20Reinforcement%20Learning%20(PE-II)%20(AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 25 Papers-23122025 OK/B.E. VII-Semester Supply, May-2025 Reinforcement Learning (PE-II) (AIML).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|AIML|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T11:57:07.795965+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2026%20Papers-23122025%20OK-Completed/B.E.%20(C.S.E.)%20VI-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2025%20Compiler%20Construction.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 26 Papers-23122025 OK-Completed/B.E. (C.S.E.) VI-Semester Main & Backlog Examinations, MayJune-2025 Compiler Construction.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:57:31.102041+00:00"
     }
   }
 }
