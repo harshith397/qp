@@ -36356,6 +36356,174 @@
         "missing_year"
       ],
       "updated_at": "2026-12-28T10:07:37.685428+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg.)%20I-Semester%20Supply%20Exams,%20July.-2025%20Materials%20Engineering.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg.) I-Semester Supply Exams, July.-2025 Materials Engineering.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|MECH|I|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "I",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T10:07:54.270312+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg.)%20II-Semester%20Main%20&%20Backlog%20July-2025%20Thermodynamics.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg.) II-Semester Main & Backlog July-2025 Thermodynamics.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T10:08:09.808199+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg.)%20III-Semester%20Supply%20Exams,%20JuneJuly-2025%20Materials%20Engineering.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg.) III-Semester Supply Exams, JuneJuly-2025 Materials Engineering.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|MECH|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T10:08:24.846639+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg.)%20III-Semester%20Supply,%20June%20July-2025%20Programming%20for%20Engineers%20(R-22%20&%20R-23).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg.) III-Semester Supply, June July-2025 Programming for Engineers (R-22 & R-23).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|MECH|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T10:08:41.240602+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2025%20Applied%20Thermodynamics.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg.) IV-Semester Advanced Supplementary Examinations, July-2025 Applied Thermodynamics.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T10:08:56.576083+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2025%20Fluid%20Mechanics%20and%20Hydraulic%20Machines.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg.) IV-Semester Advanced Supplementary Examinations, July-2025 Fluid Mechanics and Hydraulic Machines.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|MECH|IV|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T10:09:12.755732+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg.)%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Fluid%20Mechanics%20and%20Hydraulic%20Machines.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg.) IV-Semester Main & Backlog Exams, May June-2025 Fluid Mechanics and Hydraulic Machines.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T10:09:28.966637+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg.)%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Machine%20Drawing.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg.) IV-Semester Main & Backlog Exams, May June-2025 Machine Drawing.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T10:09:44.134731+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg.)%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Programming%20through%20Data%20Structures.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg.) IV-Semester Main & Backlog Exams, May June-2025 Programming through Data Structures.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T10:10:00.557832+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg.)%20IV-Semester%20Main%20&%20Backlog%20June-2025%20Applied%20Thermodynamics.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg.) IV-Semester Main & Backlog June-2025 Applied Thermodynamics.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T10:10:15.759887+00:00"
     }
   }
 }
