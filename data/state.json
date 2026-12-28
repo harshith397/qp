@@ -59387,6 +59387,194 @@
       "first_reasons": [
         "dept_not_in_path(ECON)"
       ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2051%20Papers-23122025%20OK-Completed/B.E.%20V-Semester%20Supple%20July-2025.%20Economics%20and%20Finance%20for%20Engineers.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 51 Papers-23122025 OK-Completed/B.E. V-Semester Supple July-2025. Economics and Finance for Engineers.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T17:04:56.447265+00:00",
+      "first_raw": "BE|ECON|V|2025",
+      "first_reasons": [
+        "dept_not_in_path(ECON)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2051%20Papers-23122025%20OK-Completed/M.E.M.Tech.%20II-Semester%20Main%20July-2025%20Audit%20Course-II%20Pedagogy%20Studies.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 51 Papers-23122025 OK-Completed/M.E.M.Tech. II-Semester Main July-2025 Audit Course-II Pedagogy Studies.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "ME|PEDAGOGY|UNIDENTIFIED|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "PEDAGOGY"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_semester"
+      ],
+      "updated_at": "2026-12-28T17:05:11.014332+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2052%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20V-Semester%20Supple%20%20July-2025.%20Microprocessors%20and%20Microcontrollers-Duplicate%201.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 52 Papers-23122025 OK-Completed/B.E. (E.C.E.) V-Semester Supple  July-2025. Microprocessors and Microcontrollers-Duplicate 1.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:05:25.289093+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2052%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20V-Semester%20Supple%20%20July-2025.%20Microprocessors%20and%20Microcontrollers-Duplicate%202.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 52 Papers-23122025 OK-Completed/B.E. (E.C.E.) V-Semester Supple  July-2025. Microprocessors and Microcontrollers-Duplicate 2.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:05:39.381812+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2052%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20V-Semester%20Supple%20%20July-2025.%20Microprocessors%20and%20Microcontrollers.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 52 Papers-23122025 OK-Completed/B.E. (E.C.E.) V-Semester Supple  July-2025. Microprocessors and Microcontrollers.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:05:52.383599+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2052%20Papers-23122025%20OK-Completed/B.E.%20(E.E.E.)%20V-Semester%20Supple%20July-2025.%20AC%20Machines-Duplicate.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 52 Papers-23122025 OK-Completed/B.E. (E.E.E.) V-Semester Supple July-2025. AC Machines-Duplicate.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:06:05.337791+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2052%20Papers-23122025%20OK-Completed/B.E.%20(E.E.E.)%20V-Semester%20Supple%20July-2025.%20AC%20Machines.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 52 Papers-23122025 OK-Completed/B.E. (E.E.E.) V-Semester Supple July-2025. AC Machines.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:06:18.075007+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2052%20Papers-23122025%20OK-Completed/B.E.%20(Mech.%20Engg.)%20V-Semester%20Supple%20July-2025.%20Kinematics%20of%20Machines-Duplicate%201.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 52 Papers-23122025 OK-Completed/B.E. (Mech. Engg.) V-Semester Supple July-2025. Kinematics of Machines-Duplicate 1.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:06:31.183002+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2052%20Papers-23122025%20OK-Completed/B.E.%20(Mech.%20Engg.)%20V-Semester%20Supple%20July-2025.%20Kinematics%20of%20Machines-Duplicate%202.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 52 Papers-23122025 OK-Completed/B.E. (Mech. Engg.) V-Semester Supple July-2025. Kinematics of Machines-Duplicate 2.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:06:44.361988+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2052%20Papers-23122025%20OK-Completed/B.E.%20(Mech.%20Engg.)%20V-Semester%20Supple%20July-2025.%20Kinematics%20of%20Machines.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 52 Papers-23122025 OK-Completed/B.E. (Mech. Engg.) V-Semester Supple July-2025. Kinematics of Machines.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:06:57.426769+00:00"
     }
   }
 }
