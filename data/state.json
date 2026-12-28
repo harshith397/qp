@@ -53801,6 +53801,186 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T18:10:05.071669+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/I%20T/IV%20Semester/July%202022/Object%20Oriented%20Programming%20using%20Java.pdf": {
+      "path": "Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/I T/IV Semester/July 2022/Object Oriented Programming using Java.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:10:31.535042+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/I%20T/IV%20Semester/July%202022/Principles%20of%20Data%20Structures.pdf": {
+      "path": "Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/I T/IV Semester/July 2022/Principles of Data Structures.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:10:56.353776+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/I%20T/IV%20Semester/July%202022/Principles%20of%20Python%20Programming.pdf": {
+      "path": "Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/I T/IV Semester/July 2022/Principles of Python Programming.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:11:20.920344+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2022/Question%20Papers%20IV%20Sem%2017-08-2022/II%20Year/I%20T/IV%20Semester/July%202022/Software%20Engineering.pdf": {
+      "path": "Bachelor of Engineering/2022/Question Papers IV Sem 17-08-2022/II Year/I T/IV Semester/July 2022/Software Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|IV|2022",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2022
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:11:45.390397+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/AIML/II%20SEMESTER/September%202023/Environmental%20Science,%20AIML,%20II%20Sem,%20Supply,%20Sept%202023.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/AIML/II SEMESTER/September 2023/Environmental Science, AIML, II Sem, Supply, Sept 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|AIML|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:12:10.862610+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/AIML/II%20SEMESTER/September%202023/Logic%20and%20Switch%20Theory,%20AIML,%20II%20sem,%20Sept%202023.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/AIML/II SEMESTER/September 2023/Logic and Switch Theory, AIML, II sem, Sept 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|AIML|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:12:35.726364+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/AIML/II%20SEMESTER/September%202023/Material%20Chemistry,%20AIML,%20II%20Sem,%20Backlog,%20Aug%202023.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/AIML/II SEMESTER/September 2023/Material Chemistry, AIML, II Sem, Backlog, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|AIML|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:13:00.759770+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CSE/II%20SEMESTER/SEPTEMBER%202023/Basic%20Electrical%20Engineering,%20CSE,%20II%20sem,%20Supply,%20Sept%202023.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CSE/II SEMESTER/SEPTEMBER 2023/Basic Electrical Engineering, CSE, II sem, Supply, Sept 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:13:25.742337+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CSE/II%20SEMESTER/SEPTEMBER%202023/Differential%20Equation%20&%20Vector%20Calculus,%20II%20Sem,%20Supply,%20Sept,%202023,%20CSE.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CSE/II SEMESTER/SEPTEMBER 2023/Differential Equation & Vector Calculus, II Sem, Supply, Sept, 2023, CSE.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:13:51.026826+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CSE/II%20SEMESTER/SEPTEMBER%202023/Material%20Chemistry,%20CSE,%20II%20Sem,%20Sept%202023.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CSE/II SEMESTER/SEPTEMBER 2023/Material Chemistry, CSE, II Sem, Sept 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:14:15.470496+00:00"
     }
   }
 }
