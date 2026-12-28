@@ -135,14 +135,6 @@ def _canonical_url_key(url: str) -> str:
     return f"{parsed.netloc.lower()}{path}"
 
 
-def _filename_dedup_key(path: str) -> str | None:
-    fname = path.rsplit("/", 1)[-1].strip().lower()
-    fname = re.sub(r"\s+", " ", fname)
-    if re.search(r"\b(?:199|20\d)\d\b", fname):
-        return fname
-    return None
-
-
 def _file_sha256(file_path: Path) -> str:
     h = hashlib.sha256()
     with open(file_path, "rb") as f:
@@ -151,20 +143,17 @@ def _file_sha256(file_path: Path) -> str:
     return h.hexdigest()
 
 
-def _build_completed_lookup(items: dict[str, Any]) -> tuple[dict[str, str], dict[str, str], dict[str, str]]:
+def _build_completed_lookup(items: dict[str, Any]) -> tuple[dict[str, str], dict[str, str]]:
+    """Build (completed_url_keys -> url, completed_sha256 -> url) from successful items ONLY."""
     url_map: dict[str, str] = {}
-    fname_map: dict[str, str] = {}
     sha_map: dict[str, str] = {}
     for u, rec in items.items():
         if rec.get("status") not in {"done", "vision_done"}:
             continue
         url_map.setdefault(_canonical_url_key(u), u)
-        fk = _filename_dedup_key(rec.get("path") or u)
-        if fk:
-            fname_map.setdefault(fk, u)
         if rec.get("pdf_sha256"):
             sha_map.setdefault(rec["pdf_sha256"], u)
-    return url_map, fname_map, sha_map
+    return url_map, sha_map
 
 
 def download_pdf(url: str) -> Path:
@@ -344,7 +333,7 @@ def main() -> None:
     dup_skipped = 0
     since_commit = 0
 
-    completed_urls, completed_fnames, completed_shas = _build_completed_lookup(items)
+    completed_urls, completed_shas = _build_completed_lookup(items)
 
     for url in pending_urls:
         if time.monotonic() >= deadline or (args.max_pages > 0 and total_pages_done >= args.max_pages):
@@ -353,20 +342,18 @@ def main() -> None:
         rec = items[url]
         rel_path = rec.get("path") or url
 
-        # Safety check 1: skip before downloading if a clear/completed copy already exists
+        # Safety check 1: skip before downloading ONLY if this exact canonical URL already completed
         uk = _canonical_url_key(url)
-        fk = _filename_dedup_key(rel_path)
-        dup_of = completed_urls.get(uk) or (completed_fnames.get(fk) if fk else None)
-        dup_reason = "url" if uk in completed_urls else ("filename_with_year" if (fk and fk in completed_fnames) else None)
+        dup_of = completed_urls.get(uk)
         if dup_of is not None and dup_of != url:
             rec["status"] = "duplicate_skipped"
             rec["duplicate_of"] = dup_of
-            rec["dedup_reason"] = dup_reason
+            rec["dedup_reason"] = "url"
             rec["updated_at"] = datetime.now(timezone.utc).isoformat()
             save_state_atomic(state_path, state)
             dup_skipped += 1
             since_commit += 1
-            print(f"\nSkipping PDF (already completed via {dup_reason}): {rel_path}")
+            print(f"\nSkipping PDF (already completed via url): {rel_path}")
             continue
 
         print(f"\nScanning PDF: {rel_path}")
@@ -506,10 +493,8 @@ def main() -> None:
             rec["status"] = "vision_done"
             rec["updated_at"] = datetime.now(timezone.utc).isoformat()
             save_state_atomic(state_path, state)
-            # Register immediately so duplicate PDFs later in this same job skip vision
+            # Register immediately so duplicate URLs or identical PDF bytes later in this job skip vision
             completed_urls.setdefault(uk, url)
-            if fk:
-                completed_fnames.setdefault(fk, url)
             if rec.get("pdf_sha256"):
                 completed_shas.setdefault(rec["pdf_sha256"], url)
             print(f"  COMPLETED PDF ({total_pages} pages).")
