@@ -54737,6 +54737,186 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T18:30:42.360050+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/I%20T/III%20SEMESTER/AUGUST%202023/Data%20Structures,%20I%20T,%20III%20Sem%20Supply,%20Aug%202023.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/I T/III SEMESTER/AUGUST 2023/Data Structures, I T, III Sem Supply, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|III|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "III",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:31:02.712300+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/I%20T/III%20SEMESTER/AUGUST%202023/Digital%20Electronics%20and%20Logic%20Design,%20I%20T,%20III%20Sem,%20Supply,%20Aug%202023.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/I T/III SEMESTER/AUGUST 2023/Digital Electronics and Logic Design, I T, III Sem, Supply, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|III|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "III",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:31:21.714196+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/I%20T/III%20SEMESTER/AUGUST%202023/Linear%20Algebra,%20III%20Sem,%20Supply,%20Aug%202023,%20I%20T.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/I T/III SEMESTER/AUGUST 2023/Linear Algebra, III Sem, Supply, Aug 2023, I T.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|III|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "III",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:31:40.599959+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/I%20T/III%20SEMESTER/AUGUST%202023/Principles%20of%20Python%20Programming,%20III%20Sem,%20Supply,%20I%20T,%20Aug%202023.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/I T/III SEMESTER/AUGUST 2023/Principles of Python Programming, III Sem, Supply, I T, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|III|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "III",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:31:59.681698+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/I%20T/III%20SEMESTER/AUGUST%202023/Skill%20Development%20Course-II,%20I%20T,%20III%20Sem,%20supply%20Aug%202023.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/I T/III SEMESTER/AUGUST 2023/Skill Development Course-II, I T, III Sem, supply Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|III|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "III",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:32:18.566940+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/I%20T/IV%20SEMESTER/AUGUST%202023/Computer%20Organization,%20Aug%202023,%20I%20T,%20IV%20Sem.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/I T/IV SEMESTER/AUGUST 2023/Computer Organization, Aug 2023, I T, IV Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:32:37.392094+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/I%20T/IV%20SEMESTER/AUGUST%202023/Data%20Structures%20and%20Algorithms,%20IV%20Sem,%20July%202023,%20I%20T.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/I T/IV SEMESTER/AUGUST 2023/Data Structures and Algorithms, IV Sem, July 2023, I T.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:32:56.190995+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/I%20T/IV%20SEMESTER/AUGUST%202023/Deisign%20and%20Analysis%20of%20Algorithms,%20I%20T,%20IV%20Sem,%20July%202023.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/I T/IV SEMESTER/AUGUST 2023/Deisign and Analysis of Algorithms, I T, IV Sem, July 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:33:15.256304+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/I%20T/IV%20SEMESTER/AUGUST%202023/Human%20Values%20and%20Professional%20Ethics-II,%20IV%20Sem,%20I%20T,%20Aug%202023.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/I T/IV SEMESTER/AUGUST 2023/Human Values and Professional Ethics-II, IV Sem, I T, Aug 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:33:34.247088+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/I%20T/IV%20SEMESTER/AUGUST%202023/Mathematical%20Programming%20for%20Engineers,%20IV%20Sem,%20Aug%202023,%20I%20T.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/I T/IV SEMESTER/AUGUST 2023/Mathematical Programming for Engineers, IV Sem, Aug 2023, I T.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|IV|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:33:53.180699+00:00"
     }
   }
 }
