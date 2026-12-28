@@ -59575,6 +59575,212 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T17:06:57.426769+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2052%20Papers-23122025%20OK-Completed/B.E.%20II-Semester%20Main%20&%20Backlog%20July-2025%20Environmental%20Science.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 52 Papers-23122025 OK-Completed/B.E. II-Semester Main & Backlog July-2025 Environmental Science.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T17:07:12.304032+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2052%20Papers-23122025%20OK-Completed/B.E.%20II-Semester%20Main%20&%20Backlog%20July-2025.Basic%20Engineering%20Drawing.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 52 Papers-23122025 OK-Completed/B.E. II-Semester Main & Backlog July-2025.Basic Engineering Drawing.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T17:07:41.287375+00:00",
+      "first_raw": "BE|MECH|II|2025",
+      "first_reasons": [
+        "dept_not_in_path(MECH)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2052%20Papers-23122025%20OK-Completed/B.E.%20III-Semester%20Supple%20July-2025.Polymeric%20Materials%20(OE-I).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 52 Papers-23122025 OK-Completed/B.E. III-Semester Supple July-2025.Polymeric Materials (OE-I).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T17:07:54.540937+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2052%20Papers-23122025%20OK-Completed/B.E.%20Il-Semester%20Main%20&%20Backlog%20July-2025.%20Basic%20Engineering%20Drawing.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 52 Papers-23122025 OK-Completed/B.E. Il-Semester Main & Backlog July-2025. Basic Engineering Drawing.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)",
+        "semester_not_in_path(I)"
+      ],
+      "updated_at": "2026-12-28T17:08:24.136677+00:00",
+      "first_raw": "BE|MECH|I|2025",
+      "first_reasons": [
+        "dept_not_in_path(MECH)",
+        "semester_not_in_path(I)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2053%20Papers-23122025%20OK-Completed/B.E.%20(Civil%20Engg.)%20II-Semester%20Main%20&%20Backlog%20July-2025%20Building%20Materials%20and%20Construction.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 53 Papers-23122025 OK-Completed/B.E. (Civil Engg.) II-Semester Main & Backlog July-2025 Building Materials and Construction.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:08:37.483004+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2053%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20II-Semester%20Main%20&%20Backlog%20July-2025%20Basic%20Circuit%20Analysis-Duplicate.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 53 Papers-23122025 OK-Completed/B.E. (E.C.E.) II-Semester Main & Backlog July-2025 Basic Circuit Analysis-Duplicate.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:08:50.301076+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2053%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20II-Semester%20Main%20&%20Backlog%20July-2025%20Basic%20Circuit%20Analysis.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 53 Papers-23122025 OK-Completed/B.E. (E.C.E.) II-Semester Main & Backlog July-2025 Basic Circuit Analysis.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:09:03.097512+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2053%20Papers-23122025%20OK-Completed/B.E.%20(E.E.E)%20III-%20Semester%20Supple%20July-2025.%20Electromagnetic%20Field%20Theory.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 53 Papers-23122025 OK-Completed/B.E. (E.E.E) III- Semester Supple July-2025. Electromagnetic Field Theory.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T17:09:15.600288+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2053%20Papers-23122025%20OK-Completed/B.E.%20V-Semester%20Supple%20%20July-2025.%20Economics%20and%20Finance%20for%20Engineers.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 53 Papers-23122025 OK-Completed/B.E. V-Semester Supple  July-2025. Economics and Finance for Engineers.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ECON|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECON"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ECON)"
+      ],
+      "updated_at": "2026-12-28T17:09:44.973200+00:00",
+      "first_raw": "BE|ECON|V|2025",
+      "first_reasons": [
+        "dept_not_in_path(ECON)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(Civil%20Engg.)%20II-Semester%20Advanced%20Supplementary%20Examinations,%20JulyAugust-2026%20%E2%80%93%20Building%20Materials%20and%20Construction.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (Civil Engg.) II-Semester Advanced Supplementary Examinations, JulyAugust-2026 – Building Materials and Construction.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|II|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "II",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:09:58.370997+00:00"
     }
   }
 }
