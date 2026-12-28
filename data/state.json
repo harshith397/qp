@@ -55101,6 +55101,186 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T18:37:26.694428+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/V%20SEMESTER/JUNE%202023/Principles%20of%20Data%20strcuctures,%20V%20Sem,%20June%202023,%20I%20T.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/V SEMESTER/JUNE 2023/Principles of Data strcuctures, V Sem, June 2023, I T.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|V|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:37:47.245731+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/VI%20SEMESTER/JULY%202023/Economics%20and%20Finance%20for%20Engineers,%20VI%20Sem,%20July%202023,%20IT.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/VI SEMESTER/JULY 2023/Economics and Finance for Engineers, VI Sem, July 2023, IT.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:38:06.170352+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/VI%20SEMESTER/JULY%202023/Introduction%20to%20Databases%20VI%20Sem,%20June%202023,%20I%20T.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/VI SEMESTER/JULY 2023/Introduction to Databases VI Sem, June 2023, I T.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:38:25.004770+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/VI%20SEMESTER/JULY%202023/Skill%20Development%20Course,%20VI%20sem,%20June%202023,%20I%20T.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/VI SEMESTER/JULY 2023/Skill Development Course, VI sem, June 2023, I T.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:38:43.861618+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/VI%20SEMESTER/JULY%202023/Web%20Application%20Development%20and%20Security,%20June%202023,%20VI%20Sem,%20I%20T.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/VI SEMESTER/JULY 2023/Web Application Development and Security, June 2023, VI Sem, I T.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:39:02.766860+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/VI%20SEMESTER/JULY%202023/Web%20Technologies,%20I%20T,%20June%202023,%20VI%20Sem.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/THIRD YEAR/I T/VI SEMESTER/JULY 2023/Web Technologies, I T, June 2023, VI Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VI|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:39:21.495253+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FIRST%20YEAR/ECE/I%20SEMESTER/February%202024/English%20Language%20and%20Communication,%20ECE%20%20%20%20B.E.%20I-Sem%20%20Jan%20&%20Feb.-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FIRST YEAR/ECE/I SEMESTER/February 2024/English Language and Communication, ECE    B.E. I-Sem  Jan & Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|I|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "I",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:39:41.123924+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FIRST%20YEAR/I%20T/I%20SEMESTER/February%202024/Basic%20Electrical%20Engineering%20%20B.E.%20I-Sem,%20IT,%20%20Jan%20%20&%20Feb%202024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FIRST YEAR/I T/I SEMESTER/February 2024/Basic Electrical Engineering  B.E. I-Sem, IT,  Jan  & Feb 2024.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT,I.T|I|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "I",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:40:00.853889+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FIRST%20YEAR/I%20T/I%20SEMESTER/February%202024/Basic%20Engineering%20Drawing%20%20B.E.%20I%20%20Sem,%20IT,%20%20Jan%20&%20Feb.-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FIRST YEAR/I T/I SEMESTER/February 2024/Basic Engineering Drawing  B.E. I  Sem, IT,  Jan & Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|I|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "I",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:40:20.202904+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FIRST%20YEAR/I%20T/I%20SEMESTER/February%202024/Python%20Programming%20for%20%20IT%20%20%20B.E.%20I-Sem%20Main%20Exams%20%20Jan.Feb.-2024.pdf": {
+      "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FIRST YEAR/I T/I SEMESTER/February 2024/Python Programming for  IT   B.E. I-Sem Main Exams  Jan.Feb.-2024.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|I|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "I",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:40:39.791338+00:00"
     }
   }
 }
