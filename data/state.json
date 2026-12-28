@@ -27331,6 +27331,172 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T07:43:41.293766+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/M.E.%20(E.E.E.%20%20PS%20&%20PE)%20II-Semester%20Main%20Exam,%20June%20July-2025.%20Power%20System%20Stability.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/M.E. (E.E.E.  PS & PE) II-Semester Main Exam, June July-2025. Power System Stability.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|EEE|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:43:57.510185+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/M.E.%20(E.E.E.%20%20PS%20&%20PE)%20II-Semester%20Main%20Exams,%20June%20July-2025.%20Programmable%20Logic%20Controllers%20and%20Applications%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/M.E. (E.E.E.  PS & PE) II-Semester Main Exams, June July-2025. Programmable Logic Controllers and Applications (PE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|EEE|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:44:12.395937+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/M.E.%20(Mech.%20Engg.%20%20AD&M)%20II-Semester%20Main%20Exams%20June%20July-2025%20Finite%20Element%20Method%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/M.E. (Mech. Engg.  AD&M) II-Semester Main Exams June July-2025 Finite Element Method (PE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|MECH|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:44:27.650403+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/M.E.%20(Mech.%20Engg.%20%20AD&M)%20II-Semester%20Main%20Exams,%20June%20July-2025%20Design%20for%20Manufacture%20and%20Assembly.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/M.E. (Mech. Engg.  AD&M) II-Semester Main Exams, June July-2025 Design for Manufacture and Assembly.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|AD&M|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T07:44:42.889316+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/M.E.%20(Mech.%20Engg.%20%20AD&M)%20II-Semester%20Main%20Exams,%20JuneJuly-2025%20Metallurgy%20of%20Casting%20and%20Welding%20(Advanced%20Design%20&%20Manufacturing).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/M.E. (Mech. Engg.  AD&M) II-Semester Main Exams, JuneJuly-2025 Metallurgy of Casting and Welding (Advanced Design & Manufacturing).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|AD&M|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T07:44:57.976806+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/M.E.M.Tech.%20II-Semester%20Main%20July-2025%20Audit%20Course-II%20Pedagogy%20Studies.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/M.E.M.Tech. II-Semester Main July-2025 Audit Course-II Pedagogy Studies.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|PEDAGOGY|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "PEDAGOGY"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:45:13.421454+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/M.E.M.Tech.%20II-Semester%20Main%20July-2025%20Fundamentals%20of%20Python%20Programming%20(OE).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/M.E.M.Tech. II-Semester Main July-2025 Fundamentals of Python Programming (OE).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|UNIDENTIFIED|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T07:45:28.611610+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/M.Tech.%20(C.S.E.)%20%5BI-Semester%20Main%20Examinations,%20June%20July-2025%20Advanced%20Algorithms.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/M.Tech. (C.S.E.) [I-Semester Main Examinations, June July-2025 Advanced Algorithms.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|CSE|I|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:45:43.475665+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/M.Tech.%20(C.S.E.)%20II-Semester%20Main,%20June%20July-2025%20Data%20Mining.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/M.Tech. (C.S.E.) II-Semester Main, June July-2025 Data Mining.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|CSE|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:45:58.194581+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/ML.E.%20(E.C.E.%20%20ES&VLSID)%20II-Semester%20Main%20Exams,%20June%20July-2025%20VLSI%20Physical%20Design.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/ML.E. (E.C.E.  ES&VLSID) II-Semester Main Exams, June July-2025 VLSI Physical Design.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:46:12.781144+00:00"
     }
   }
 }
