@@ -43396,6 +43396,192 @@
         "missing_year"
       ],
       "updated_at": "2026-12-28T12:01:27.461617+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2027%20Papers-23122025%20OK-Completed/B.E.%20(Civil%20Engg.)%20VIII-Semester%20Main%20&%20Backlog%20%20May-2025%20Pre-Stressed%20Concrete%20(PE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 27 Papers-23122025 OK-Completed/B.E. (Civil Engg.) VIII-Semester Main & Backlog  May-2025 Pre-Stressed Concrete (PE-IV).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:01:53.110537+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2027%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20VIII-Semester%20Main%20&%20Backlog%20,%20May-2025%20Block%20chain%20Technology%20and%20its%20Applications%20(PE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 27 Papers-23122025 OK-Completed/B.E. (E.C.E.) VIII-Semester Main & Backlog , May-2025 Block chain Technology and its Applications (PE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|VIII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VIII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T12:02:16.433901+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2027%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Language%20Models%20and%20Applications%20(PE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 27 Papers-23122025 OK-Completed/B.E. (E.C.E.) VIII-Semester Main & Backlog May-2025 Language Models and Applications (PE-IV).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:02:39.689845+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2027%20Papers-23122025%20OK-Completed/B.E.%20(E.E.E.)%20VII-Semester%20Supple,%20May-2025.%20Switchgear%20and%20Protection.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 27 Papers-23122025 OK-Completed/B.E. (E.E.E.) VII-Semester Supple, May-2025. Switchgear and Protection.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T12:03:02.466802+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2027%20Papers-23122025%20OK-Completed/B.E.%20(E.E.E.)%20VIII-Semester%20Main%20&%20Backlog%20%20May-2025%20Al%20Applications%20to%20Power%20Systems%20(PE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 27 Papers-23122025 OK-Completed/B.E. (E.E.E.) VIII-Semester Main & Backlog  May-2025 Al Applications to Power Systems (PE-IV).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:03:25.890644+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2027%20Papers-23122025%20OK-Completed/B.E.%20(E.E.E.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Al%20Applications%20to%20Power%20Systems%20(PE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 27 Papers-23122025 OK-Completed/B.E. (E.E.E.) VIII-Semester Main & Backlog May-2025 Al Applications to Power Systems (PE-IV).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:03:49.191498+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2027%20Papers-23122025%20OK-Completed/B.E.%20(I.T.)%20VII-Semester%20Supple%20May-2025.%20Distributed%20Systems%20and%20Cloud%20Computing.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 27 Papers-23122025 OK-Completed/B.E. (I.T.) VII-Semester Supple May-2025. Distributed Systems and Cloud Computing.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T12:04:12.307095+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2027%20Papers-23122025%20OK-Completed/B.E.%20(I.T.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Generative%20AI%20(PE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 27 Papers-23122025 OK-Completed/B.E. (I.T.) VIII-Semester Main & Backlog May-2025 Generative AI (PE-IV).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:04:35.479105+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2027%20Papers-23122025%20OK-Completed/B.E.%20(I.T.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Software%20Reuse%20Techniques%20(PE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 27 Papers-23122025 OK-Completed/B.E. (I.T.) VIII-Semester Main & Backlog May-2025 Software Reuse Techniques (PE-IV).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:04:58.739386+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2028%20Papers-23122025%20OK-Completed/B.E.%20(Civil%20Engg.)%20VIII-Semester%20Main%20&%20Backlog%20%20May-2025%20Ground%20Improvement%20Techniques%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 28 Papers-23122025 OK-Completed/B.E. (Civil Engg.) VIII-Semester Main & Backlog  May-2025 Ground Improvement Techniques (PE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:05:22.389698+00:00"
     }
   }
 }
