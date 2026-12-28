@@ -44336,6 +44336,212 @@
       "first_reasons": [
         "dept_not_in_path(CSE)"
       ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2030%20Papers-23122025%20OK-Completed/B.E.%20(Minor)%20VI-Semester%20Main%20May%202025%20Database%20Management%20Systems-Duplicate%202.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 30 Papers-23122025 OK-Completed/B.E. (Minor) VI-Semester Main May 2025 Database Management Systems-Duplicate 2.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T12:22:32.185657+00:00",
+      "first_raw": "BE|CSE|VI|2025",
+      "first_reasons": [
+        "dept_not_in_path(CSE)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2030%20Papers-23122025%20OK-Completed/B.E.%20(Minor)%20VI-Semester%20Main%20May%202025%20Database%20Management%20Systems.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 30 Papers-23122025 OK-Completed/B.E. (Minor) VI-Semester Main May 2025 Database Management Systems.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T12:23:16.911596+00:00",
+      "first_raw": "BE|CSE|VI|2025",
+      "first_reasons": [
+        "dept_not_in_path(CSE)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2030%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20May%202025%20Algebraic%20Structures%20(OE-II)-Duplicate%201.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 30 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog May 2025 Algebraic Structures (OE-II)-Duplicate 1.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T12:23:36.915099+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2030%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20May%202025%20Algebraic%20Structures%20(OE-II)-Duplicate%202.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 30 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog May 2025 Algebraic Structures (OE-II)-Duplicate 2.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T12:23:56.908182+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2030%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20May%202025%20Algebraic%20Structures%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 30 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog May 2025 Algebraic Structures (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T12:24:17.004706+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2030%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20May%202025%20Numerical%20Methods%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 30 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog May 2025 Numerical Methods (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T12:24:37.042353+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2030%20Papers-23122025%20OK-Completed/B.E.%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Introduction%20to%20Nano%20Technology%20(OE-IV)-Duplicate%201.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 30 Papers-23122025 OK-Completed/B.E. VI-Semester Main & Backlog May 2025 Introduction to Nano Technology (OE-IV)-Duplicate 1.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T12:24:57.136791+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2030%20Papers-23122025%20OK-Completed/B.E.%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Introduction%20to%20Nano%20Technology%20(OE-IV)-Duplicate%202.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 30 Papers-23122025 OK-Completed/B.E. VI-Semester Main & Backlog May 2025 Introduction to Nano Technology (OE-IV)-Duplicate 2.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|NANO|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "NANO"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:25:17.146424+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2030%20Papers-23122025%20OK-Completed/B.E.%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Introduction%20to%20Nano%20Technology%20(OE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 30 Papers-23122025 OK-Completed/B.E. VI-Semester Main & Backlog May 2025 Introduction to Nano Technology (OE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T12:25:37.007792+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2030%20Papers-23122025%20OK-Completed/B.E.%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Project%20Management%20(OE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 30 Papers-23122025 OK-Completed/B.E. VI-Semester Main & Backlog May 2025 Project Management (OE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|PROJECT MANAGEMENT|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T12:25:56.910424+00:00"
     }
   }
 }
