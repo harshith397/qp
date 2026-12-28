@@ -62479,6 +62479,218 @@
       "first_reasons": [
         "dept_not_in_path(ALL)"
       ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/M.E.%20(Mech.%20Engg.%20%20AD&M)%20II-Semester%20Main%20Exams,%20JuneJuly-2025%20Metallurgy%20of%20Casting%20and%20Welding%20(Advanced%20Design%20&%20Manufacturing).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/M.E. (Mech. Engg.  AD&M) II-Semester Main Exams, JuneJuly-2025 Metallurgy of Casting and Welding (Advanced Design & Manufacturing).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "ME|MECH|II|2026",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T21:33:10.090644+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2010%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply,%20July.-2025.%20Engineering%20Mathematics-I%20(Common%20for%20All).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 10 Papers-23122025 OK/B.E. I-Semester Supply, July.-2025. Engineering Mathematics-I (Common for All).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ALL|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T21:33:27.664143+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2011%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply,%20July.-2025,%20Calculus%20(R-21%20to%20R-22).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 11 Papers-23122025 OK/B.E. I-Semester Supply, July.-2025, Calculus (R-21 to R-22).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T21:34:08.736607+00:00",
+      "first_raw": "BE|ALL|I|2026",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2012%20Papers-23122025%20OK/B.E.%20(Civil%20Engg.)%20ITI-Semester%20Supply,%20June%20July-2025.,%20Programming%20for%20Civil%20Engineering.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 12 Papers-23122025 OK/B.E. (Civil Engg.) ITI-Semester Supply, June July-2025., Programming for Civil Engineering.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|UNIDENTIFIED|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_semester"
+      ],
+      "updated_at": "2026-12-28T21:34:27.083985+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2012%20Papers-23122025%20OK/M.E.%20(Mech.%20Engg.%20%20AD&M)%20II-Semester%20Main%20Exams,%20JuneJuly-2025%20Metallurgy%20of%20Casting%20and%20Welding%20(Advanced%20Design%20&%20Manufacturing).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 12 Papers-23122025 OK/M.E. (Mech. Engg.  AD&M) II-Semester Main Exams, JuneJuly-2025 Metallurgy of Casting and Welding (Advanced Design & Manufacturing).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "ME|MECH|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T21:34:45.647112+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2013%20Papers-23122025%20OK/B.E.%20III-Semester%20Supply%20Exams,%20June%20July-2025.%20Skill%20Development%20Course-I%20Communication%20Skills%20in%20English-I.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 13 Papers-23122025 OK/B.E. III-Semester Supply Exams, June July-2025. Skill Development Course-I Communication Skills in English-I.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T21:35:26.639463+00:00",
+      "first_raw": "BE|ALL|III|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2015%20Papers-23122025%20OK/ML.E.%20(E.C.E.%20%20ES&VLSID)%20II-Semester%20Main%20Exams,%20June%20July-2025%20VLSI%20Physical%20Design.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 15 Papers-23122025 OK/ML.E. (E.C.E.  ES&VLSID) II-Semester Main Exams, June July-2025 VLSI Physical Design.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|II|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T21:35:44.874290+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2016%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply%20Exams,%20July.-2025.%20Applied%20Chemistry%20(R-19%20to%20R-23).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 16 Papers-23122025 OK/B.E. I-Semester Supply Exams, July.-2025. Applied Chemistry (R-19 to R-23).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T21:36:26.229784+00:00",
+      "first_raw": "BE|ALL|I|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2019%20Papers-23122025%20OK/B.E.%20(LT.)%20VI-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Neural%20Networks%20and%20Deep%20Learning.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 19 Papers-23122025 OK/B.E. (LT.) VI-Semester Main & Backlog Exams, May June-2025 Neural Networks and Deep Learning.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T21:37:07.851913+00:00",
+      "first_raw": "BE|AIML|VI|2025",
+      "first_reasons": [
+        "dept_not_in_path(AIML)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2020%20Papers-23122025%20OK/B.E.%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025Design%20and%20Analysis%20of%20Algorithms.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 20 Papers-23122025 OK/B.E. IV-Semester Main & Backlog Exams, May June-2025Design and Analysis of Algorithms.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T21:37:49.095852+00:00",
+      "first_raw": "BE|CSE|IV|2026",
+      "first_reasons": [
+        "dept_not_in_path(CSE)"
+      ]
     }
   }
 }
