@@ -63401,6 +63401,246 @@
         "missing_departments"
       ],
       "updated_at": "2026-12-28T21:57:31.659403+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2042%20Papers-23122025%20OK-Completed/B.E.%20IT-Semester%20Backlog%20July-2025%20Differential%20Equations%20and%20Vector%20Calculus.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 42 Papers-23122025 OK-Completed/B.E. IT-Semester Backlog July-2025 Differential Equations and Vector Calculus.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|IT|UNIDENTIFIED|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_semester"
+      ],
+      "updated_at": "2026-12-28T21:58:13.278043+00:00",
+      "first_raw": "BE|IT|II|2026",
+      "first_reasons": [
+        "semester_not_in_path(II)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2042%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20June-2025%20Skill%20Development%20Course-III%20-%20Aptitude-II.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 42 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog June-2025 Skill Development Course-III - Aptitude-II.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T21:58:54.380179+00:00",
+      "first_raw": "BE|ALL|IV|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2042%20Papers-23122025%20OK-Completed/B.E.%20V-Semester%20Supple%20July-2025.%20Skill%20Development%20Course-V%20Communication%20Skills-II.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 42 Papers-23122025 OK-Completed/B.E. V-Semester Supple July-2025. Skill Development Course-V Communication Skills-II.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T21:59:35.208372+00:00",
+      "first_raw": "BE|ALL|V|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2043%20Papers-23122025%20OK-Completed/B.E.%20II-Semester%20Main%20&%20Backlog%20July-2025%20English%20Language%20and%20Communication-Duplicate.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 43 Papers-23122025 OK-Completed/B.E. II-Semester Main & Backlog July-2025 English Language and Communication-Duplicate.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T22:00:16.014056+00:00",
+      "first_raw": "BE|ALL|II|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2043%20Papers-23122025%20OK-Completed/B.E.%20II-Semester%20Main%20&%20Backlog%20July-2025%20English%20Language%20and%20Communication.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 43 Papers-23122025 OK-Completed/B.E. II-Semester Main & Backlog July-2025 English Language and Communication.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T22:00:56.480548+00:00",
+      "first_raw": "BE|ALL|II|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2043%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20June-2025%20Skill%20Development%20Course-III%20%E2%80%94%20Aptitude-Duplicate-1.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 43 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog June-2025 Skill Development Course-III — Aptitude-Duplicate-1.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T22:01:37.679294+00:00",
+      "first_raw": "BE|ALL|IV|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2043%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20June-2025%20Skill%20Development%20Course-III%20%E2%80%94%20Aptitude-Duplicate-2.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 43 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog June-2025 Skill Development Course-III — Aptitude-Duplicate-2.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T22:02:18.820631+00:00",
+      "first_raw": "BE|ALL|IV|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2043%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20June-2025%20Skill%20Development%20Course-III%20%E2%80%94%20Aptitude-Duplicate-3.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 43 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog June-2025 Skill Development Course-III — Aptitude-Duplicate-3.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T22:03:00.025280+00:00",
+      "first_raw": "BE|ALL|IV|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2043%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20June-2025%20Skill%20Development%20Course-III%20%E2%80%94%20Aptitude-Duplicate-4.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 43 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog June-2025 Skill Development Course-III — Aptitude-Duplicate-4.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T22:03:41.141117+00:00",
+      "first_raw": "BE|ALL|IV|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2043%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20June-2025%20Skill%20Development%20Course-III%20%E2%80%94%20Aptitude.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 43 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog June-2025 Skill Development Course-III — Aptitude.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T22:04:22.046239+00:00",
+      "first_raw": "BE|ALL|IV|2025",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
     }
   }
 }
