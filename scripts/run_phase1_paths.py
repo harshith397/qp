@@ -52,7 +52,7 @@ Note: Even under a "Bachelor of Engineering" folder, individual paths/filenames 
 
 Valid BE departments and codes (always output these exact uppercase codes):
 - CIVIL: Civil Engineering
-- CSE: Computer Science and Engg.
+- CSE: Computer Science and Engg. (also written CS)
 - AIML: CSE - AI & ML (also written CSM, CSE-AIML, AI&ML)
 - ECE: Electronics and Communications Engineering
 - EEE: Electrical and Electronics Engg.
@@ -138,6 +138,7 @@ def parse_phase1_output(raw_text: str) -> tuple[dict[str, Any] | None, str | Non
         norm_d = re.sub(r"\bI\s*\.?\s*T\s*\.?\b", "IT", norm_d, flags=re.IGNORECASE)
         norm_d = re.sub(r"\bCSM\b", "AIML", norm_d, flags=re.IGNORECASE)
         norm_d = re.sub(r"\bCSE\s*[-–/]\s*AI\s*(?:&|AND)?\s*ML\b", "AIML", norm_d, flags=re.IGNORECASE)
+        norm_d = re.sub(r"\bCS\b", "CSE", norm_d, flags=re.IGNORECASE)
         norm_d = re.sub(r"\.", "", norm_d)
         norm_d = re.sub(r"\bMECH(?:ANICAL)?\s*ENGG?\b", "MECH", norm_d, flags=re.IGNORECASE)
         # Drop stray single-letter fragments (e.g. from "IT,I")
@@ -163,7 +164,7 @@ def parse_phase1_output(raw_text: str) -> tuple[dict[str, Any] | None, str | Non
 _ROMAN_TO_INT = {"I": "1", "II": "2", "III": "3", "IV": "4", "V": "5", "VI": "6", "VII": "7", "VIII": "8"}
 
 _DEPT_EXPANSIONS: dict[str, list[str]] = {
-    "CSE": [r"computer\s+science"],
+    "CSE": [r"computer\s+science", r"(?<![A-Za-z])cs(?![A-Za-z])"],
     "AIML": [r"\bcsm\b", r"ai\s*(?:&|and|\-|/)?\s*ml", r"artificial\s+intelligence\s+(?:&|and)\s+machine\s+learning", r"cs\s*\(\s*aiml\s*\)"],
     "ECE": [r"electronics?\s*(?:&|and)?\s*comm"],
     "EEE": [r"electrical\s*(?:&|and)?\s*electronics?"],

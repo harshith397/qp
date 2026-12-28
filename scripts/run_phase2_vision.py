@@ -64,7 +64,7 @@ Output format — EXACTLY one line and nothing else:
 
 Field rules (use UNIDENTIFIED for ANY missing/unreadable field; never guess):
 - PROGRAMME: "BE" (B.E./B.Tech.) or "ME" (M.E./M.Tech.). Merge M.Tech. into "ME".
-- DEPT: use exact uppercase BE codes CIVIL, CSE, AIML (also CSM/CSE-AIML/AI&ML), ECE, EEE, IT (also I T / I.T.), MECH (also Mech. Engg.). Comma-separated for multiple. Use ALL for Open Electives (OE, OE-I..IV) or all branches.
+- DEPT: use exact uppercase BE codes CIVIL, CSE (also CS), AIML (also CSM/CSE-AIML/AI&ML), ECE, EEE, IT (also I T / I.T.), MECH (also Mech. Engg.). Comma-separated for multiple. Use ALL for Open Electives (OE, OE-I..IV) or all branches.
 - SEMESTER: Roman numeral I, II, III, IV, V, VI, VII, or VIII (convert 1-8; ignore codes after SEM).
 - YEAR: 4-digit exam calendar year (e.g. 2023, 2024, 2025). If TWO exam years appear (e.g. Dec-2024 Jan-2025), pick the LATER year (2025). Do NOT confuse with year of study.
 - SUBJECT: exact subject title from the header (no pipes "|")."""
@@ -203,6 +203,7 @@ def parse_page_output(raw_text: str) -> dict[str, Any]:
     else:
         norm_d = re.sub(r"\bI\s*\.?\s*T\s*\.?\b", "IT", raw_depts, flags=re.IGNORECASE)
         norm_d = re.sub(r"\bCSM\b", "AIML", norm_d, flags=re.IGNORECASE)
+        norm_d = re.sub(r"\bCS\b", "CSE", norm_d, flags=re.IGNORECASE)
         norm_d = re.sub(r"\.", "", norm_d)
         norm_d = re.sub(r"\bMECH(?:ANICAL)?\s*ENGG?\b", "MECH", norm_d, flags=re.IGNORECASE)
         cleaned_parts = [pt.strip() for pt in re.split(r"[,;/]+", norm_d) if pt.strip() and pt.strip().upper() not in {"I", "T"}]
