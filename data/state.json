@@ -57203,6 +57203,204 @@
         "missing_departments"
       ],
       "updated_at": "2026-12-28T16:25:57.369345+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2041%20Papers-23122025%20OK-Completed/B.E.%20V-Semester%20Supple%20July-2025.Design%20Thinking%20(OE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 41 Papers-23122025 OK-Completed/B.E. V-Semester Supple July-2025.Design Thinking (OE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T16:26:15.465617+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2042%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20II-Semester%20Main%20&%20Backlog%20July-2025%20Problem%20Solving%20through%20Object%20Oriented%20Programming.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 42 Papers-23122025 OK-Completed/B.E. (E.C.E.) II-Semester Main & Backlog July-2025 Problem Solving through Object Oriented Programming.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T16:26:31.968081+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2042%20Papers-23122025%20OK-Completed/B.E.%20(E.E.E.)%20II-Semester%20Main%20&%20Backlog%20July-2025%20Electric%20Network%20Analysis.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 42 Papers-23122025 OK-Completed/B.E. (E.E.E.) II-Semester Main & Backlog July-2025 Electric Network Analysis.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T16:26:48.143340+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2042%20Papers-23122025%20OK-Completed/B.E.%20(IT.)%20II-Semester%20Main%20&%20Backlog%20July-2025%20Basic%20Electronics.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 42 Papers-23122025 OK-Completed/B.E. (IT.) II-Semester Main & Backlog July-2025 Basic Electronics.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T16:27:04.198932+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2042%20Papers-23122025%20OK-Completed/B.E.%20II-Semester%20Main%20&%20Backlog%20July-2025%20Advanced%20Calculus.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 42 Papers-23122025 OK-Completed/B.E. II-Semester Main & Backlog July-2025 Advanced Calculus.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T16:27:20.834391+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2042%20Papers-23122025%20OK-Completed/B.E.%20IT-Semester%20Backlog%20July-2025%20Differential%20Equations%20and%20Vector%20Calculus.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 42 Papers-23122025 OK-Completed/B.E. IT-Semester Backlog July-2025 Differential Equations and Vector Calculus.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|UNIDENTIFIED|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_semester"
+      ],
+      "updated_at": "2026-12-28T16:27:37.157206+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2042%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20June-2025%20Skill%20Development%20Course-III%20-%20Aptitude-II.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 42 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog June-2025 Skill Development Course-III - Aptitude-II.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T16:27:53.718717+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2042%20Papers-23122025%20OK-Completed/B.E.%20V-Semester%20Supple%20July-2025.%20Modeling%20and%20Simulation%20of%20Basic%20Photovoltaic%20Systems%20(OE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 42 Papers-23122025 OK-Completed/B.E. V-Semester Supple July-2025. Modeling and Simulation of Basic Photovoltaic Systems (OE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T16:28:10.577840+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2042%20Papers-23122025%20OK-Completed/B.E.%20V-Semester%20Supple%20July-2025.%20Signal%20Engineering%20(OE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 42 Papers-23122025 OK-Completed/B.E. V-Semester Supple July-2025. Signal Engineering (OE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|SIGNAL ENGINEERING|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T16:28:49.401525+00:00",
+      "first_raw": "BE|ELECTRICAL|V|2025",
+      "first_reasons": [
+        "dept_not_in_path(ELECTRICAL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2042%20Papers-23122025%20OK-Completed/B.E.%20V-Semester%20Supple%20July-2025.%20Skill%20Development%20Course-V%20Communication%20Skills-II.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 42 Papers-23122025 OK-Completed/B.E. V-Semester Supple July-2025. Skill Development Course-V Communication Skills-II.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T16:29:05.769211+00:00"
     }
   }
 }
