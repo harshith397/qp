@@ -33488,6 +33488,172 @@
         "missing_year"
       ],
       "updated_at": "2026-12-28T09:24:03.387657+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(C.S.F.-AIML)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Cyber%20Security%20(PE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (C.S.F.-AIML) VIII-Semester Main & Backlog May-2025 Cyber Security (PE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|AIML|VIII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VIII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:24:20.250276+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Civil%20Engg.)%20II-Semester%20Main%20&%20Backlog%20July-2025%20Building%20Materials%20and%20Construction.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Civil Engg.) II-Semester Main & Backlog July-2025 Building Materials and Construction.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:24:35.325691+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Civil%20Engg.)%20ITI-Semester%20Supply,%20June%20July-2025.,%20Programming%20for%20Civil%20Engineering.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Civil Engg.) ITI-Semester Supply, June July-2025., Programming for Civil Engineering.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL|UNIDENTIFIED|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_semester"
+      ],
+      "updated_at": "2026-12-28T09:24:50.949050+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Civil%20Engg.)%20IV-Semester%20Adv%20Supply%20Examinations,%20July-2025%20Strength%20of%20Materials-II.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Civil Engg.) IV-Semester Adv Supply Examinations, July-2025 Strength of Materials-II.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:25:05.889646+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Civil%20Engg.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20Concrete%20Technology%20July-2025.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Civil Engg.) IV-Semester Advanced Supplementary Examinations, Concrete Technology July-2025.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:25:21.043989+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Civil%20Engg.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2025%20Fluid%20Mechanics.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Civil Engg.) IV-Semester Advanced Supplementary Examinations, July-2025 Fluid Mechanics.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:25:35.952125+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Civil%20Engg.)%20IV-Semester%20Main%20&%20Backlog%20Exams,%20MayJune-2025%20Concrete%20Technology.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Civil Engg.) IV-Semester Main & Backlog Exams, MayJune-2025 Concrete Technology.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:25:51.038458+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Civil%20Engg.)%20IV-Semester%20Main%20&%20Backlog%20Exams,%20MayJune-2025%20Principles%20of%20Data%20Structures%20for%20Civil%20Engg.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Civil Engg.) IV-Semester Main & Backlog Exams, MayJune-2025 Principles of Data Structures for Civil Engg.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:26:06.946090+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Civil%20Engg.)%20IV-Semester%20Main%20&%20Backlog%20Exams,%20MayJune-2025%20Strength%20of%20Materials-II.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Civil Engg.) IV-Semester Main & Backlog Exams, MayJune-2025 Strength of Materials-II.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:26:22.918519+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Civil%20Engg.)%20IV-Semester%20Main%20&%20Backlog%20June-2025%20Principles%20of%20Data%20Structures%20for%20Civil%20Engineering.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Civil Engg.) IV-Semester Main & Backlog June-2025 Principles of Data Structures for Civil Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:26:37.966598+00:00"
     }
   }
 }
