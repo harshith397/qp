@@ -56927,6 +56927,210 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T19:20:04.943955+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem%20June-2024%20%20Basic%20Electrical%20EngineeringI%20(CSE%20&%20AIML,%20Civil,%20ECE%20&%20Mech).pdf": {
+      "path": "Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem June-2024  Basic Electrical EngineeringI (CSE & AIML, Civil, ECE & Mech).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML,CIVIL,ECE,MECH|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "CIVIL",
+          "ECE",
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:20:27.037249+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem,%20June%202024%20Basic%20Engineering%20Mechanics%20(IT,%20CSE).pdf": {
+      "path": "Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem, June 2024 Basic Engineering Mechanics (IT, CSE).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT,CSE|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT",
+          "CSE"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:20:45.871624+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem,%20June-2024%20English%20Language%20and%20Communication%20(Civil,%20CSE,%20AIML,%20EEE%20&%20Mech).pdf": {
+      "path": "Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem, June-2024 English Language and Communication (Civil, CSE, AIML, EEE & Mech).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL,CSE,AIML,EEE,MECH|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "CSE",
+          "AIML",
+          "EEE",
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:21:06.536919+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem,%20June-2024%20Environmental%20Science%20(CSE,%20AIML%20&%20IT,%20EEE%20&%20Mech).pdf": {
+      "path": "Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem, June-2024 Environmental Science (CSE, AIML & IT, EEE & Mech).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL,I T,AIML,CSE,EEE,MECH|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T19:21:53.646526+00:00",
+      "first_raw": "BE|ALL,I T,AIML,CSE,EEE,MECH|II|2024",
+      "first_reasons": [
+        "dept_not_in_path(ALL)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Sem,%20June-2024%20Introduction%20to%20Entrepreneurship%20(%20Civil,%20ECE%20&%20Mech).pdf": {
+      "path": "Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Sem, June-2024 Introduction to Entrepreneurship ( Civil, ECE & Mech).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL,ECE,MECH|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "ECE",
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:22:13.451477+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FIRST%20YEAR/II%20SEMESTER/JUNE%202024/BE%20II-Semester%20June-2024%20%20Basic%20Engineering%20Mechanics%20(IT,%20CSE).pdf": {
+      "path": "Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FIRST YEAR/II SEMESTER/JUNE 2024/BE II-Semester June-2024  Basic Engineering Mechanics (IT, CSE).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT,CSE|II|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT",
+          "CSE"
+        ],
+        "semester": "II",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:22:32.332190+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/AIML/V%20SEMESTER/JULY%202024/BE%20V-Sem%20Supply%20June%20July%202024-Automata,%20Languages%20and%20Computation%20(CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/AIML/V SEMESTER/JULY 2024/BE V-Sem Supply June July 2024-Automata, Languages and Computation (CSE & AIML).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|AIML,V|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T19:22:51.693259+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/AIML/V%20SEMESTER/JULY%202024/BE%20V-Sem%20Supply%20June%20July%202024-Full%20Stack%20Web%20Development%20(CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/AIML/V SEMESTER/JULY 2024/BE V-Sem Supply June July 2024-Full Stack Web Development (CSE & AIML).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|AIML,V|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T19:23:10.831192+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/CSE/V%20SEMESTER/JULY%202024/BE%20V-Sem%20Supply%20June%20July%202024-Computer%20Networks%20(Common%20to%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/CSE/V SEMESTER/JULY 2024/BE V-Sem Supply June July 2024-Computer Networks (Common to CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:23:30.264469+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/THIRD%20YEAR/CSE/V%20SEMESTER/JULY%202024/BE-V-Sem%20Supply%20June%20July%202024-Artificial%20Intelligence%20(CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/THIRD YEAR/CSE/V SEMESTER/JULY 2024/BE-V-Sem Supply June July 2024-Artificial Intelligence (CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|V|2024",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "V",
+        "year": 2024
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T19:23:49.642311+00:00"
     }
   }
 }
