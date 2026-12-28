@@ -284,7 +284,14 @@ def verify_against_path(path: str, parsed: dict[str, Any]) -> list[str]:
     return reasons
 
 
-def call_ollama_path(ollama_url: str, model: str, path: str, keep_alive: str, num_ctx: int) -> dict[str, Any]:
+def call_ollama_path(
+    ollama_url: str,
+    model: str,
+    user_content: str,
+    keep_alive: str,
+    num_ctx: int,
+    temperature: float = 0.0,
+) -> dict[str, Any]:
     payload = {
         "model": model,
         "stream": False,
@@ -292,10 +299,10 @@ def call_ollama_path(ollama_url: str, model: str, path: str, keep_alive: str, nu
         "keep_alive": keep_alive,
         "messages": [
             {"role": "system", "content": SYSTEM_PROMPT_PHASE1},
-            {"role": "user", "content": path},
+            {"role": "user", "content": user_content},
         ],
         "options": {
-            "temperature": 0,
+            "temperature": temperature,
             "num_ctx": num_ctx,
             "num_predict": 32,
         },
@@ -309,6 +316,50 @@ def call_ollama_path(ollama_url: str, model: str, path: str, keep_alive: str, nu
         "prompt_tokens": int(resp.get("prompt_eval_count") or 0),
         "eval_tokens": int(resp.get("eval_count") or 0),
     }
+
+
+def _describe_reason(reason: str) -> str:
+    if reason.startswith("dept_not_in_path("):
+        return f"{reason} — extracted department was NOT found in the path (check exact branch folder/code, e.g. 'I T' means IT, not CSE/ALL)"
+    if reason.startswith("semester_not_in_path("):
+        return f"{reason} — extracted semester was NOT paired with Sem/Semester in the path"
+    if reason.startswith("sem_year_mismatch("):
+        return f"{reason} — semester conflicts with the Year of Study folder"
+    if reason == "programme_ME_not_in_path":
+        return f"{reason} — output said ME, but no M.E./M.Tech. indicator exists in the path"
+    if reason == "programme_BE_not_in_path":
+        return f"{reason} — output said BE, but no B.E./B.Tech./Bachelor of Engineering indicator exists in the path"
+    if reason == "be_cue_in_filename_but_classified_ME":
+        return f"{reason} — filename explicitly says B.E./BE with no M.E./M.Tech. cue"
+    if reason == "pg_cue_in_filename_but_classified_BE":
+        return f"{reason} — filename explicitly says M.E./M.Tech."
+    if reason.startswith("year_not_in_path("):
+        return f"{reason} — extracted 4-digit year does NOT appear anywhere in the path"
+    return reason
+
+
+def build_retry_prompt(path: str, previous_raw: str, reasons: list[str]) -> str:
+    bullet_lines = "\n".join(f"- {_describe_reason(r)}" for r in reasons)
+    return (
+        f"Your previous answer {previous_raw.strip()!r} failed verification:\n"
+        f"{bullet_lines}\n"
+        "Re-read the file path carefully and correct ONLY the mistakes.\n"
+        "Keep UNIDENTIFIED for any field that is truly missing from the path — do NOT guess or invent values.\n"
+        "Output format: EXACTLY one line: PROGRAMME|DEPT1,DEPT2|SEMESTER|YEAR\n\n"
+        f"Path: {path}"
+    )
+
+
+def should_retry_phase1(reasons: list[str]) -> bool:
+    if not reasons:
+        return False
+    # Never waste a retry on bundled multi-paper PDFs (must always go to vision)
+    if "library_bundle_pdf" in reasons:
+        return False
+    # Skip retry if the model only reported genuinely missing fields (all reasons are missing_*)
+    if all(r.startswith("missing_") for r in reasons):
+        return False
+    return True
 
 
 def load_state(path: Path) -> dict[str, Any]:
@@ -423,6 +474,8 @@ def main() -> None:
 
         call = call_ollama_path(args.ollama_url, args.model, rel_path, args.keep_alive, args.num_ctx)
         parsed, parse_err = parse_phase1_output(call["content"])
+        wall_ms = call["wall_ms"]
+        final_raw = call["content"]
 
         if parse_err is not None or parsed is None:
             status = "needs_vision"
@@ -433,15 +486,51 @@ def main() -> None:
             status = "needs_vision" if reasons else "done"
             parsed_out = parsed
 
-        items[url] = {
+        retried = False
+        first_raw = None
+        first_reasons: list[str] = []
+
+        # Single error-feedback retry before escalating to expensive Phase 2 vision
+        if status == "needs_vision" and should_retry_phase1(reasons):
+            retried = True
+            first_raw = final_raw
+            first_reasons = list(reasons)
+            retry_prompt = build_retry_prompt(rel_path, first_raw, first_reasons)
+            retry_call = call_ollama_path(
+                args.ollama_url,
+                args.model,
+                retry_prompt,
+                args.keep_alive,
+                args.num_ctx,
+                temperature=0.0,
+            )
+            wall_ms += retry_call["wall_ms"]
+            final_raw = retry_call["content"]
+            r_parsed, r_err = parse_phase1_output(final_raw)
+            if r_err is not None or r_parsed is None:
+                status = "needs_vision"
+                reasons = [f"parse_error({r_err})"]
+                parsed_out = None
+            else:
+                reasons = verify_against_path(rel_path, r_parsed)
+                status = "needs_vision" if reasons else "done"
+                parsed_out = r_parsed
+
+        record: dict[str, Any] = {
             "path": rel_path,
             "status": status,
             "source": "path",
-            "raw": call["content"],
+            "attempts": 2 if retried else 1,
+            "retried": retried,
+            "raw": final_raw,
             "path_result": parsed_out,
             "reasons": reasons,
             "updated_at": datetime.now(timezone.utc).isoformat(),
         }
+        if retried:
+            record["first_raw"] = first_raw
+            record["first_reasons"] = first_reasons
+        items[url] = record
         save_state_atomic(state_path, state)
 
         processed += 1
@@ -453,9 +542,10 @@ def main() -> None:
         else:
             vision_count += 1
 
+        retry_tag = " [retried]" if retried else ""
         print(
-            f"[{processed}/{len(pending)}] {status:12s} | {call['wall_ms']:6.0f} ms | "
-            f"{call['content']!r} | {rel_path[:75]}"
+            f"[{processed}/{len(pending)}] {status:12s}{retry_tag} | {wall_ms:6.0f} ms | "
+            f"{final_raw!r} | {rel_path[:75]}"
             + (f"  reasons={reasons}" if reasons else "")
         )
 
