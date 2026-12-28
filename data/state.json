@@ -34839,6 +34839,177 @@
         "missing_year"
       ],
       "updated_at": "2026-12-28T09:44:29.234335+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.EHonours)%20VI-Semester%20Main%20May-2025%20Advanced%20System%20Design.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.EHonours) VI-Semester Main May-2025 Advanced System Design.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year",
+        "dept_not_in_path(ECE)"
+      ],
+      "updated_at": "2026-12-28T09:44:45.140353+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.L.)%20VI-Semester%20Advanced%20Supply,%20July-2025%20Computer%20Organization%20and%20Architecture.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.L.) VI-Semester Advanced Supply, July-2025 Computer Organization and Architecture.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|EC|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EC"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:44:59.611470+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E)%20III-%20Semester%20Supple%20July-2025.%20Electromagnetic%20Field%20Theory.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E) III- Semester Supple July-2025. Electromagnetic Field Theory.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|EEE|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:45:14.017315+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E)%20III-Semester%20Supple%20July-2025.%20Electrical%20Network%20Analysis.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E) III-Semester Supple July-2025. Electrical Network Analysis.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|EEE|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:45:28.520795+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20I-Semester%20Supply,%20July.-2025.Circuit%20Theory.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) I-Semester Supply, July.-2025.Circuit Theory.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:45:43.251128+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20II-Semester%20Backlog%20Exams,%20JuneJuly-2025%20Power%20Systems-I.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) II-Semester Backlog Exams, JuneJuly-2025 Power Systems-I.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:45:57.892160+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20II-Semester%20Main%20&%20Backlog%20July-2025%20Electric%20Network%20Analysis.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) II-Semester Main & Backlog July-2025 Electric Network Analysis.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:46:12.501352+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20III-Semester%20Supply,%20June%20July-2025.Electronics%20Engineering-I.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) III-Semester Supply, June July-2025.Electronics Engineering-I.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|EEE|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:46:26.835081+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20IT%20I-Semester%20Supply,%20JuneJuly-2025.%20Electronics%20Engineering-I.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) IT I-Semester Supply, JuneJuly-2025. Electronics Engineering-I.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:46:41.707401+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.E.E.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20Analog%20Electronic%20Circuits%20July-2025.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.E.E.) IV-Semester Advanced Supplementary Examinations, Analog Electronic Circuits July-2025.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|EEE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:46:56.827092+00:00"
     }
   }
 }
