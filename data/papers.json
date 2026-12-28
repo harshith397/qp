@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-28T23:05:59.365175+00:00",
+  "generated_at": "2026-12-28T23:23:38.664937+00:00",
   "stats": {
-    "total_urls": 3536,
-    "done_path": 3145,
+    "total_urls": 3564,
+    "done_path": 3152,
     "done_vision": 0,
     "duplicate_skipped": 0,
-    "needs_vision": 391,
+    "needs_vision": 412,
     "vision_in_progress": 0,
     "failed": 0,
-    "published_entries": 3145,
+    "published_entries": 3152,
     "unidentified_entries": 0
   },
   "tree": {
@@ -61,6 +61,13 @@
             "title": "B.E. IV-Semester (Bridge Course) Backlog Examinations, June-2026 – Matrix Theory and Vector Calculus (Common for Civil & Mech.).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester (Bridge Course) Backlog Examinations, June-2026 – Matrix Theory and Vector Calculus (Common for Civil & Mech.).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20(Bridge%20Course)%20Backlog%20Examinations,%20June-2026%20%E2%80%93%20Matrix%20Theory%20and%20Vector%20Calculus%20(Common%20for%20Civil%20&%20Mech.).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. IV-Semester (Bridge Course) Main Examinations, June-2026 – English Language and Communication (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester (Bridge Course) Main Examinations, June-2026 – English Language and Communication (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20(Bridge%20Course)%20Main%20Examinations,%20June-2026%20%E2%80%93%20English%20Language%20and%20Communication%20(Common%20for%20All).pdf",
             "year": 2026,
             "source": "path"
           },
@@ -2286,6 +2293,13 @@
             "source": "path"
           },
           {
+            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Calculus (R-21 & R-22) (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Calculus (R-21 & R-22) (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Calculus%20(R-21%20&%20R-22)%20(Common%20for%20All).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
             "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Matrices and Calculus (Common for Civil, EEE, ECE & Mech.).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Matrices and Calculus (Common for Civil, EEE, ECE & Mech.).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Matrices%20and%20Calculus%20(Common%20for%20Civil,%20EEE,%20ECE%20&%20Mech.).pdf",
@@ -2641,6 +2655,13 @@
             "title": "B.E. II-Semester Main & Backlog Examinations, JuneJuly-2026 – Engineering Drawing-II (Common for Civil & Mech.).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. II-Semester Main & Backlog Examinations, JuneJuly-2026 – Engineering Drawing-II (Common for Civil & Mech.).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20II-Semester%20Main%20&%20Backlog%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Engineering%20Drawing-II%20(Common%20for%20Civil%20&%20Mech.).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. II-Semester Main & Backlog Examinations, JuneJuly-2026 – English Language and Communication (Common for Civil, CSE, AIML & Mech.).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. II-Semester Main & Backlog Examinations, JuneJuly-2026 – English Language and Communication (Common for Civil, CSE, AIML & Mech.).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20II-Semester%20Main%20&%20Backlog%20Examinations,%20JuneJuly-2026%20%E2%80%93%20English%20Language%20and%20Communication%20(Common%20for%20Civil,%20CSE,%20AIML%20&%20Mech.).pdf",
             "year": 2026,
             "source": "path"
           },
@@ -4184,6 +4205,20 @@
             "source": "path"
           },
           {
+            "title": "B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Programming for Engineers (R-21 to R-24) (NO Mech.; O Civil Engg. (R-21 Batch)).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Programming for Engineers (R-21 to R-24) (NO Mech.; O Civil Engg. (R-21 Batch)).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Programming%20for%20Engineers%20(R-21%20to%20R-24)%20(NO%20Mech.%3B%20O%20Civil%20Engg.%20(R-21%20Batch)).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course I - Communication Skills in English-I (Common for All Branches).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course I - Communication Skills in English-I (Common for All Branches).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Skill%20Development%20Course%20I%20-%20Communication%20Skills%20in%20English-I%20(Common%20for%20All%20Branches).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
             "title": "B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-II - Aptitude-I (Common for Civil, EEE, ECE & Mech.).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-II - Aptitude-I (Common for Civil, EEE, ECE & Mech.).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Skill%20Development%20Course-II%20-%20Aptitude-I%20(Common%20for%20Civil,%20EEE,%20ECE%20&%20Mech.).pdf",
@@ -4448,6 +4483,13 @@
             "title": "B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Modeling and Simulation of Basic Photovoltaic Systems (OE-III).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Modeling and Simulation of Basic Photovoltaic Systems (OE-III).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Modeling%20and%20Simulation%20of%20Basic%20Photovoltaic%20Systems%20(OE-III).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-V Communication Skills in English-II (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-V Communication Skills in English-II (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Skill%20Development%20Course-V%20Communication%20Skills%20in%20English-II%20(Common%20for%20All).pdf",
             "year": 2026,
             "source": "path"
           },
@@ -6022,6 +6064,13 @@
             "source": "path"
           },
           {
+            "title": "B.E. VI-Semester Advanced Supplementary Examinations, July-2026 – Skill Development Course-VIII Verbal Ability (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. VI-Semester Advanced Supplementary Examinations, July-2026 – Skill Development Course-VIII Verbal Ability (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20VI-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Skill%20Development%20Course-VIII%20Verbal%20Ability%20(Common%20for%20All).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
             "title": "B.E. VI-Semester Main & Backlog, MayJune-2025 Skill Development Course-VII — Verbal Ability (Common for all).pdf",
             "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. VI-Semester Main & Backlog, MayJune-2025 Skill Development Course-VII — Verbal Ability (Common for all).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20VI-Semester%20Main%20&%20Backlog,%20MayJune-2025%20Skill%20Development%20Course-VII%20%E2%80%94%20Verbal%20Ability%20(Common%20for%20all).pdf",
@@ -7362,6 +7411,13 @@
       },
       "CSE": {
         "IV": [
+          {
+            "title": "B.E. IV-Semester (Bridge Course) Main Examinations, June-2026 – English Language and Communication (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester (Bridge Course) Main Examinations, June-2026 – English Language and Communication (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20(Bridge%20Course)%20Main%20Examinations,%20June-2026%20%E2%80%93%20English%20Language%20and%20Communication%20(Common%20for%20All).pdf",
+            "year": 2026,
+            "source": "path"
+          },
           {
             "title": "B.E. IV-Semester Advanced Supplementary Examinations, July-2026 – Algebraic Structures (OE-II).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Advanced Supplementary Examinations, July-2026 – Algebraic Structures (OE-II).pdf",
@@ -9640,6 +9696,13 @@
             "source": "path"
           },
           {
+            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Calculus (R-21 & R-22) (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Calculus (R-21 & R-22) (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Calculus%20(R-21%20&%20R-22)%20(Common%20for%20All).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
             "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Introduction to Electronics Engineering (Common for CSE & AIML).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Introduction to Electronics Engineering (Common for CSE & AIML).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Introduction%20to%20Electronics%20Engineering%20(Common%20for%20CSE%20&%20AIML).pdf",
@@ -9953,6 +10016,13 @@
             "title": "B.E. II-Semester Main & Backlog Examinations, JuneJuly-2026 – Advanced Calculus (Common for CSE, AIML & IT).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. II-Semester Main & Backlog Examinations, JuneJuly-2026 – Advanced Calculus (Common for CSE, AIML & IT).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20II-Semester%20Main%20&%20Backlog%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Advanced%20Calculus%20(Common%20for%20CSE,%20AIML%20&%20IT).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. II-Semester Main & Backlog Examinations, JuneJuly-2026 – English Language and Communication (Common for Civil, CSE, AIML & Mech.).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. II-Semester Main & Backlog Examinations, JuneJuly-2026 – English Language and Communication (Common for Civil, CSE, AIML & Mech.).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20II-Semester%20Main%20&%20Backlog%20Examinations,%20JuneJuly-2026%20%E2%80%93%20English%20Language%20and%20Communication%20(Common%20for%20Civil,%20CSE,%20AIML%20&%20Mech.).pdf",
             "year": 2026,
             "source": "path"
           },
@@ -10510,6 +10580,13 @@
             "title": "B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Modeling and Simulation of Basic Photovoltaic Systems (OE-III).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Modeling and Simulation of Basic Photovoltaic Systems (OE-III).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Modeling%20and%20Simulation%20of%20Basic%20Photovoltaic%20Systems%20(OE-III).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-V Communication Skills in English-II (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-V Communication Skills in English-II (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Skill%20Development%20Course-V%20Communication%20Skills%20in%20English-II%20(Common%20for%20All).pdf",
             "year": 2026,
             "source": "path"
           },
@@ -12097,6 +12174,13 @@
           }
         ],
         "VI": [
+          {
+            "title": "B.E. VI-Semester Advanced Supplementary Examinations, July-2026 – Skill Development Course-VIII Verbal Ability (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. VI-Semester Advanced Supplementary Examinations, July-2026 – Skill Development Course-VIII Verbal Ability (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20VI-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Skill%20Development%20Course-VIII%20Verbal%20Ability%20(Common%20for%20All).pdf",
+            "year": 2026,
+            "source": "path"
+          },
           {
             "title": "B.E. VI-Semester Main & Backlog, MayJune-2025 Skill Development Course-VII — Verbal Ability (Common for all).pdf",
             "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. VI-Semester Main & Backlog, MayJune-2025 Skill Development Course-VII — Verbal Ability (Common for all).pdf",
@@ -14468,6 +14552,13 @@
             "source": "path"
           },
           {
+            "title": "B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course I - Communication Skills in English-I (Common for All Branches).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course I - Communication Skills in English-I (Common for All Branches).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Skill%20Development%20Course%20I%20-%20Communication%20Skills%20in%20English-I%20(Common%20for%20All%20Branches).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
             "title": "B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Transform Techniques Probability & Statistics (NO CSE & O AIML).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Transform Techniques Probability & Statistics (NO CSE & O AIML).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Transform%20Techniques%20Probability%20&%20Statistics%20(NO%20CSE%20&%20O%20AIML).pdf",
@@ -14699,6 +14790,13 @@
             "title": "B.E. (E.C.E.) IV-Semester Main & Backlog Examinations, MayJune-2026 – Electronic Circuits (R-23, R-24).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.C.E.) IV-Semester Main & Backlog Examinations, MayJune-2026 – Electronic Circuits (R-23, R-24).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.C.E.)%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Electronic%20Circuits%20(R-23,%20R-24).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. IV-Semester (Bridge Course) Main Examinations, June-2026 – English Language and Communication (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester (Bridge Course) Main Examinations, June-2026 – English Language and Communication (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20(Bridge%20Course)%20Main%20Examinations,%20June-2026%20%E2%80%93%20English%20Language%20and%20Communication%20(Common%20for%20All).pdf",
             "year": 2026,
             "source": "path"
           },
@@ -16987,6 +17085,13 @@
             "source": "path"
           },
           {
+            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Calculus (R-21 & R-22) (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Calculus (R-21 & R-22) (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Calculus%20(R-21%20&%20R-22)%20(Common%20for%20All).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
             "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Engineering Chemistry (R-20 to R-24) (Common for EEE & ECE).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Engineering Chemistry (R-20 to R-24) (Common for EEE & ECE).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Engineering%20Chemistry%20(R-20%20to%20R-24)%20(Common%20for%20EEE%20&%20ECE).pdf",
@@ -18620,6 +18725,13 @@
             "title": "B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Modeling and Simulation of Basic Photovoltaic Systems (OE-III).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Modeling and Simulation of Basic Photovoltaic Systems (OE-III).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Modeling%20and%20Simulation%20of%20Basic%20Photovoltaic%20Systems%20(OE-III).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-V Communication Skills in English-II (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-V Communication Skills in English-II (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Skill%20Development%20Course-V%20Communication%20Skills%20in%20English-II%20(Common%20for%20All).pdf",
             "year": 2026,
             "source": "path"
           },
@@ -20439,6 +20551,13 @@
         ],
         "VI": [
           {
+            "title": "B.E. VI-Semester Advanced Supplementary Examinations, July-2026 – Skill Development Course-VIII Verbal Ability (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. VI-Semester Advanced Supplementary Examinations, July-2026 – Skill Development Course-VIII Verbal Ability (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20VI-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Skill%20Development%20Course-VIII%20Verbal%20Ability%20(Common%20for%20All).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
             "title": "B.E. VI-Semester Main & Backlog, MayJune-2025 Skill Development Course-VII — Verbal Ability (Common for all).pdf",
             "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. VI-Semester Main & Backlog, MayJune-2025 Skill Development Course-VII — Verbal Ability (Common for all).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20VI-Semester%20Main%20&%20Backlog,%20MayJune-2025%20Skill%20Development%20Course-VII%20%E2%80%94%20Verbal%20Ability%20(Common%20for%20all).pdf",
@@ -22079,6 +22198,13 @@
             "source": "path"
           },
           {
+            "title": "B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course I - Communication Skills in English-I (Common for All Branches).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course I - Communication Skills in English-I (Common for All Branches).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Skill%20Development%20Course%20I%20-%20Communication%20Skills%20in%20English-I%20(Common%20for%20All%20Branches).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
             "title": "B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-II - Aptitude-I (Common for Civil, EEE, ECE & Mech.).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-II - Aptitude-I (Common for Civil, EEE, ECE & Mech.).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Skill%20Development%20Course-II%20-%20Aptitude-I%20(Common%20for%20Civil,%20EEE,%20ECE%20&%20Mech.).pdf",
@@ -22886,6 +23012,13 @@
             "title": "B.E. (E.E.E.) IV-Semester Main & Backlog Examinations, MayJune-2026 – Data Structures using C.pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.E.E.) IV-Semester Main & Backlog Examinations, MayJune-2026 – Data Structures using C.pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.E.E.)%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Data%20Structures%20using%20C.pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. IV-Semester (Bridge Course) Main Examinations, June-2026 – English Language and Communication (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester (Bridge Course) Main Examinations, June-2026 – English Language and Communication (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20(Bridge%20Course)%20Main%20Examinations,%20June-2026%20%E2%80%93%20English%20Language%20and%20Communication%20(Common%20for%20All).pdf",
             "year": 2026,
             "source": "path"
           },
@@ -25055,6 +25188,13 @@
             "source": "path"
           },
           {
+            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Calculus (R-21 & R-22) (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Calculus (R-21 & R-22) (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Calculus%20(R-21%20&%20R-22)%20(Common%20for%20All).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
             "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Engineering Chemistry (R-20 to R-24) (Common for EEE & ECE).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Engineering Chemistry (R-20 to R-24) (Common for EEE & ECE).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Engineering%20Chemistry%20(R-20%20to%20R-24)%20(Common%20for%20EEE%20&%20ECE).pdf",
@@ -26471,6 +26611,13 @@
             "title": "B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Modeling and Simulation of Basic Photovoltaic Systems (OE-III).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Modeling and Simulation of Basic Photovoltaic Systems (OE-III).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Modeling%20and%20Simulation%20of%20Basic%20Photovoltaic%20Systems%20(OE-III).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-V Communication Skills in English-II (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-V Communication Skills in English-II (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Skill%20Development%20Course-V%20Communication%20Skills%20in%20English-II%20(Common%20for%20All).pdf",
             "year": 2026,
             "source": "path"
           },
@@ -28178,6 +28325,13 @@
             "source": "path"
           },
           {
+            "title": "B.E. VI-Semester Advanced Supplementary Examinations, July-2026 – Skill Development Course-VIII Verbal Ability (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. VI-Semester Advanced Supplementary Examinations, July-2026 – Skill Development Course-VIII Verbal Ability (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20VI-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Skill%20Development%20Course-VIII%20Verbal%20Ability%20(Common%20for%20All).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
             "title": "B.E. VI-Semester Main & Backlog, MayJune-2025 Skill Development Course-VII — Verbal Ability (Common for all).pdf",
             "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. VI-Semester Main & Backlog, MayJune-2025 Skill Development Course-VII — Verbal Ability (Common for all).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20VI-Semester%20Main%20&%20Backlog,%20MayJune-2025%20Skill%20Development%20Course-VII%20%E2%80%94%20Verbal%20Ability%20(Common%20for%20all).pdf",
@@ -29727,6 +29881,13 @@
             "source": "path"
           },
           {
+            "title": "B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course I - Communication Skills in English-I (Common for All Branches).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course I - Communication Skills in English-I (Common for All Branches).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Skill%20Development%20Course%20I%20-%20Communication%20Skills%20in%20English-I%20(Common%20for%20All%20Branches).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
             "title": "B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-II - Aptitude-I (Common for Civil, EEE, ECE & Mech.).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-II - Aptitude-I (Common for Civil, EEE, ECE & Mech.).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Skill%20Development%20Course-II%20-%20Aptitude-I%20(Common%20for%20Civil,%20EEE,%20ECE%20&%20Mech.).pdf",
@@ -30597,6 +30758,13 @@
             "title": "B.E. IV-Semester (Bridge Course) Backlog Examinations, June-2026 – Matrix Theory and Vector Calculus (Common for Civil & Mech.).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester (Bridge Course) Backlog Examinations, June-2026 – Matrix Theory and Vector Calculus (Common for Civil & Mech.).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20(Bridge%20Course)%20Backlog%20Examinations,%20June-2026%20%E2%80%93%20Matrix%20Theory%20and%20Vector%20Calculus%20(Common%20for%20Civil%20&%20Mech.).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. IV-Semester (Bridge Course) Main Examinations, June-2026 – English Language and Communication (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester (Bridge Course) Main Examinations, June-2026 – English Language and Communication (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20(Bridge%20Course)%20Main%20Examinations,%20June-2026%20%E2%80%93%20English%20Language%20and%20Communication%20(Common%20for%20All).pdf",
             "year": 2026,
             "source": "path"
           },
@@ -32843,6 +33011,13 @@
             "source": "path"
           },
           {
+            "title": "B.E. II-Semester Main & Backlog Examinations, JuneJuly-2026 – English Language and Communication (Common for Civil, CSE, AIML & Mech.).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. II-Semester Main & Backlog Examinations, JuneJuly-2026 – English Language and Communication (Common for Civil, CSE, AIML & Mech.).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20II-Semester%20Main%20&%20Backlog%20Examinations,%20JuneJuly-2026%20%E2%80%93%20English%20Language%20and%20Communication%20(Common%20for%20Civil,%20CSE,%20AIML%20&%20Mech.).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
             "title": "B.E. II-Semester Main & Backlog Examinations, JuneJuly-2026 – Learning to Learn (Common for Civil, EEE, ECE & Mech.).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. II-Semester Main & Backlog Examinations, JuneJuly-2026 – Learning to Learn (Common for Civil, EEE, ECE & Mech.).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20II-Semester%20Main%20&%20Backlog%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Learning%20to%20Learn%20(Common%20for%20Civil,%20EEE,%20ECE%20&%20Mech.).pdf",
@@ -34539,6 +34714,13 @@
             "title": "B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Modeling and Simulation of Basic Photovoltaic Systems (OE-III).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Modeling and Simulation of Basic Photovoltaic Systems (OE-III).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Modeling%20and%20Simulation%20of%20Basic%20Photovoltaic%20Systems%20(OE-III).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-V Communication Skills in English-II (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-V Communication Skills in English-II (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Skill%20Development%20Course-V%20Communication%20Skills%20in%20English-II%20(Common%20for%20All).pdf",
             "year": 2026,
             "source": "path"
           },
@@ -36386,6 +36568,13 @@
         ],
         "VI": [
           {
+            "title": "B.E. VI-Semester Advanced Supplementary Examinations, July-2026 – Skill Development Course-VIII Verbal Ability (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. VI-Semester Advanced Supplementary Examinations, July-2026 – Skill Development Course-VIII Verbal Ability (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20VI-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Skill%20Development%20Course-VIII%20Verbal%20Ability%20(Common%20for%20All).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
             "title": "B.E. VI-Semester Main & Backlog, MayJune-2025 Skill Development Course-VII — Verbal Ability (Common for all).pdf",
             "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. VI-Semester Main & Backlog, MayJune-2025 Skill Development Course-VII — Verbal Ability (Common for all).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20VI-Semester%20Main%20&%20Backlog,%20MayJune-2025%20Skill%20Development%20Course-VII%20%E2%80%94%20Verbal%20Ability%20(Common%20for%20all).pdf",
@@ -37942,6 +38131,13 @@
             "source": "path"
           },
           {
+            "title": "B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course I - Communication Skills in English-I (Common for All Branches).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course I - Communication Skills in English-I (Common for All Branches).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Skill%20Development%20Course%20I%20-%20Communication%20Skills%20in%20English-I%20(Common%20for%20All%20Branches).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
             "title": "B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-II - Aptitude-I (Common for Civil, EEE, ECE & Mech.).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-II - Aptitude-I (Common for Civil, EEE, ECE & Mech.).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Skill%20Development%20Course-II%20-%20Aptitude-I%20(Common%20for%20Civil,%20EEE,%20ECE%20&%20Mech.).pdf",
@@ -38259,6 +38455,13 @@
             "source": "path"
           },
           {
+            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Calculus (R-21 & R-22) (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Calculus (R-21 & R-22) (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Calculus%20(R-21%20&%20R-22)%20(Common%20for%20All).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
             "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Matrices and Calculus (Common for Civil, EEE, ECE & Mech.).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Matrices and Calculus (Common for Civil, EEE, ECE & Mech.).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Matrices%20and%20Calculus%20(Common%20for%20Civil,%20EEE,%20ECE%20&%20Mech.).pdf",
@@ -38532,6 +38735,13 @@
             "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Calculus & Linear Algebra (R-25) (Common for CSE, AIML & IT).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Calculus & Linear Algebra (R-25) (Common for CSE, AIML & IT).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Calculus%20&%20Linear%20Algebra%20(R-25)%20(Common%20for%20CSE,%20AIML%20&%20IT).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Calculus (R-21 & R-22) (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Calculus (R-21 & R-22) (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Calculus%20(R-21%20&%20R-22)%20(Common%20for%20All).pdf",
             "year": 2026,
             "source": "path"
           },
@@ -38867,6 +39077,13 @@
             "source": "path"
           },
           {
+            "title": "B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course I - Communication Skills in English-I (Common for All Branches).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course I - Communication Skills in English-I (Common for All Branches).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Skill%20Development%20Course%20I%20-%20Communication%20Skills%20in%20English-I%20(Common%20for%20All%20Branches).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
             "title": "B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Transform Techniques Probability & Statistics (NO CSE & O AIML).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Transform Techniques Probability & Statistics (NO CSE & O AIML).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Transform%20Techniques%20Probability%20&%20Statistics%20(NO%20CSE%20&%20O%20AIML).pdf",
@@ -39064,6 +39281,13 @@
           }
         ],
         "IV": [
+          {
+            "title": "B.E. IV-Semester (Bridge Course) Main Examinations, June-2026 – English Language and Communication (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester (Bridge Course) Main Examinations, June-2026 – English Language and Communication (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20(Bridge%20Course)%20Main%20Examinations,%20June-2026%20%E2%80%93%20English%20Language%20and%20Communication%20(Common%20for%20All).pdf",
+            "year": 2026,
+            "source": "path"
+          },
           {
             "title": "B.E. IV-Semester Advanced Supplementary Examinations, July-2026 – Algebraic Structures (OE-II).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Advanced Supplementary Examinations, July-2026 – Algebraic Structures (OE-II).pdf",
@@ -41433,6 +41657,13 @@
             "source": "path"
           },
           {
+            "title": "B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-V Communication Skills in English-II (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-V Communication Skills in English-II (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Skill%20Development%20Course-V%20Communication%20Skills%20in%20English-II%20(Common%20for%20All).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
             "title": "B.E. V-Semester Supplementary Examinations, JunJul-2026 – Design Thinking (Common for Civil, CSE, AIML & IT).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. V-Semester Supplementary Examinations, JunJul-2026 – Design Thinking (Common for Civil, CSE, AIML & IT).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20V-Semester%20Supplementary%20Examinations,%20JunJul-2026%20%E2%80%93%20Design%20Thinking%20(Common%20for%20Civil,%20CSE,%20AIML%20&%20IT).pdf",
@@ -42939,6 +43170,13 @@
           }
         ],
         "VI": [
+          {
+            "title": "B.E. VI-Semester Advanced Supplementary Examinations, July-2026 – Skill Development Course-VIII Verbal Ability (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. VI-Semester Advanced Supplementary Examinations, July-2026 – Skill Development Course-VIII Verbal Ability (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20VI-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Skill%20Development%20Course-VIII%20Verbal%20Ability%20(Common%20for%20All).pdf",
+            "year": 2026,
+            "source": "path"
+          },
           {
             "title": "B.E. VI-Semester Main & Backlog, MayJune-2025 Skill Development Course-VII — Verbal Ability (Common for all).pdf",
             "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. VI-Semester Main & Backlog, MayJune-2025 Skill Development Course-VII — Verbal Ability (Common for all).pdf",
@@ -45068,6 +45306,13 @@
             "title": "B.E. II-Semester Main & Backlog Examinations, JuneJuly-2026 – Advanced Calculus (Common for CSE, AIML & IT).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. II-Semester Main & Backlog Examinations, JuneJuly-2026 – Advanced Calculus (Common for CSE, AIML & IT).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20II-Semester%20Main%20&%20Backlog%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Advanced%20Calculus%20(Common%20for%20CSE,%20AIML%20&%20IT).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. II-Semester Main & Backlog Examinations, JuneJuly-2026 – English Language and Communication (Common for Civil, CSE, AIML & Mech.).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. II-Semester Main & Backlog Examinations, JuneJuly-2026 – English Language and Communication (Common for Civil, CSE, AIML & Mech.).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20II-Semester%20Main%20&%20Backlog%20Examinations,%20JuneJuly-2026%20%E2%80%93%20English%20Language%20and%20Communication%20(Common%20for%20Civil,%20CSE,%20AIML%20&%20Mech.).pdf",
             "year": 2026,
             "source": "path"
           },
@@ -47366,6 +47611,13 @@
             "source": "path"
           },
           {
+            "title": "B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course I - Communication Skills in English-I (Common for All Branches).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course I - Communication Skills in English-I (Common for All Branches).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Skill%20Development%20Course%20I%20-%20Communication%20Skills%20in%20English-I%20(Common%20for%20All%20Branches).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
             "title": "B.E. (I.T.) III-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Data Structures.pdf",
             "path": "Bachelor of Engineering/2025/Library-Question Papers-31012025/BE III-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (I.T.) III-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Data Structures.pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-31012025/BE%20III-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(I.T.)%20III-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Data%20Structures.pdf",
@@ -47707,6 +47959,13 @@
             "title": "B.E. (I.T.) IV-Semester Main & Backlog Examinations, MayJune-2026 – Full Stack Development.pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (I.T.) IV-Semester Main & Backlog Examinations, MayJune-2026 – Full Stack Development.pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(I.T.)%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Full%20Stack%20Development.pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. IV-Semester (Bridge Course) Main Examinations, June-2026 – English Language and Communication (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester (Bridge Course) Main Examinations, June-2026 – English Language and Communication (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20(Bridge%20Course)%20Main%20Examinations,%20June-2026%20%E2%80%93%20English%20Language%20and%20Communication%20(Common%20for%20All).pdf",
             "year": 2026,
             "source": "path"
           },
@@ -50093,6 +50352,13 @@
         ],
         "VI": [
           {
+            "title": "B.E. VI-Semester Advanced Supplementary Examinations, July-2026 – Skill Development Course-VIII Verbal Ability (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. VI-Semester Advanced Supplementary Examinations, July-2026 – Skill Development Course-VIII Verbal Ability (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20VI-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Skill%20Development%20Course-VIII%20Verbal%20Ability%20(Common%20for%20All).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
             "title": "B.E. VI-Semester Main & Backlog, MayJune-2025 Skill Development Course-VII — Verbal Ability (Common for all).pdf",
             "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. VI-Semester Main & Backlog, MayJune-2025 Skill Development Course-VII — Verbal Ability (Common for all).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20VI-Semester%20Main%20&%20Backlog,%20MayJune-2025%20Skill%20Development%20Course-VII%20%E2%80%94%20Verbal%20Ability%20(Common%20for%20all).pdf",
@@ -51624,6 +51890,13 @@
             "title": "B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Modeling and Simulation of Basic Photovoltaic Systems (OE-III).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Modeling and Simulation of Basic Photovoltaic Systems (OE-III).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Modeling%20and%20Simulation%20of%20Basic%20Photovoltaic%20Systems%20(OE-III).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-V Communication Skills in English-II (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-V Communication Skills in English-II (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Skill%20Development%20Course-V%20Communication%20Skills%20in%20English-II%20(Common%20for%20All).pdf",
             "year": 2026,
             "source": "path"
           },
@@ -53352,6 +53625,13 @@
             "source": "path"
           },
           {
+            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Calculus (R-21 & R-22) (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Calculus (R-21 & R-22) (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Calculus%20(R-21%20&%20R-22)%20(Common%20for%20All).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
             "title": "B.E. I-Semester Supplementary Examinations, July-2026 – English Language & Communication (Common for EEE, ECE & IT).pdf",
             "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – English Language & Communication (Common for EEE, ECE & IT).pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20English%20Language%20&%20Communication%20(Common%20for%20EEE,%20ECE%20&%20IT).pdf",
@@ -54199,5 +54479,5 @@
     }
   },
   "unidentified": [],
-  "items_count": 7717
+  "items_count": 7757
 }
