@@ -45385,6 +45385,201 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T12:44:39.857644+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2034%20Papers-23122025%20OK-Completed/B.E.%20VI-Sernester%20Main%20&%20Backlog%20May%202025%20Automiatic%20Train%20Protection%20System%20%E2%80%94%20Kavach%20(OE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 34 Papers-23122025 OK-Completed/B.E. VI-Sernester Main & Backlog May 2025 Automiatic Train Protection System — Kavach (OE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|UNIDENTIFIED|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments",
+        "semester_not_in_path(VI)"
+      ],
+      "updated_at": "2026-12-28T12:45:26.515362+00:00",
+      "first_raw": "BE|AUTOMATION|VI|UNIDENTIFIED",
+      "first_reasons": [
+        "missing_year",
+        "dept_not_in_path(AUTOMATION)",
+        "semester_not_in_path(VI)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2035%20Papers-23122025%20OK-Completed/B.E.%20(I.T.)%20II-Semester%20Advanced%20Supply%20Aug.-2025%20Structured%20Programming%20for%20Problem%20Solving.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 35 Papers-23122025 OK-Completed/B.E. (I.T.) II-Semester Advanced Supply Aug.-2025 Structured Programming for Problem Solving.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:45:44.642028+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2035%20Papers-23122025%20OK-Completed/B.E.%20II-Semester%20Advanced%20Supply%20Aug.-2025%20%20Basic%20Engineering%20Drawing.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 35 Papers-23122025 OK-Completed/B.E. II-Semester Advanced Supply Aug.-2025  Basic Engineering Drawing.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T12:46:02.677771+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2035%20Papers-23122025%20OK-Completed/B.E.%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Skill%20Development%20Course-VII%20-%20Verbal%20Ability.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 35 Papers-23122025 OK-Completed/B.E. VI-Semester Main & Backlog May 2025 Skill Development Course-VII - Verbal Ability.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T12:46:21.193446+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2036%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20IV-Semester%20Main%20&%20Backlog%20June-2025%20Electromagnetic%20Field%20Theory.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 36 Papers-23122025 OK-Completed/B.E. (E.C.E.) IV-Semester Main & Backlog June-2025 Electromagnetic Field Theory.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:46:39.405340+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2036%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20IV-Semester%20Main%20&%20Backlog%20une-2025%20Electromagnetic%20Field%20Theory.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 36 Papers-23122025 OK-Completed/B.E. (E.C.E.) IV-Semester Main & Backlog une-2025 Electromagnetic Field Theory.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:46:57.558921+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2036%20Papers-23122025%20OK-Completed/B.E.%20(Mech.%20Engg.)%20IV-Semester%20Main%20&%20Backlog%20June-2025%20Applied%20Thermodynamics.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 36 Papers-23122025 OK-Completed/B.E. (Mech. Engg.) IV-Semester Main & Backlog June-2025 Applied Thermodynamics.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:47:15.862568+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2036%20Papers-23122025%20OK-Completed/B.E.%20I.T.)%20IV-Semester%20Main%20&%20Backlog%20June-2025%20Design%20and%20Analysis%20of%20Algorithms.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 36 Papers-23122025 OK-Completed/B.E. I.T.) IV-Semester Main & Backlog June-2025 Design and Analysis of Algorithms.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:47:33.927593+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2036%20Papers-23122025%20OK-Completed/B.E.%20IV-Semester%20Main%20&%20Backlog%20June-2025%20Mathematical%20Computing%20for%20AIML%20with%20Python%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 36 Papers-23122025 OK-Completed/B.E. IV-Semester Main & Backlog June-2025 Mathematical Computing for AIML with Python (OE-II).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|AIML|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T12:47:52.352853+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2036%20Papers-23122025%20OK-Completed/B.E.%20VI-Semester%20Main%20&%20Backlog%20une-2025%20Skill%20Development%20Course-VII%E2%80%94%20Verbal%20Ability.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 36 Papers-23122025 OK-Completed/B.E. VI-Semester Main & Backlog une-2025 Skill Development Course-VII— Verbal Ability.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T12:48:10.803118+00:00"
     }
   }
 }
