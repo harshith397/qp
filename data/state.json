@@ -56995,6 +56995,214 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T16:22:05.476228+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2040%20Papers-23122025%20OK-Completed/B.E.%20(Mech.%20Engg.)%20V-Semester%20Supple%20July-2025%20Manufacturing%20Processes.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 40 Papers-23122025 OK-Completed/B.E. (Mech. Engg.) V-Semester Supple July-2025 Manufacturing Processes.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T16:22:23.136338+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2040%20Papers-23122025%20OK-Completed/B.E.%20II-Semester%20Main%20&%20Backlog%20July-2025%20Introduction%20to%20Entrepreneurship.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 40 Papers-23122025 OK-Completed/B.E. II-Semester Main & Backlog July-2025 Introduction to Entrepreneurship.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ENTREPRENEURSHIP|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T16:22:39.815024+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2040%20Papers-23122025%20OK-Completed/B.E.%20III-Semester%20Supple%20Examinations%20%20July-2025%20%20Human%20Values%20and%20Professional%20Ethics-II.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 40 Papers-23122025 OK-Completed/B.E. III-Semester Supple Examinations  July-2025  Human Values and Professional Ethics-II.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T16:22:56.326621+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2040%20Papers-23122025%20OK-Completed/B.E.%20III-Semester%20Supple%20July-2025%20%20Data%20Structures.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 40 Papers-23122025 OK-Completed/B.E. III-Semester Supple July-2025  Data Structures.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T16:23:34.320311+00:00",
+      "first_raw": "BE|CSE|III|2025",
+      "first_reasons": [
+        "dept_not_in_path(CSE)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2041%20Papers-23122025%20OK-Completed/B.E.%20(Mech.%20Engg.)%20V-Semester%20Supple%20July-2025.%20Manufacturing%20Processes.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 41 Papers-23122025 OK-Completed/B.E. (Mech. Engg.) V-Semester Supple July-2025. Manufacturing Processes.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T16:23:50.685839+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2041%20Papers-23122025%20OK-Completed/B.E.%20II-Semester%20Main%20&%20Backlog%20July-2025%20Basic%20Electrical%20Engineering.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 41 Papers-23122025 OK-Completed/B.E. II-Semester Main & Backlog July-2025 Basic Electrical Engineering.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|EEE|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(EEE)"
+      ],
+      "updated_at": "2026-12-28T16:24:28.739313+00:00",
+      "first_raw": "BE|EEE|II|2025",
+      "first_reasons": [
+        "dept_not_in_path(EEE)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2041%20Papers-23122025%20OK-Completed/B.E.%20II-Semester%20Main%20&%20Backlog%20July-2025%20Engineering%20Drawing%20II.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 41 Papers-23122025 OK-Completed/B.E. II-Semester Main & Backlog July-2025 Engineering Drawing II.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T16:25:06.984291+00:00",
+      "first_raw": "BE|MECH|II|2025",
+      "first_reasons": [
+        "dept_not_in_path(MECH)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2041%20Papers-23122025%20OK-Completed/B.E.%20V-Semester%20Supple%20%20July-2025.%20Introduction%20to%20Robotics%20(OE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 41 Papers-23122025 OK-Completed/B.E. V-Semester Supple  July-2025. Introduction to Robotics (OE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T16:25:23.477412+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2041%20Papers-23122025%20OK-Completed/B.E.%20V-Semester%20Supple%20July-2025.%20Basics%20of%20Entrepreneurship%20(OE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 41 Papers-23122025 OK-Completed/B.E. V-Semester Supple July-2025. Basics of Entrepreneurship (OE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ENTREPRENEURSHIP|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T16:25:40.567154+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2041%20Papers-23122025%20OK-Completed/B.E.%20V-Semester%20Supple%20July-2025.%20Modeling%20and%20Simulation%20of%20Basic%20Photovoltaic%20Systems%20(OE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 41 Papers-23122025 OK-Completed/B.E. V-Semester Supple July-2025. Modeling and Simulation of Basic Photovoltaic Systems (OE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T16:25:57.369345+00:00"
     }
   }
 }
