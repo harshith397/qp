@@ -41010,6 +41010,176 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T11:17:42.004065+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2012%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply,%20July.-2025.%20Engineering%20Drawing%20-%20I%20(Civil%20&%20Mech.).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 12 Papers-23122025 OK/B.E. I-Semester Supply, July.-2025. Engineering Drawing - I (Civil & Mech.).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL,MECH|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "MECH"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:18:00.154683+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2012%20Papers-23122025%20OK/B.E.%20III-Semester%20Supply,%20June%20July-2025.%20Microprocessors,%20Microcontrollers%20&%20Interfacing%20(CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 12 Papers-23122025 OK/B.E. III-Semester Supply, June July-2025. Microprocessors, Microcontrollers & Interfacing (CSE & AIML).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE,AIML|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T11:18:16.330519+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2012%20Papers-23122025%20OK/M.E.%20(E.C.E.%20%20ES&VLSID)%20II-Semester%20Main%20Exams,%20June%20July-2025.%20Embedded%20Real%20Time%20Operating%20System%20Embedded%20Systems%20&%20VLSI%20Design).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 12 Papers-23122025 OK/M.E. (E.C.E.  ES&VLSID) II-Semester Main Exams, June July-2025. Embedded Real Time Operating System Embedded Systems & VLSI Design).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|ECE|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:18:32.068531+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2012%20Papers-23122025%20OK/M.E.%20(E.E.E.%20%20PS%20&%20PE)%20II-Semester%20Main%20Exam,%20June%20July-2025.%20Power%20System%20Stability.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 12 Papers-23122025 OK/M.E. (E.E.E.  PS & PE) II-Semester Main Exam, June July-2025. Power System Stability.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|EEE|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:18:47.758701+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2012%20Papers-23122025%20OK/M.E.%20(Mech.%20Engg.%20%20AD&M)%20II-Semester%20Main%20Exams,%20JuneJuly-2025%20Metallurgy%20of%20Casting%20and%20Welding%20(Advanced%20Design%20&%20Manufacturing).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 12 Papers-23122025 OK/M.E. (Mech. Engg.  AD&M) II-Semester Main Exams, JuneJuly-2025 Metallurgy of Casting and Welding (Advanced Design & Manufacturing).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "ME|AD&M|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T11:19:03.522682+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2012%20Papers-23122025%20OK/M.Tech.%20(C.S.E.)%20II-Semester%20Main,%20June%20July-2025%20Data%20Mining.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 12 Papers-23122025 OK/M.Tech. (C.S.E.) II-Semester Main, June July-2025 Data Mining.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "ME|CSE|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:19:19.402334+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2013%20Papers-23122025%20OK/B.E.%20(E.C.E)%20III-Semester%20Supply,%20June%20July-2025%20Signal%20Analysis%20and%20Transform%20Techniques.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 13 Papers-23122025 OK/B.E. (E.C.E) III-Semester Supply, June July-2025 Signal Analysis and Transform Techniques.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T11:19:34.775533+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2013%20Papers-23122025%20OK/B.E.%20(E.C.E)%20III-Semester,%20Supply,%20June%20July-2025%20Signal%20Analysis%20and%20Transform%20Techniques.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 13 Papers-23122025 OK/B.E. (E.C.E) III-Semester, Supply, June July-2025 Signal Analysis and Transform Techniques.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|III|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "III",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T11:19:50.181672+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2013%20Papers-23122025%20OK/B.E.%20(E.C.E.)%20I-Semester%20Supply%20Exams,%20July.-2025%20Programming%20and%20Problem%20Solving%20for%20Engineers.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 13 Papers-23122025 OK/B.E. (E.C.E.) I-Semester Supply Exams, July.-2025 Programming and Problem Solving for Engineers.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:20:05.891180+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2013%20Papers-23122025%20OK/B.E.%20(Mech.%20Engg.)%20III-Semester%20Supply%20Exams,%20JuneJuly-2025%20Materials%20Engineering.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 13 Papers-23122025 OK/B.E. (Mech. Engg.) III-Semester Supply Exams, JuneJuly-2025 Materials Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:20:21.887839+00:00"
     }
   }
 }
