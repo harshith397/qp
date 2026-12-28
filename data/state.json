@@ -60883,6 +60883,186 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T17:22:52.910603+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(I.T.)%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Database%20Management%20Systems.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (I.T.) IV-Semester Main & Backlog Examinations, MayJune-2026 – Database Management Systems.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:23:07.170290+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(I.T.)%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Design%20&%20Analysis%20of%20Algorithms.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (I.T.) IV-Semester Main & Backlog Examinations, MayJune-2026 – Design & Analysis of Algorithms.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:23:20.003126+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(I.T.)%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Full%20Stack%20Development.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (I.T.) IV-Semester Main & Backlog Examinations, MayJune-2026 – Full Stack Development.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:23:32.859980+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(I.T.)%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Artificial%20Intelligence%20and%20Machine%20Learning.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (I.T.) V-Semester Supplementary Examinations, JuneJuly-2026 – Artificial Intelligence and Machine Learning.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|V|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:23:45.524497+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(I.T.)%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Computer%20Networks.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (I.T.) V-Semester Supplementary Examinations, JuneJuly-2026 – Computer Networks.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|V|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:23:57.735531+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(I.T.)%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Microprocessors%20and%20Interfacing%20(R-23).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (I.T.) V-Semester Supplementary Examinations, JuneJuly-2026 – Microprocessors and Interfacing (R-23).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|V|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:24:10.496854+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(I.T.)%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Operating%20Systems.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (I.T.) V-Semester Supplementary Examinations, JuneJuly-2026 – Operating Systems.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|V|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:24:22.762252+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(Mech.%20Engg.)%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Materials%20Engineering.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (Mech. Engg.) I-Semester Supplementary Examinations, July-2026 – Materials Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|I|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "I",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:24:35.476314+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(Mech.%20Engg.)%20II-Semester%20Main%20&%20Backlog%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Thermodynamics.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (Mech. Engg.) II-Semester Main & Backlog Examinations, JuneJuly-2026 – Thermodynamics.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|II|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:24:48.454844+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(Mech.%20Engg.)%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Materials%20Engineering%20(R-18%20to%20R-23).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (Mech. Engg.) III-Semester Supplementary Examinations, JuneJuly-2026 – Materials Engineering (R-18 to R-23).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|III|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "III",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:25:01.553846+00:00"
     }
   }
 }
