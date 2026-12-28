@@ -25189,6 +25189,185 @@
         "missing_departments"
       ],
       "updated_at": "2026-12-28T07:12:39.956749+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20%20May-2025%205Skill%20Development%20Course-III%20%E2%80%93%20Aptitude%20(CSE,%20AIML%20&%20IT).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog  May-2025 5Skill Development Course-III – Aptitude (CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML,IT|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:12:57.937116+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20%20May-2025%20Kinematics%20and%20Dynamics%20of%20Robotics%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog  May-2025 Kinematics and Dynamics of Robotics (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|MECH|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(MECH)"
+      ],
+      "updated_at": "2026-12-28T07:13:12.770782+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2025%20Solar%20Power%20and%20Applications%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog Examinations, MayJune-2025 Solar Power and Applications (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T07:13:27.991750+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Database%20Management%20Systems%20(CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog Exams, May June-2025 Database Management Systems (CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:13:43.665214+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Design%20and%20Analysis%20of%20Algorithms%20(CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog Exams, May June-2025 Design and Analysis of Algorithms (CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:13:59.388915+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Numerical%20Methods,%20Probability%20&%20Statistics.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog Exams, May June-2025 Numerical Methods, Probability & Statistics.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T07:14:14.426768+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Operating%20Systems%20(CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog Exams, May June-2025 Operating Systems (CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:14:30.011830+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Skill%20Development%20Course-III%20-%20Aptitude-II%20(Civil,%20EEE,%20ECE%20&%20Mech.%20IT).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog Exams, May June-2025 Skill Development Course-III - Aptitude-II (Civil, EEE, ECE & Mech. IT).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL,EEE,ECE,Mech,IT|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "EEE",
+          "ECE",
+          "MECH",
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:14:47.310124+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Skill%20Development%20Course-III%20%E2%80%93%20Aptitude%20(CSE,%20AIML%20&%20IT).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog Exams, May June-2025 Skill Development Course-III – Aptitude (CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML,IT|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:15:03.525823+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Skill%20Development%20Course-III%20%E2%80%94%20Aptitude%20(CSE,%20AIML%20&%20IT).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog Exams, May June-2025 Skill Development Course-III — Aptitude (CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML,IT|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:15:20.028655+00:00"
     }
   }
 }
