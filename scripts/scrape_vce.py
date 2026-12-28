@@ -23,7 +23,7 @@ from pathlib import Path
 DEFAULT_URL = "https://erp.vce.ac.in/qp/BE.aspx"
 DEFAULT_OUT_JSON = Path("data/source_urls.json")
 DEFAULT_OUT_TXT = Path("data/source_urls.txt")
-SITE_PREFIX = "BE/"
+SITE_PREFIX = ""
 
 # Linear-time matcher for href values inside the unescaped TreeView HTML (safe on 16+ MB pages)
 _HREF_RE = re.compile(r"href=['\"](https?://erp\.vce\.ac\.in/qp/[^'\"]+?)['\"]", re.IGNORECASE)

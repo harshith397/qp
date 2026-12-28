@@ -128,6 +128,34 @@ def render_page_png(pymupdf: Any, page: Any, dpi: int, crop_ratio: float, max_wi
     return pix.tobytes("png")
 
 
+def _canonical_url_key(url: str) -> str:
+    import urllib.parse
+    parsed = urllib.parse.urlsplit(url.strip())
+    path = re.sub(r"/{2,}", "/", urllib.parse.unquote(parsed.path)).strip().lower()
+    return f"{parsed.netloc.lower()}{path}"
+
+
+def _file_sha256(file_path: Path) -> str:
+    h = hashlib.sha256()
+    with open(file_path, "rb") as f:
+        for chunk in iter(lambda: f.read(1024 * 1024), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def _build_completed_lookup(items: dict[str, Any]) -> tuple[dict[str, str], dict[str, str]]:
+    """Build (completed_url_keys -> url, completed_sha256 -> url) from successful items ONLY."""
+    url_map: dict[str, str] = {}
+    sha_map: dict[str, str] = {}
+    for u, rec in items.items():
+        if rec.get("status") not in {"done", "vision_done"}:
+            continue
+        url_map.setdefault(_canonical_url_key(u), u)
+        if rec.get("pdf_sha256"):
+            sha_map.setdefault(rec["pdf_sha256"], u)
+    return url_map, sha_map
+
+
 def download_pdf(url: str) -> Path:
     cache_dir = Path(tempfile.gettempdir()) / "pyq_pdf_cache"
     cache_dir.mkdir(parents=True, exist_ok=True)
@@ -302,16 +330,49 @@ def main() -> None:
     start_ts = time.monotonic()
     deadline = start_ts + args.max_minutes * 60.0
     total_pages_done = 0
+    dup_skipped = 0
     since_commit = 0
+
+    completed_urls, completed_shas = _build_completed_lookup(items)
 
     for url in pending_urls:
         if time.monotonic() >= deadline or (args.max_pages > 0 and total_pages_done >= args.max_pages):
             break
 
         rec = items[url]
-        print(f"\nScanning PDF: {rec.get('path', url)}")
+        rel_path = rec.get("path") or url
+
+        # Safety check 1: skip before downloading ONLY if this exact canonical URL already completed
+        uk = _canonical_url_key(url)
+        dup_of = completed_urls.get(uk)
+        if dup_of is not None and dup_of != url:
+            rec["status"] = "duplicate_skipped"
+            rec["duplicate_of"] = dup_of
+            rec["dedup_reason"] = "url"
+            rec["updated_at"] = datetime.now(timezone.utc).isoformat()
+            save_state_atomic(state_path, state)
+            dup_skipped += 1
+            since_commit += 1
+            print(f"\nSkipping PDF (already completed via url): {rel_path}")
+            continue
+
+        print(f"\nScanning PDF: {rel_path}")
         try:
             pdf_path = download_pdf(url)
+            pdf_sha = _file_sha256(pdf_path)
+            # Safety check 2: skip before vision if exact same PDF bytes were already scanned
+            if pdf_sha in completed_shas and completed_shas[pdf_sha] != url:
+                rec["status"] = "duplicate_skipped"
+                rec["duplicate_of"] = completed_shas[pdf_sha]
+                rec["dedup_reason"] = "pdf_sha256"
+                rec["pdf_sha256"] = pdf_sha
+                rec["updated_at"] = datetime.now(timezone.utc).isoformat()
+                save_state_atomic(state_path, state)
+                dup_skipped += 1
+                since_commit += 1
+                print(f"  Skipping PDF (identical bytes sha256 already completed): {pdf_sha[:12]}")
+                continue
+            rec["pdf_sha256"] = pdf_sha
             doc = pymupdf.open(str(pdf_path))
         except Exception as exc:
             rec["status"] = "failed"
@@ -432,17 +493,21 @@ def main() -> None:
             rec["status"] = "vision_done"
             rec["updated_at"] = datetime.now(timezone.utc).isoformat()
             save_state_atomic(state_path, state)
+            # Register immediately so duplicate URLs or identical PDF bytes later in this job skip vision
+            completed_urls.setdefault(uk, url)
+            if rec.get("pdf_sha256"):
+                completed_shas.setdefault(rec["pdf_sha256"], url)
             print(f"  COMPLETED PDF ({total_pages} pages).")
 
     if args.git_commit and since_commit > 0:
         git_checkpoint(
             state_path,
             args.branch,
-            f"chore(queue): phase2 final +{total_pages_done} pages [skip ci]",
+            f"chore(queue): phase2 final +{total_pages_done} pages (dup={dup_skipped}) [skip ci]",
         )
 
     elapsed_min = (time.monotonic() - start_ts) / 60.0
-    print(f"\nPhase 2 finished: pages_processed={total_pages_done}, elapsed={elapsed_min:.2f} min")
+    print(f"\nPhase 2 finished: pages_processed={total_pages_done}, dup_skipped={dup_skipped}, elapsed={elapsed_min:.2f} min")
 
 
 if __name__ == "__main__":

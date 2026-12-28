@@ -110,6 +110,7 @@ def compile_papers(state: dict[str, Any], all_mode: str = "expand") -> dict[str,
         "total_urls": len(items),
         "done_path": 0,
         "done_vision": 0,
+        "duplicate_skipped": 0,
         "needs_vision": 0,
         "vision_in_progress": 0,
         "failed": 0,
@@ -122,6 +123,9 @@ def compile_papers(state: dict[str, Any], all_mode: str = "expand") -> dict[str,
             continue
 
         status = rec.get("status", "")
+        if status == "duplicate_skipped":
+            counts["duplicate_skipped"] += 1
+            continue
         if status == "needs_vision":
             counts["needs_vision"] += 1
             continue

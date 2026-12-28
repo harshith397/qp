@@ -48,11 +48,11 @@ UNKNOWN_TOKENS = {"UNIDENTIFIED", "UNKNOWN", "UNK", "N/A", "NA", "NONE", "?"}
 
 SYSTEM_PROMPT_PHASE1 = """\
 Extract metadata from an academic question-paper file path.
-IMPORTANT: Every path starts with an added "BE/" prefix because it came from the BE portal, BUT the folder also contains ME and M.Tech. papers. Always PRIORITIZE the actual folder names and PDF filename over the leading "BE/" prefix.
+Note: Even under a "Bachelor of Engineering" folder, individual paths/filenames may contain ME or M.Tech. papers. Trust the specific folder names and PDF filename over generic top-level folders.
 
 Rules:
-- programme: "BE" (undergraduate B.E./B.Tech.) or "ME" (postgraduate M.E./ME/M.Tech./MTech). Merge M.Tech. into "ME". If conflicting/unclear, output UNIDENTIFIED.
-- departments: uppercase short codes (e.g. CSE, AIML, ECE, EEE, MECH, CIVIL, IT). Remove dots and programme prefixes (e.g. "M.E - ECE" -> ECE, "C.S.E." -> CSE). List multiple comma-separated. Use ALL for all branches/common to all. Use UNIDENTIFIED if missing or unclear.
+- programme: "BE" (undergraduate B.E./B.Tech.) or "ME" (postgraduate M.E./ME/M.Tech./MTech). Merge M.Tech. into "ME". If conflicting, missing, or unclear, output UNIDENTIFIED.
+- departments: uppercase short codes (e.g. CSE, AIML, ECE, EEE, MECH, CIVIL, IT). Remove dots and programme prefixes (e.g. "M.E - ECE" -> ECE, "C.S.E." -> CSE). List multiple comma-separated. Use ALL only if explicitly common to all branches/departments. Use UNIDENTIFIED if missing or unclear.
 - semester: Roman numeral I, II, III, IV, V, VI, VII, or VIII. Convert Arabic 1-8 to Roman. Ignore trailing set/paper numbers after SEM (e.g. "1-SEM-3" -> I), dates, Supply, CBCS. Do NOT confuse with year of study (e.g. "III Year" is NOT semester III). Use UNIDENTIFIED if missing or unclear.
 - year: 4-digit exam calendar year (e.g. 2024, 2018). Do NOT confuse with year of study. Use UNIDENTIFIED if missing or unclear.
 
@@ -70,6 +70,22 @@ _STUDY_YEAR_TO_SEMS: dict[str, set[str]] = {
 def is_pdf_url(url: str) -> bool:
     parsed = urllib.parse.urlsplit(url)
     return urllib.parse.unquote(parsed.path).lower().endswith(".pdf")
+
+
+def canonical_url_key(url: str) -> str:
+    parsed = urllib.parse.urlsplit(url.strip())
+    path = re.sub(r"/{2,}", "/", urllib.parse.unquote(parsed.path)).strip().lower()
+    return f"{parsed.netloc.lower()}{path}"
+
+
+def build_completed_lookup(items: dict[str, Any]) -> dict[str, str]:
+    """Build completed_url_keys -> url from successful items ONLY (strictly URL-based)."""
+    url_map: dict[str, str] = {}
+    for u, rec in items.items():
+        if rec.get("status") not in {"done", "vision_done"}:
+            continue
+        url_map.setdefault(canonical_url_key(u), u)
+    return url_map
 
 
 def normalize_prog_merged(raw: str) -> str | None:
@@ -126,9 +142,89 @@ def parse_phase1_output(raw_text: str) -> tuple[dict[str, Any] | None, str | Non
     return {"programme": prog, "departments": depts, "semester": sem, "year": year}, None
 
 
+_ROMAN_TO_INT = {"I": "1", "II": "2", "III": "3", "IV": "4", "V": "5", "VI": "6", "VII": "7", "VIII": "8"}
+
+_DEPT_EXPANSIONS: dict[str, list[str]] = {
+    "CSE": [r"computer\s+science"],
+    "AIML": [r"ai\s*(?:&|and|\-|/)?\s*ml", r"artificial\s+intelligence\s+(?:&|and)\s+machine\s+learning", r"cs\s*\(\s*aiml\s*\)"],
+    "ECE": [r"electronics?\s*(?:&|and)?\s*comm"],
+    "EEE": [r"electrical\s*(?:&|and)?\s*electronics?"],
+    "MECH": [r"mech(?:anical)?"],
+    "CIVIL": [r"civil"],
+    "IT": [r"information\s+tech", r"(?<![A-Za-z])i\s*\.?\s*t\.?(?![A-Za-z])"],
+    "DS": [r"data\s+science"],
+    "CSBS": [r"computer\s+science\s+(?:&|and)\s+business"],
+}
+
+
+def _strip_dots_spaces(text: str) -> str:
+    return re.sub(r"[.\s]+", "", text).upper()
+
+
+def _is_dept_grounded(dept: str, path_no_prefix: str) -> bool:
+    if dept == "ALL":
+        # Ignore folder names like "ALL FILES" so they never masquerade as "All branches"
+        cleaned = re.sub(r"\ball\s+files\b", " ", path_no_prefix, flags=re.IGNORECASE)
+        return bool(
+            re.search(
+                r"\b(?:all\s+branch(?:es)?|all\s+dept(?:s|artments)?|common\s+(?:to|for)\s+all|all\s+eng(?:g|ineering)?|all\s+ug|all\s+pg)\b|\(\s*all\s*\)",
+                cleaned,
+                re.IGNORECASE,
+            )
+        )
+
+    # Check word-bounded dotted/spaced forms (e.g. "C.S.E.", "I T", "AI&ML", "MECH.")
+    if dept == "IT":
+        # Strict check for IT so English pronoun/word doesn't match unintentionally
+        return bool(
+            re.search(r"(?<![A-Za-z])I\s*\.?\s*T\.?(?![A-Za-z])", path_no_prefix)
+            or re.search(r"information\s+tech", path_no_prefix, re.IGNORECASE)
+        )
+
+    # Match exact uppercase/lowercase code with optional dots between letters (e.g. C.S.E., E.C.E., AI&ML)
+    if len(dept) >= 2:
+        dotted_pat = r"(?<![A-Za-z])" + r"\.?\s*".join(re.escape(ch) for ch in dept) + r"\.?(?![A-Za-z])"
+        if re.search(dotted_pat, path_no_prefix, re.IGNORECASE):
+            return True
+
+    # Check known full-name expansions
+    for pat in _DEPT_EXPANSIONS.get(dept, []):
+        if re.search(pat, path_no_prefix, re.IGNORECASE):
+            return True
+
+    return False
+
+
+def _is_semester_grounded(sem: str, path_no_prefix: str) -> bool:
+    num = _ROMAN_TO_INT.get(sem)
+    if not num:
+        return False
+
+    # Look for explicit semester token pairing with Roman or Arabic value
+    sem_pat = rf"(?:(?<![A-Za-z])(?:{re.escape(sem)}|{num})\s*[-–—.]?\s*sem(?:ester)?\b|\bsem(?:ester)?\s*[-–—.:]?\s*(?:{re.escape(sem)}|{num})(?![A-Za-z0-9]))"
+    if re.search(sem_pat, path_no_prefix, re.IGNORECASE):
+        return True
+
+    # Ordinal words for 1st-8th semester (rare but clear)
+    ordinals = {
+        "I": "first|1st", "II": "second|2nd", "III": "third|3rd", "IV": "fourth|4th",
+        "V": "fifth|5th", "VI": "sixth|6th", "VII": "seventh|7th", "VIII": "eighth|8th",
+    }
+    ord_pat = rf"\b(?:{ordinals[sem]})\s*[-–—]?\s*sem(?:ester)?\b"
+    if re.search(ord_pat, path_no_prefix, re.IGNORECASE):
+        return True
+
+    # Also allow "Year-Sem" shorthand like "2-1" or "II-I" if exact match appears in filename
+    return False
+
+
 def verify_against_path(path: str, parsed: dict[str, Any]) -> list[str]:
-    """Deterministic sanity checks. Any reason returned routes the PDF to Phase 2 vision."""
+    """Careful generalized grounding checks. Any mismatch routes the PDF to Phase 2 vision."""
     reasons: list[str] = []
+    # Strip any legacy leading BE/ prefix so checks operate only on real portal paths
+    path_real = re.sub(r"^BE/", "", path, flags=re.IGNORECASE)
+    filename = path_real.rsplit("/", 1)[-1]
+
     if parsed["programme"] == "UNIDENTIFIED":
         reasons.append("missing_programme")
     if parsed["departments"] == ["UNIDENTIFIED"]:
@@ -138,12 +234,38 @@ def verify_against_path(path: str, parsed: dict[str, Any]) -> list[str]:
     if parsed["year"] == "UNIDENTIFIED":
         reasons.append("missing_year")
 
-    # Grounding check: extracted 4-digit year should actually appear in path
-    if isinstance(parsed["year"], int) and str(parsed["year"]) not in path:
-        reasons.append(f"year_not_in_path({parsed['year']})")
+    # Generalized PG vs UG indicators (word-bounded so 'Semester'/'Time'/'Mechanical' never match 'ME')
+    pg_pat = r"(?<![A-Za-z])M\.?\s*(?:E\.?|TECH\.?)(?![A-Za-z])|\bmaster\s+of\s+(?:engineering|technology)\b"
+    ug_pat = r"(?<![A-Za-z])B\.?\s*(?:E\.?|TECH\.?)(?![A-Za-z])|\bbachelor\s+of\s+(?:engineering|technology)\b"
 
-    # Consistency check: study year folder vs semester (e.g. III Year -> V or VI, never III)
-    m_yr = re.search(r"\b(First|Second|Third|Fourth|I|II|III|IV)\s*[-]?\s*Year\b", path, re.IGNORECASE)
+    has_pg_path = bool(re.search(pg_pat, path_real, re.IGNORECASE))
+    has_pg_fn = bool(re.search(pg_pat, filename, re.IGNORECASE))
+    has_ug_path = bool(re.search(ug_pat, path_real, re.IGNORECASE))
+    has_ug_fn = bool(re.search(ug_pat, filename, re.IGNORECASE))
+
+    if parsed["programme"] == "ME":
+        if not has_pg_path:
+            reasons.append("programme_ME_not_in_path")
+        elif has_ug_fn and not has_pg_fn:
+            reasons.append("be_cue_in_filename_but_classified_ME")
+    elif parsed["programme"] == "BE":
+        if not has_ug_path:
+            reasons.append("programme_BE_not_in_path")
+        elif has_pg_fn and not has_ug_fn:
+            reasons.append("pg_cue_in_filename_but_classified_BE")
+
+    # Department grounding (each extracted dept must actually appear in the path)
+    if parsed["departments"] != ["UNIDENTIFIED"]:
+        for dept in parsed["departments"]:
+            if not _is_dept_grounded(dept, path_real):
+                reasons.append(f"dept_not_in_path({dept})")
+
+    # Semester grounding + study-year sanity check
+    if parsed["semester"] != "UNIDENTIFIED":
+        if not _is_semester_grounded(parsed["semester"], path_real):
+            reasons.append(f"semester_not_in_path({parsed['semester']})")
+
+    m_yr = re.search(r"\b(First|Second|Third|Fourth|I|II|III|IV)\s*[-]?\s*Year\b", path_real, re.IGNORECASE)
     if m_yr and parsed["semester"] != "UNIDENTIFIED":
         word_map = {"FIRST": "I", "SECOND": "II", "THIRD": "III", "FOURTH": "IV"}
         study = word_map.get(m_yr.group(1).upper(), m_yr.group(1).upper())
@@ -151,13 +273,11 @@ def verify_against_path(path: str, parsed: dict[str, Any]) -> list[str]:
         if allowed_sems and parsed["semester"] not in allowed_sems:
             reasons.append(f"sem_year_mismatch({study}_Year_vs_{parsed['semester']})")
 
-    # Catch obvious PG cue contradicting BE classification
-    path_no_prefix = re.sub(r"^BE/", "", path, flags=re.IGNORECASE)
-    if parsed["programme"] == "BE" and re.search(r"(?:^|[/\s(\-_])M\.?\s*(?:E\.?|TECH\.?)(?:[/\s)\-_]|$)", path_no_prefix, re.IGNORECASE):
-        reasons.append("pg_cue_in_path_but_classified_BE")
+    # Year grounding: exact 4-digit year must appear in the path
+    if isinstance(parsed["year"], int) and str(parsed["year"]) not in path_real:
+        reasons.append(f"year_not_in_path({parsed['year']})")
 
     # Catch generic "Library Question Papers<N>.pdf" bundles — always inspect via vision!
-    filename = path.rsplit("/", 1)[-1]
     if re.search(r"library[\s\-_]*question[\s\-_]*papers?\s*\d", filename, re.IGNORECASE):
         reasons.append("library_bundle_pdf")
 
@@ -259,7 +379,10 @@ def main() -> None:
     processed = 0
     done_count = 0
     vision_count = 0
+    dup_count = 0
     since_commit = 0
+
+    completed_urls = build_completed_lookup(items)
 
     for entry in pending:
         if time.monotonic() >= deadline:
@@ -267,7 +390,37 @@ def main() -> None:
             break
 
         url = entry["url"]
-        rel_path = entry["path"]
+        rel_path = re.sub(r"^BE/", "", entry["path"], flags=re.IGNORECASE)
+
+        # Safety check: skip ONLY if this exact canonical URL already succeeded (done / vision_done).
+        # Never deduplicate by filename — different folders/URLs are kept.
+        uk = canonical_url_key(url)
+        dup_of = completed_urls.get(uk)
+        dup_reason = "url" if dup_of is not None else None
+
+        if dup_of is not None:
+            items[url] = {
+                "path": rel_path,
+                "status": "duplicate_skipped",
+                "source": "dedup",
+                "duplicate_of": dup_of,
+                "dedup_reason": dup_reason,
+                "updated_at": datetime.now(timezone.utc).isoformat(),
+            }
+            save_state_atomic(state_path, state)
+            processed += 1
+            dup_count += 1
+            since_commit += 1
+            print(f"[{processed}/{len(pending)}] dup_skipped  | {dup_reason:18s} | {rel_path[:75]}")
+            if args.git_commit and since_commit >= args.commit_every:
+                git_checkpoint(
+                    state_path,
+                    args.branch,
+                    f"chore(queue): phase1 checkpoint +{processed} paths (done={done_count}, vision={vision_count}, dup={dup_count}) [skip ci]",
+                )
+                since_commit = 0
+            continue
+
         call = call_ollama_path(args.ollama_url, args.model, rel_path, args.keep_alive, args.num_ctx)
         parsed, parse_err = parse_phase1_output(call["content"])
 
@@ -295,6 +448,8 @@ def main() -> None:
         since_commit += 1
         if status == "done":
             done_count += 1
+            # Register canonical URL immediately so duplicates later in THIS same job are skipped
+            completed_urls.setdefault(uk, url)
         else:
             vision_count += 1
 
@@ -308,7 +463,7 @@ def main() -> None:
             git_checkpoint(
                 state_path,
                 args.branch,
-                f"chore(queue): phase1 checkpoint +{processed} paths (done={done_count}, vision={vision_count}) [skip ci]",
+                f"chore(queue): phase1 checkpoint +{processed} paths (done={done_count}, vision={vision_count}, dup={dup_count}) [skip ci]",
             )
             since_commit = 0
 
@@ -316,11 +471,11 @@ def main() -> None:
         git_checkpoint(
             state_path,
             args.branch,
-            f"chore(queue): phase1 final +{processed} paths (done={done_count}, vision={vision_count}) [skip ci]",
+            f"chore(queue): phase1 final +{processed} paths (done={done_count}, vision={vision_count}, dup={dup_count}) [skip ci]",
         )
 
     elapsed_min = (time.monotonic() - start_ts) / 60.0
-    print(f"Phase 1 finished: processed={processed}, done={done_count}, needs_vision={vision_count}, elapsed={elapsed_min:.2f} min")
+    print(f"Phase 1 finished: processed={processed}, done={done_count}, needs_vision={vision_count}, dup_skipped={dup_count}, elapsed={elapsed_min:.2f} min")
 
 
 if __name__ == "__main__":

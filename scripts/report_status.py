@@ -35,6 +35,7 @@ def _compute_stats(state: dict[str, Any]) -> dict[str, Any]:
         "total_seen": len(items),
         "done_path": 0,
         "done_vision": 0,
+        "duplicate_skipped": 0,
         "needs_vision": 0,
         "vision_in_progress": 0,
         "failed": 0,
@@ -47,6 +48,8 @@ def _compute_stats(state: dict[str, Any]) -> dict[str, Any]:
         status = rec.get("status", "")
         if status == "done":
             counts["done_path"] += 1
+        elif status == "duplicate_skipped":
+            counts["duplicate_skipped"] += 1
         elif status == "vision_done":
             counts["done_vision"] += 1
             pages = (rec.get("vision") or {}).get("pages") or {}
@@ -120,6 +123,7 @@ def _write_step_summary(report: dict[str, Any]) -> None:
         f"| Total URLs seen | {c['total_seen']} |",
         f"| Done (path) | {c['done_path']} |",
         f"| Done (vision) | {c['done_vision']} |",
+        f"| Duplicate skipped (saved compute) | {c['duplicate_skipped']} |",
         f"| Pending (`needs_vision`) | {c['needs_vision']} |",
         f"| In progress (`vision_in_progress`) | {c['vision_in_progress']} |",
         f"| Failed PDFs | {c['failed']} (+{report['new_failed']} this run) |",
