@@ -34665,6 +34665,180 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T09:41:56.870843+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20VI-Semester%20Main%20&%20Backlog%20Exams,%20MayJune-2025%20Computer%20Networks.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) VI-Semester Main & Backlog Exams, MayJune-2025 Computer Networks.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:42:13.486114+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Computer%20Organization%20and%20Architecture.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) VI-Semester Main & Backlog May 2025 Computer Organization and Architecture.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:42:28.091735+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20VI-Semester%20Main%20&%20Backlog%20May-2025%20Digital%20Signal%20Processing.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) VI-Semester Main & Backlog May-2025 Digital Signal Processing.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:42:42.489506+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20VII-Semester%20Supplementary%20Examinations,%20May-2025.%20VLSI%20Design.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) VII-Semester Supplementary Examinations, May-2025. VLSI Design.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:42:57.125858+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20VII-Semester%20Supply,%20May-2025%20Microwave%20Engg.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) VII-Semester Supply, May-2025 Microwave Engg.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:43:11.803160+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20VIII-Semester%20Main%20&%20Backlog%20%20May-2025%20Satellite%20Communication%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) VIII-Semester Main & Backlog  May-2025 Satellite Communication (PE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|VIII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VIII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:43:27.230635+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20VIII-Semester%20Main%20&%20Backlog%20,%20May-2025%20Block%20chain%20Technology%20and%20its%20Applications%20(PE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) VIII-Semester Main & Backlog , May-2025 Block chain Technology and its Applications (PE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|VIII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VIII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:43:42.836518+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Image%20and%20Video%20Processing%20using%20Machine%20Learning%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) VIII-Semester Main & Backlog May-2025 Image and Video Processing using Machine Learning (PE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|VIII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VIII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:43:58.209415+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Language%20Models%20and%20Applications%20(PE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) VIII-Semester Main & Backlog May-2025 Language Models and Applications (PE-IV).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|ECE|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T09:44:13.848438+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(E.C.E.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Real%20Time%20Systems%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (E.C.E.) VIII-Semester Main & Backlog May-2025 Real Time Systems (PE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECE|VIII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VIII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T09:44:29.234335+00:00"
     }
   }
 }
