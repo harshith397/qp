@@ -54355,6 +54355,188 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T18:22:44.995736+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/MECH/II%20SEMESTER/AUGUST%202023/Engineering%20Physics,%20II%20Sem,%20Supply,%20Sept%202023%20Supply,%20Mech.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/MECH/II SEMESTER/AUGUST 2023/Engineering Physics, II Sem, Supply, Sept 2023 Supply, Mech.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|II|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:23:06.396683+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/I%20T/VII%20SEMESTER/JUNE%202023/Automata%20Languages%20and%20Computation,%20June%202023,%20VII%20Sem,%20I%20T.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/I T/VII SEMESTER/JUNE 2023/Automata Languages and Computation, June 2023, VII Sem, I T.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:23:26.279550+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/I%20T/VII%20SEMESTER/JUNE%202023/Compiler%20Construction,%20I%20T,%20VII%20Sem,%20June%202023.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/I T/VII SEMESTER/JUNE 2023/Compiler Construction, I T, VII Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:23:46.335159+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/I%20T/VII%20SEMESTER/JUNE%202023/Software%20Reuse%20Techniques,%20June%202023,%20VII%20Sem,%20I%20T.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/I T/VII SEMESTER/JUNE 2023/Software Reuse Techniques, June 2023, VII Sem, I T.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:24:06.134986+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/I%20T/VIII%20SEMESTER/JUNE%202023/Computer%20Vision,%20I%20T,%20VIII%20Sem,%20June%202023.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/I T/VIII SEMESTER/JUNE 2023/Computer Vision, I T, VIII Sem, June 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:24:26.147286+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/I%20T/VIII%20SEMESTER/JUNE%202023/Natural%20Langauge%20Processing,%20I%20T,%20VIII%20Sem,%20June%202023.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/I T/VIII SEMESTER/JUNE 2023/Natural Langauge Processing, I T, VIII Sem, June 2023.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT,V|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T18:24:46.095816+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FOURTH%20YEAR/I%20T/VIII%20SEMESTER/JUNE%202023/Natural%20Language%20Processing,%20I%20T,%20June%202023,%20VIII%20Sem.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FOURTH YEAR/I T/VIII SEMESTER/JUNE 2023/Natural Language Processing, I T, June 2023, VIII Sem.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VIII|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VIII",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:25:06.263930+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CIVIL/III%20SEMESTER/AUGUST%202023/Green%20Buildings,%20III%20Sem,%20Supply,%20Aug%202023,%20Civil.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CIVIL/III SEMESTER/AUGUST 2023/Green Buildings, III Sem, Supply, Aug 2023, Civil.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|III|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "III",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:25:26.644331+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CIVIL/III%20SEMESTER/AUGUST%202023/Human%20Values%20and%20Professional%20Ethics-II,%20Civil,%20III%20Sem,%20July%202023.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CIVIL/III SEMESTER/AUGUST 2023/Human Values and Professional Ethics-II, Civil, III Sem, July 2023.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|III|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "III",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:25:46.900103+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CIVIL/III%20SEMESTER/AUGUST%202023/Matrix%20Theory%20and%20Vector%20Calculus,%20III%20Sem,%20Civil,%20Aug%202023%20Supply.pdf": {
+      "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CIVIL/III SEMESTER/AUGUST 2023/Matrix Theory and Vector Calculus, III Sem, Civil, Aug 2023 Supply.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|III|2023",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "III",
+        "year": 2023
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T18:26:07.106918+00:00"
     }
   }
 }
