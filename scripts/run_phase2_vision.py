@@ -64,9 +64,9 @@ Output format — EXACTLY one line and nothing else:
 
 Field rules (use UNIDENTIFIED for ANY missing/unreadable field; never guess):
 - PROGRAMME: "BE" (B.E./B.Tech.) or "ME" (M.E./M.Tech.). Merge M.Tech. into "ME".
-- DEPT: uppercase short codes (e.g. CSE, AIML, ECE, EEE, MECH, CIVIL, IT). Remove dots (e.g. C.S.E. -> CSE, Mech. Engg. -> MECH). Comma-separated for multiple. Use ALL for all branches.
+- DEPT: use exact uppercase BE codes CIVIL, CSE, AIML (also CSM/CSE-AIML/AI&ML), ECE, EEE, IT (also I T / I.T.), MECH (also Mech. Engg.). Comma-separated for multiple. Use ALL for Open Electives (OE, OE-I..IV) or all branches.
 - SEMESTER: Roman numeral I, II, III, IV, V, VI, VII, or VIII (convert 1-8; ignore codes after SEM).
-- YEAR: 4-digit exam calendar year (e.g. 2023, 2024). Do NOT confuse with year of study.
+- YEAR: 4-digit exam calendar year (e.g. 2023, 2024, 2025). If TWO exam years appear (e.g. Dec-2024 Jan-2025), pick the LATER year (2025). Do NOT confuse with year of study.
 - SUBJECT: exact subject title from the header (no pipes "|")."""
 
 SYSTEM_PROMPT_PAGE_TEXT = SYSTEM_PROMPT_PAGE_VISION.replace(
@@ -201,9 +201,14 @@ def parse_page_output(raw_text: str) -> dict[str, Any]:
     if raw_depts.strip().upper() in UNKNOWN_TOKENS:
         depts = ["UNIDENTIFIED"]
     else:
-        norm_d = re.sub(r"\.", "", raw_depts)
+        norm_d = re.sub(r"\bI\s*\.?\s*T\s*\.?\b", "IT", raw_depts, flags=re.IGNORECASE)
+        norm_d = re.sub(r"\bCSM\b", "AIML", norm_d, flags=re.IGNORECASE)
+        norm_d = re.sub(r"\.", "", norm_d)
         norm_d = re.sub(r"\bMECH(?:ANICAL)?\s*ENGG?\b", "MECH", norm_d, flags=re.IGNORECASE)
-        depts = normalize_departments(norm_d) or ["UNIDENTIFIED"]
+        cleaned_parts = [pt.strip() for pt in re.split(r"[,;/]+", norm_d) if pt.strip() and pt.strip().upper() not in {"I", "T"}]
+        depts = normalize_departments(",".join(cleaned_parts)) if cleaned_parts else ["UNIDENTIFIED"]
+        if depts is None:
+            depts = ["UNIDENTIFIED"]
 
     sem = "UNIDENTIFIED" if raw_sem.strip().upper() in UNKNOWN_TOKENS else (normalize_semester(raw_sem) or "UNIDENTIFIED")
     year: Any = "UNIDENTIFIED" if raw_year.strip().upper() in UNKNOWN_TOKENS else (normalize_year(raw_year) or "UNIDENTIFIED")
