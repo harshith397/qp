@@ -4904,11 +4904,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-28T23:47:57.849736+00:00",
+      "updated_at": "2026-12-28T23:53:41.552914+00:00",
       "pdf_sha256": "6610e0652eeb83112ab68d437cddff6b75787c83d20be16dba7afccbf6890b42",
       "vision": {
         "total_pages": 27,
-        "next_page": 21,
+        "next_page": 26,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -5092,6 +5092,58 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 67247.5
+          },
+          "21": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 66792.5
+          },
+          "22": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "EEE",
+              "ECE",
+              "MECH"
+            ],
+            "semester": "I",
+            "year": 2023,
+            "subject": "English Language & Communication",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|EEE,ECE,MECH|I|2023|English Language & Communication",
+            "wall_ms": 70261.8
+          },
+          "23": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 67258.5
+          },
+          "24": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 66797.0
+          },
+          "25": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CSE",
+              "AIML"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Design and Analysis of Algorithms",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CSE,AIML|IV|2023|Design and Analysis of Algorithms",
+            "wall_ms": 70579.5
           }
         }
       }
