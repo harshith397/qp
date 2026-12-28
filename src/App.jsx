@@ -9,6 +9,26 @@ function semSortKey(s) {
   return idx === -1 ? 99 : idx;
 }
 
+function splitPathAndName(row) {
+  const rawPath = (row.path || "").replace(/^BE\//i, "");
+  const slashIdx = rawPath.lastIndexOf("/");
+  const folder =
+    slashIdx === -1
+      ? ""
+      : rawPath
+          .slice(0, slashIdx)
+          .split("/")
+          .filter(Boolean)
+          .join(" / ");
+  const filename =
+    row.source === "vision" && row.title
+      ? `${row.title}${row.pages ? ` (${row.pages})` : ""}`
+      : slashIdx === -1
+        ? row.title || rawPath
+        : rawPath.slice(slashIdx + 1);
+  return { folder, filename };
+}
+
 function formatUpdated(iso) {
   if (!iso) return "";
   try {
@@ -353,23 +373,22 @@ export default function App() {
         </div>
       ) : (
         <ul className="vce-paper-list" style={{ animation: "fadeIn 0.3s ease" }}>
-          {visibleRows.map((row) => (
-            <li key={row.key || row.url} className="vce-paper-item">
-              <a
-                href={row.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="vce-paper-link"
-              >
-                <span className="vce-paper-path">{row.path || row.title}</span>
-                <span className="vce-paper-meta">
-                  {view === "indexed"
-                    ? `${row.programme} · ${row.department} · Sem ${row.semester}${row.year ? ` · ${row.year}` : ""}`
-                    : "Unidentified"}
-                </span>
-              </a>
-            </li>
-          ))}
+          {visibleRows.map((row) => {
+            const { folder, filename } = splitPathAndName(row);
+            return (
+              <li key={row.key || row.url} className="vce-paper-item">
+                <a
+                  href={row.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="vce-paper-link"
+                >
+                  {folder && <span className="vce-paper-folder">{folder}</span>}
+                  <span className="vce-paper-name">{filename}</span>
+                </a>
+              </li>
+            );
+          })}
         </ul>
       )}
 
