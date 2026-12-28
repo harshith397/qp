@@ -59781,6 +59781,186 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T17:09:58.370997+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(Civil%20Engg.)%20II-Semester%20Main%20&%20Backlog%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Building%20Materials%20and%20Construction.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (Civil Engg.) II-Semester Main & Backlog Examinations, JuneJuly-2026 – Building Materials and Construction.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|II|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "II",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:10:13.262951+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(Civil%20Engg.)%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Programming%20for%20Civil%20Engineering%20(R-22%20to%20R-24).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (Civil Engg.) III-Semester Supplementary Examinations, JuneJuly-2026 – Programming for Civil Engineering (R-22 to R-24).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|III|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "III",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:10:26.734476+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(Civil%20Engg.)%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Strength%20of%20Materials-I.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (Civil Engg.) III-Semester Supplementary Examinations, JuneJuly-2026 – Strength of Materials-I.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|III|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "III",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:10:39.895577+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(Civil%20Engg.)%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Surveying.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (Civil Engg.) III-Semester Supplementary Examinations, JuneJuly-2026 – Surveying.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|III|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "III",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:10:53.150096+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(Civil%20Engg.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Concrete%20Technology.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (Civil Engg.) IV-Semester Advanced Supplementary Examinations, July-2026 – Concrete Technology.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:11:06.365935+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(Civil%20Engg.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Principles%20of%20Data%20Structures%20for%20Civil%20Engineering.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (Civil Engg.) IV-Semester Advanced Supplementary Examinations, July-2026 – Principles of Data Structures for Civil Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:11:19.815233+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(Civil%20Engg.)%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Concrete%20Technology.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (Civil Engg.) IV-Semester Main & Backlog Examinations, MayJune-2026 – Concrete Technology.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:11:33.134404+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(Civil%20Engg.)%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Fluid%20Mechanics.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (Civil Engg.) IV-Semester Main & Backlog Examinations, MayJune-2026 – Fluid Mechanics.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:11:46.453914+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(Civil%20Engg.)%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Principles%20of%20Data%20Structures%20for%20Civil%20Engineering.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (Civil Engg.) IV-Semester Main & Backlog Examinations, MayJune-2026 – Principles of Data Structures for Civil Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:11:59.975999+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(Civil%20Engg.)%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Strength%20of%20Materials-II.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (Civil Engg.) IV-Semester Main & Backlog Examinations, MayJune-2026 – Strength of Materials-II.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:12:13.310728+00:00"
     }
   }
 }
