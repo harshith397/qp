@@ -63472,6 +63472,129 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T17:57:36.833977+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Economics%20and%20Finance%20for%20Engineers%20(R-23)%20(Common%20for%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Economics and Finance for Engineers (R-23) (Common for CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|V|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "V",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:57:52.379568+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Full%20Stack%20Web%20Development%20(Common%20for%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Full Stack Web Development (Common for CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|V|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "V",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:58:06.363900+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Modeling%20and%20Simulation%20of%20Basic%20Photovoltaic%20Systems%20(OE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Modeling and Simulation of Basic Photovoltaic Systems (OE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|V|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "V",
+        "year": 2026
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T17:58:35.525737+00:00",
+      "first_raw": "BE|CSE|V|2026",
+      "first_reasons": [
+        "dept_not_in_path(CSE)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Skill%20Development%20Course-V%20Communication%20Skills%20in%20English-II%20(Common%20for%20All).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-V Communication Skills in English-II (Common for All).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|V|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2026
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T17:58:48.835686+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20V-Semester%20Supplementary%20Examinations,%20JunJul-2026%20%E2%80%93%20Design%20Thinking%20(Common%20for%20Civil,%20CSE,%20AIML%20&%20IT).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. V-Semester Supplementary Examinations, JunJul-2026 – Design Thinking (Common for Civil, CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL,CSE,AIML,IT|V|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:59:04.000499+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20VI-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Skill%20Development%20Course-VIII%20Verbal%20Ability%20(Common%20for%20All).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. VI-Semester Advanced Supplementary Examinations, July-2026 – Skill Development Course-VIII Verbal Ability (Common for All).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|VI|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "VI",
+        "year": 2026
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T17:59:17.467088+00:00"
     }
   }
 }
