@@ -57553,6 +57553,234 @@
         "missing_departments",
         "semester_not_in_path(II)"
       ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-29012025%20M.E/ME%20MTech%20I%20&%20III%20Semester%20Main%20Exams-January%20and%20February%202024-1.pdf": {
+      "path": "Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-29012025 M.E/ME MTech I & III Semester Main Exams-January and February 2024-1.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "ME|UNIDENTIFIED|I,III|2024",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": 2024
+      },
+      "reasons": [
+        "missing_departments",
+        "missing_semester"
+      ],
+      "updated_at": "2026-12-28T19:33:22.327692+00:00",
+      "first_raw": "ME|UNIDENTIFIED|II|2024",
+      "first_reasons": [
+        "missing_departments",
+        "semester_not_in_path(II)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-29012025%20M.E/ME%20MTech%20I%20&%20III%20Semester%20Main%20Exams-January%20and%20February%202024-2.pdf": {
+      "path": "Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-29012025 M.E/ME MTech I & III Semester Main Exams-January and February 2024-2.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "ME|UNIDENTIFIED|I,III|2024",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": 2024
+      },
+      "reasons": [
+        "missing_departments",
+        "missing_semester"
+      ],
+      "updated_at": "2026-12-28T19:34:05.224299+00:00",
+      "first_raw": "ME|UNIDENTIFIED|II|2024",
+      "first_reasons": [
+        "missing_departments",
+        "semester_not_in_path(II)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-29012025%20M.E/ME%20MTech%20I%20&%20III%20Semester%20Main%20Exams-January%20and%20February%202024-Final-29012025.pdf": {
+      "path": "Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-29012025 M.E/ME MTech I & III Semester Main Exams-January and February 2024-Final-29012025.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "ME|UNIDENTIFIED|I,III|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments",
+        "missing_semester"
+      ],
+      "updated_at": "2026-12-28T19:34:48.695532+00:00",
+      "first_raw": "ME|UNIDENTIFIED|II|2025",
+      "first_reasons": [
+        "missing_departments",
+        "semester_not_in_path(II)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-29012025%20M.E/ME%20MTech%20I%20&%20III%20Semester%20Main%20Exams-January%20and%20February%202024.pdf": {
+      "path": "Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-29012025 M.E/ME MTech I & III Semester Main Exams-January and February 2024.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "ME|UNIDENTIFIED|I,III|2024",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "UNIDENTIFIED",
+        "year": 2024
+      },
+      "reasons": [
+        "missing_departments",
+        "missing_semester"
+      ],
+      "updated_at": "2026-12-28T19:35:31.313159+00:00",
+      "first_raw": "ME|UNIDENTIFIED|II|2024",
+      "first_reasons": [
+        "missing_departments",
+        "semester_not_in_path(II)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-29012025%20M.E/ME%20MTech%20II%20Semester%20Main%20Exams-September-2022.pdf": {
+      "path": "Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-29012025 M.E/ME MTech II Semester Main Exams-September-2022.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "ME|UNIDENTIFIED|II|2022",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2022
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T19:35:49.788517+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-31012025/BE%20III-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025.pdf": {
+      "path": "Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-31012025/BE III-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T19:36:08.773115+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-31012025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025.pdf": {
+      "path": "Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-31012025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T19:36:27.739919+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-31012025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025.pdf": {
+      "path": "Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-31012025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T19:36:46.865364+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20III-Semester%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Discrete%20Mathematics%20(R-19%20to%20R-22).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-08042025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. III-Semester Backlog Examinations, Dec.-2024 Jan-2025. Discrete Mathematics (R-19 to R-22).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|III|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "III",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T19:37:07.425021+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-08042025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20III-Semester%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Discrete%20Mathematics%20(R-19%20to%20R-22-1.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-08042025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. III-Semester Backlog Examinations, Dec.-2024 Jan-2025. Discrete Mathematics (R-19 to R-22-1.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T19:37:54.189382+00:00",
+      "first_raw": "BE|CSE|V|2025",
+      "first_reasons": [
+        "dept_not_in_path(CSE)"
+      ]
     }
   }
 }
