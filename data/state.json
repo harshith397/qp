@@ -52600,6 +52600,190 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T15:04:38.243306+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-31012025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(E.E.E.)%20VII-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025%20Digital%20Signal%20Processing-1.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-31012025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (E.E.E.) VII-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025 Digital Signal Processing-1.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T15:04:58.497224+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-31012025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(E.E.E.)%20VII-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025%20Digital%20Signal%20Processing.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-31012025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (E.E.E.) VII-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025 Digital Signal Processing.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T15:05:16.959346+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-31012025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(E.E.E.)%20VII-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025%20Power%20System%20Operation%20Control-1.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-31012025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (E.E.E.) VII-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025 Power System Operation Control-1.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T15:05:35.641177+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-31012025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(E.E.E.)%20VII-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025%20Power%20System%20Operation%20Control.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-31012025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (E.E.E.) VII-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025 Power System Operation Control.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T15:05:54.174144+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-31012025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(I.T.)%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025,%20Operating%20Systems.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-31012025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (I.T.) V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025, Operating Systems.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T15:06:12.454838+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-31012025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(I.T.)%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Artificial%20Intelligence%20and%20Machine%20Learning-1.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-31012025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (I.T.) V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Artificial Intelligence and Machine Learning-1.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T15:06:31.119400+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-31012025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(I.T.)%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Artificial%20Intelligence%20and%20Machine%20Learning.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-31012025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (I.T.) V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Artificial Intelligence and Machine Learning.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T15:06:49.526019+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-31012025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(I.T.)%20VII-Semester%20Main%20&%20Backlog%20Examinations,%20Dec%202024%20Jan-2025,%20Digital%20Image%20and%20Video%20Processing%20(PE-I).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-31012025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (I.T.) VII-Semester Main & Backlog Examinations, Dec 2024 Jan-2025, Digital Image and Video Processing (PE-I).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T15:07:08.446247+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-31012025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(I.T.)%20VII-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025%20Automata%20Theory%20and%20Compiler%20Design.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-31012025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (I.T.) VII-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025 Automata Theory and Compiler Design.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T15:07:27.029695+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-31012025/BE%20VII-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20(I.T.)%20VII-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Cyber%20Security-1.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-31012025/BE VII-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. (I.T.) VII-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Cyber Security-1.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T15:07:45.619140+00:00"
     }
   }
 }
