@@ -53978,6 +53978,205 @@
         "missing_year"
       ],
       "updated_at": "2026-12-28T15:29:28.712153+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2026%20Papers-23122025%20OK-Completed/B.E.%20(I.T.)%20VI-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2025%20Embedded%20Systems%20and%20IoT.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 26 Papers-23122025 OK-Completed/B.E. (I.T.) VI-Semester Main & Backlog Examinations, MayJune-2025 Embedded Systems and IoT.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T15:29:46.764861+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2026%20Papers-23122025%20OK-Completed/B.E.%20(LT.)%20VI-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2025%20Embedded%20System%3B%20and%20IoT.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 26 Papers-23122025 OK-Completed/B.E. (LT.) VI-Semester Main & Backlog Examinations, MayJune-2025 Embedded System; and IoT.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T15:30:25.670764+00:00",
+      "first_raw": "BE|CSE|VI|2025",
+      "first_reasons": [
+        "dept_not_in_path(CSE)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2026%20Papers-23122025%20OK-Completed/B.E.%20(Mech.%20Engg)%20VI-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2025%20Metrology%20&%20Instrumentation.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 26 Papers-23122025 OK-Completed/B.E. (Mech. Engg) VI-Semester Main & Backlog Examinations, MayJune-2025 Metrology & Instrumentation.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T15:30:42.553983+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2026%20Papers-23122025%20OK-Completed/B.E.(E.C.E.)%20VI-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2025%20Control%20Systems%20Engineering.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 26 Papers-23122025 OK-Completed/B.E.(E.C.E.) VI-Semester Main & Backlog Examinations, MayJune-2025 Control Systems Engineering.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T15:30:59.022139+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2027%20Papers-23122025%20OK-Completed/B.E.%20(C.S.E.-AIML)%20VIII-Semester%20Main%20&%20Backlog%20May-2025Cyber%20Security%20(PE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 27 Papers-23122025 OK-Completed/B.E. (C.S.E.-AIML) VIII-Semester Main & Backlog May-2025Cyber Security (PE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|VIII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "VIII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T15:31:16.333962+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2027%20Papers-23122025%20OK-Completed/B.E.%20(C.S.F.-AIML)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Cyber%20Security%20(PE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 27 Papers-23122025 OK-Completed/B.E. (C.S.F.-AIML) VIII-Semester Main & Backlog May-2025 Cyber Security (PE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|AIML|VIII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VIII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T15:31:33.050472+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2027%20Papers-23122025%20OK-Completed/B.E.%20(Civil%20Engg.)%20VIII-Semester%20Main%20&%20Backlog%20%20May-2025%20Pre-Stressed%20Concrete%20(PE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 27 Papers-23122025 OK-Completed/B.E. (Civil Engg.) VIII-Semester Main & Backlog  May-2025 Pre-Stressed Concrete (PE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|VIII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VIII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T15:31:49.904239+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2027%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20VIII-Semester%20Main%20&%20Backlog%20,%20May-2025%20Block%20chain%20Technology%20and%20its%20Applications%20(PE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 27 Papers-23122025 OK-Completed/B.E. (E.C.E.) VIII-Semester Main & Backlog , May-2025 Block chain Technology and its Applications (PE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|VIII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VIII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T15:32:06.569372+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2027%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Language%20Models%20and%20Applications%20(PE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 27 Papers-23122025 OK-Completed/B.E. (E.C.E.) VIII-Semester Main & Backlog May-2025 Language Models and Applications (PE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|VIII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VIII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T15:32:23.046292+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2027%20Papers-23122025%20OK-Completed/B.E.%20(E.E.E.)%20VII-Semester%20Supple,%20May-2025.%20Switchgear%20and%20Protection.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 27 Papers-23122025 OK-Completed/B.E. (E.E.E.) VII-Semester Supple, May-2025. Switchgear and Protection.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T15:32:39.158177+00:00"
     }
   }
 }
