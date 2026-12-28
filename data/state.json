@@ -31428,6 +31428,186 @@
         "dept_not_in_path(ELECTRICAL)"
       ],
       "updated_at": "2026-12-28T08:50:33.921233+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-08042025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec%202024%20Jan-2025.%20Transform%20Techniques%20(OE-III)-1.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-08042025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. V-Semester Main & Backlog Examinations, Dec 2024 Jan-2025. Transform Techniques (OE-III)-1.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ELECTRICAL|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ELECTRICAL"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ELECTRICAL)"
+      ],
+      "updated_at": "2026-12-28T08:50:52.782058+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-08042025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec%202024%20Jan-2025.%20Transform%20Techniques%20(OE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-08042025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. V-Semester Main & Backlog Examinations, Dec 2024 Jan-2025. Transform Techniques (OE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ELECTRICAL|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ELECTRICAL"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ELECTRICAL)"
+      ],
+      "updated_at": "2026-12-28T08:51:10.417479+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-08042025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.%20-2024%20Jan-2025,%20Introduction%20to%20Robotics%20(OE-III)-1.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-08042025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. V-Semester Main & Backlog Examinations, Dec. -2024 Jan-2025, Introduction to Robotics (OE-III)-1.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|MECH|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(MECH)"
+      ],
+      "updated_at": "2026-12-28T08:51:27.089537+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-08042025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.%20-2024%20Jan-2025,%20Introduction%20to%20Robotics%20(OE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-08042025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. V-Semester Main & Backlog Examinations, Dec. -2024 Jan-2025, Introduction to Robotics (OE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T08:51:44.175368+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-08042025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-%202025.%20Introduction%20to%20Robotics%20(OE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-08042025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. V-Semester Main & Backlog Examinations, Dec.-2024 Jan- 2025. Introduction to Robotics (OE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(CSE)"
+      ],
+      "updated_at": "2026-12-28T08:52:01.106627+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-08042025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025,%20Drives%20and%20Control%20Systems%20for%20Robotics%20(OE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-08042025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025, Drives and Control Systems for Robotics (OE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|MECH|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(MECH)"
+      ],
+      "updated_at": "2026-12-28T08:52:17.936329+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-08042025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025,%20lime%20Drives%20and%20Control%20Systems%20for%20Robotics%20(OE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-08042025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025, lime Drives and Control Systems for Robotics (OE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|MECH|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(MECH)"
+      ],
+      "updated_at": "2026-12-28T08:52:35.012521+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-08042025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Basics%20of%20Entrepreneurship%20(OE-III)-1.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-08042025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Basics of Entrepreneurship (OE-III)-1.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ENTREPRENEURSHIP|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T08:52:53.298848+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-08042025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Basics%20of%20Entrepreneurship%20(OE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-08042025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Basics of Entrepreneurship (OE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ENTREPRENEURSHIP|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T08:53:11.425553+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-08042025/BE%20V-Sem%20Main%20Backlog%20Examinations-Dec-2024%20Jan-2025-31012025-21032025/B.E.%20V-Semester%20Main%20&%20Backlog%20Examinations,%20Dec.-2024%20Jan-2025.%20Design%20Thinking%20(OE-III)-1.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-08042025/BE V-Sem Main Backlog Examinations-Dec-2024 Jan-2025-31012025-21032025/B.E. V-Semester Main & Backlog Examinations, Dec.-2024 Jan-2025. Design Thinking (OE-III)-1.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(CSE)"
+      ],
+      "updated_at": "2026-12-28T08:53:28.292586+00:00"
     }
   }
 }
