@@ -54559,6 +54559,201 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T15:38:13.461929+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2029%20Papers-23122025%20OK-Completed/B.E.%20(CSE.-AIML)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Data%20Mining%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 29 Papers-23122025 OK-Completed/B.E. (CSE.-AIML) VIII-Semester Main & Backlog May-2025 Data Mining (PE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|VIII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "VIII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T15:38:31.997274+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2029%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20VIII-Semester%20Main%20&%20Backlog%20%20May-2025%20Satellite%20Communication%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 29 Papers-23122025 OK-Completed/B.E. (E.C.E.) VIII-Semester Main & Backlog  May-2025 Satellite Communication (PE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|VIII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VIII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T15:38:48.364790+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2029%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Image%20and%20Video%20Processing%20using%20Machine%20Learning%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 29 Papers-23122025 OK-Completed/B.E. (E.C.E.) VIII-Semester Main & Backlog May-2025 Image and Video Processing using Machine Learning (PE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|VIII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VIII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T15:39:05.022244+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2029%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Real%20Time%20Systems%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 29 Papers-23122025 OK-Completed/B.E. (E.C.E.) VIII-Semester Main & Backlog May-2025 Real Time Systems (PE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|VIII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VIII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T15:39:21.426131+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2029%20Papers-23122025%20OK-Completed/B.E.%20(E.E.E.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Switched%20Mode%20Power%20Conversion%20(PE-III)-Dupliate%202.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 29 Papers-23122025 OK-Completed/B.E. (E.E.E.) VIII-Semester Main & Backlog May-2025 Switched Mode Power Conversion (PE-III)-Dupliate 2.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|VIII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VIII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T15:39:37.874290+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2029%20Papers-23122025%20OK-Completed/B.E.%20(E.E.E.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Switched%20Mode%20Power%20Conversion%20(PE-III)-Duplicate%201.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 29 Papers-23122025 OK-Completed/B.E. (E.E.E.) VIII-Semester Main & Backlog May-2025 Switched Mode Power Conversion (PE-III)-Duplicate 1.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|VIII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VIII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T15:39:54.530210+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2029%20Papers-23122025%20OK-Completed/B.E.%20(E.E.E.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Switched%20Mode%20Power%20Conversion%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 29 Papers-23122025 OK-Completed/B.E. (E.E.E.) VIII-Semester Main & Backlog May-2025 Switched Mode Power Conversion (PE-III).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|VIII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VIII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T15:40:11.115417+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2029%20Papers-23122025%20OK-Completed/B.E.%20(I.T.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Computer%20Vision%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 29 Papers-23122025 OK-Completed/B.E. (I.T.) VIII-Semester Main & Backlog May-2025 Computer Vision (PE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T15:40:27.514653+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2029%20Papers-23122025%20OK-Completed/B.E.%20(I.T.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Software%20Project%20Management%20(PE-III)-Duplicate.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 29 Papers-23122025 OK-Completed/B.E. (I.T.) VIII-Semester Main & Backlog May-2025 Software Project Management (PE-III)-Duplicate.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T15:40:44.012731+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2029%20Papers-23122025%20OK-Completed/B.E.%20(I.T.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Software%20Project%20Management%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 29 Papers-23122025 OK-Completed/B.E. (I.T.) VIII-Semester Main & Backlog May-2025 Software Project Management (PE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T15:41:00.448099+00:00"
     }
   }
 }
