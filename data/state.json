@@ -54754,6 +54754,202 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T15:41:00.448099+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2029%20Papers-23122025%20OK-Completed/B.E.%20(Mech.%20Engg.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Product%20Design%20and%20Development%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 29 Papers-23122025 OK-Completed/B.E. (Mech. Engg.) VIII-Semester Main & Backlog May-2025 Product Design and Development (PE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T15:41:19.462821+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2029%20Papers-23122025%20OK-Completed/B.E.%20(Mech.%20Engg.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Renewable%20Energy%20Systems%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 29 Papers-23122025 OK-Completed/B.E. (Mech. Engg.) VIII-Semester Main & Backlog May-2025 Renewable Energy Systems (PE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T15:41:36.209972+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2030%20Papers-23122025%20OK-Completed/B.E.%20(Civil%20Engg.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Advanced%20Structural%20Analysis%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 30 Papers-23122025 OK-Completed/B.E. (Civil Engg.) VIII-Semester Main & Backlog May-2025 Advanced Structural Analysis (PE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T15:41:53.015720+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2030%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20VI-Semester%20Backlog%20May-2025%20Microprocessors%20and%20Microcontrollers.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 30 Papers-23122025 OK-Completed/B.E. (E.C.E.) VI-Semester Backlog May-2025 Microprocessors and Microcontrollers.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T15:42:09.081737+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2030%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Digital%20Signal%20Processing-Duplicate.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 30 Papers-23122025 OK-Completed/B.E. (E.C.E.) VI-Semester Main & Backlog May 2025 Digital Signal Processing-Duplicate.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T15:42:25.411652+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2030%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20VI-Semester%20Main%20&%20Backlog%20May-2025%20Digital%20Signal%20Processing.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 30 Papers-23122025 OK-Completed/B.E. (E.C.E.) VI-Semester Main & Backlog May-2025 Digital Signal Processing.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T15:42:41.646801+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2030%20Papers-23122025%20OK-Completed/B.E.%20(E.C.EHonours)%20VI-Semester%20Main%20May-2025%20Advanced%20System%20Design.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 30 Papers-23122025 OK-Completed/B.E. (E.C.EHonours) VI-Semester Main May-2025 Advanced System Design.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ECE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ECE)"
+      ],
+      "updated_at": "2026-12-28T15:43:19.798624+00:00",
+      "first_raw": "BE|ECE|VI|2025",
+      "first_reasons": [
+        "dept_not_in_path(ECE)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2030%20Papers-23122025%20OK-Completed/B.E.%20(E.E.E.)%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Power%20Systems-II.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 30 Papers-23122025 OK-Completed/B.E. (E.E.E.) VI-Semester Main & Backlog May 2025 Power Systems-II.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T15:43:35.836792+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2030%20Papers-23122025%20OK-Completed/B.E.%20(Mech.%20Engg.)%20VIII-Semester%20Main%20&%20Backlog%20May-2025%20Product%20Design%20and%20Development%20(PE-III).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 30 Papers-23122025 OK-Completed/B.E. (Mech. Engg.) VIII-Semester Main & Backlog May-2025 Product Design and Development (PE-III).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|VIII|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VIII",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T15:43:52.599079+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2030%20Papers-23122025%20OK-Completed/B.E.%20(Minor)%20VI-Semester%20Main%20May%202025%20Database%20Management%20Systems-Duplicate%201.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 30 Papers-23122025 OK-Completed/B.E. (Minor) VI-Semester Main May 2025 Database Management Systems-Duplicate 1.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T15:44:30.721450+00:00",
+      "first_raw": "BE|CSE|VI|2025",
+      "first_reasons": [
+        "dept_not_in_path(CSE)"
+      ]
     }
   }
 }
