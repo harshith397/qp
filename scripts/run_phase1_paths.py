@@ -72,6 +72,35 @@ def is_pdf_url(url: str) -> bool:
     return urllib.parse.unquote(parsed.path).lower().endswith(".pdf")
 
 
+def canonical_url_key(url: str) -> str:
+    parsed = urllib.parse.urlsplit(url.strip())
+    path = re.sub(r"/{2,}", "/", urllib.parse.unquote(parsed.path)).strip().lower()
+    return f"{parsed.netloc.lower()}{path}"
+
+
+def filename_dedup_key(path: str) -> str | None:
+    """Return normalized filename ONLY if it contains a 4-digit year (avoids merging generic names like 'Machine Learning.pdf' across years)."""
+    fname = path.rsplit("/", 1)[-1].strip().lower()
+    fname = re.sub(r"\s+", " ", fname)
+    if re.search(r"\b(?:199|20\d)\d\b", fname):
+        return fname
+    return None
+
+
+def build_completed_lookup(items: dict[str, Any]) -> tuple[dict[str, str], dict[str, str]]:
+    """Build (completed_url_keys -> url, completed_filename_keys -> url) from successful items ONLY."""
+    url_map: dict[str, str] = {}
+    fname_map: dict[str, str] = {}
+    for u, rec in items.items():
+        if rec.get("status") not in {"done", "vision_done"}:
+            continue
+        url_map.setdefault(canonical_url_key(u), u)
+        fk = filename_dedup_key(rec.get("path") or u)
+        if fk:
+            fname_map.setdefault(fk, u)
+    return url_map, fname_map
+
+
 def normalize_prog_merged(raw: str) -> str | None:
     cleaned = re.sub(r"[\s.]", "", raw).upper()
     if cleaned in UNKNOWN_TOKENS:
@@ -259,7 +288,10 @@ def main() -> None:
     processed = 0
     done_count = 0
     vision_count = 0
+    dup_count = 0
     since_commit = 0
+
+    completed_urls, completed_fnames = build_completed_lookup(items)
 
     for entry in pending:
         if time.monotonic() >= deadline:
@@ -268,6 +300,43 @@ def main() -> None:
 
         url = entry["url"]
         rel_path = entry["path"]
+
+        # Safety check: skip ONLY if already successfully completed (done / vision_done)
+        # Never skip because of an earlier needs_vision/failed copy — this copy might be clearer!
+        uk = canonical_url_key(url)
+        fk = filename_dedup_key(rel_path)
+        dup_of = None
+        dup_reason = None
+        if uk in completed_urls:
+            dup_of = completed_urls[uk]
+            dup_reason = "url"
+        elif fk and fk in completed_fnames:
+            dup_of = completed_fnames[fk]
+            dup_reason = "filename_with_year"
+
+        if dup_of is not None:
+            items[url] = {
+                "path": rel_path,
+                "status": "duplicate_skipped",
+                "source": "dedup",
+                "duplicate_of": dup_of,
+                "dedup_reason": dup_reason,
+                "updated_at": datetime.now(timezone.utc).isoformat(),
+            }
+            save_state_atomic(state_path, state)
+            processed += 1
+            dup_count += 1
+            since_commit += 1
+            print(f"[{processed}/{len(pending)}] dup_skipped  | {dup_reason:18s} | {rel_path[:75]}")
+            if args.git_commit and since_commit >= args.commit_every:
+                git_checkpoint(
+                    state_path,
+                    args.branch,
+                    f"chore(queue): phase1 checkpoint +{processed} paths (done={done_count}, vision={vision_count}, dup={dup_count}) [skip ci]",
+                )
+                since_commit = 0
+            continue
+
         call = call_ollama_path(args.ollama_url, args.model, rel_path, args.keep_alive, args.num_ctx)
         parsed, parse_err = parse_phase1_output(call["content"])
 
@@ -295,6 +364,10 @@ def main() -> None:
         since_commit += 1
         if status == "done":
             done_count += 1
+            # Register immediately so duplicates later in THIS same job are skipped
+            completed_urls.setdefault(uk, url)
+            if fk:
+                completed_fnames.setdefault(fk, url)
         else:
             vision_count += 1
 
@@ -308,7 +381,7 @@ def main() -> None:
             git_checkpoint(
                 state_path,
                 args.branch,
-                f"chore(queue): phase1 checkpoint +{processed} paths (done={done_count}, vision={vision_count}) [skip ci]",
+                f"chore(queue): phase1 checkpoint +{processed} paths (done={done_count}, vision={vision_count}, dup={dup_count}) [skip ci]",
             )
             since_commit = 0
 
@@ -316,11 +389,11 @@ def main() -> None:
         git_checkpoint(
             state_path,
             args.branch,
-            f"chore(queue): phase1 final +{processed} paths (done={done_count}, vision={vision_count}) [skip ci]",
+            f"chore(queue): phase1 final +{processed} paths (done={done_count}, vision={vision_count}, dup={dup_count}) [skip ci]",
         )
 
     elapsed_min = (time.monotonic() - start_ts) / 60.0
-    print(f"Phase 1 finished: processed={processed}, done={done_count}, needs_vision={vision_count}, elapsed={elapsed_min:.2f} min")
+    print(f"Phase 1 finished: processed={processed}, done={done_count}, needs_vision={vision_count}, dup_skipped={dup_count}, elapsed={elapsed_min:.2f} min")
 
 
 if __name__ == "__main__":
