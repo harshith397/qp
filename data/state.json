@@ -36014,6 +36014,176 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T10:02:25.772926+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(IT)%20VII-Semester%20Supplementary%20Exams,%20May-2025%20Digital%20Image%20and%20Video%20Processing.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (IT) VII-Semester Supplementary Exams, May-2025 Digital Image and Video Processing.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|IT|VII|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VII",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T10:02:42.096852+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(IT.)%20II-Semester%20Main%20&%20Backlog%20July-2025%20Basic%20Electronics.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (IT.) II-Semester Main & Backlog July-2025 Basic Electronics.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T10:02:57.089366+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(IT.)%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2025%20Full%20Stack%20Development.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (IT.) IV-Semester Main & Backlog Examinations, MayJune-2025 Full Stack Development.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T10:03:12.122192+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(IT.)%20IV-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Computer%20Organization.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (IT.) IV-Semester Main & Backlog Exams, May June-2025 Computer Organization.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T10:03:26.916833+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(IT.)%20IV-Semester%20Main%20&%20Backlog%20Exams,%20MayJune-2025%20Full%20Stack%20Development.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (IT.) IV-Semester Main & Backlog Exams, MayJune-2025 Full Stack Development.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T10:03:41.782272+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(IT.)%20V-Semester%20Supple%20July-2025%20Operating%20Systems.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (IT.) V-Semester Supple July-2025 Operating Systems.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T10:03:56.595867+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(LT.)%20IV-Semester%20Main_&%20Backlog%20Exams,%20May%20June-2025%20Computer%20Organization.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (LT.) IV-Semester Main_& Backlog Exams, May June-2025 Computer Organization.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(CSE)"
+      ],
+      "updated_at": "2026-12-28T10:04:11.780299+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(LT.)%20VI-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2025%20Embedded%20System%3B%20and%20IoT.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (LT.) VI-Semester Main & Backlog Examinations, MayJune-2025 Embedded System; and IoT.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T10:04:28.335507+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(LT.)%20VI-Semester%20Main%20&%20Backlog%20Exams,%20May%20June-2025%20Neural%20Networks%20and%20Deep%20Learning.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (LT.) VI-Semester Main & Backlog Exams, May June-2025 Neural Networks and Deep Learning.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(CSE)"
+      ],
+      "updated_at": "2026-12-28T10:04:43.524756+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(Mech.%20Engg)%20VI-Semester%20Advanced%20Supplementary%20Examinations,%20July-2025%20Refrigeration%20and%20Air%20Conditioning.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (Mech. Engg) VI-Semester Advanced Supplementary Examinations, July-2025 Refrigeration and Air Conditioning.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|MECH|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T10:04:59.413808+00:00"
     }
   }
 }
