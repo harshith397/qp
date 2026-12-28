@@ -4860,7 +4860,7 @@
     },
     "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers1-29092023.pdf": {
       "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers1-29092023.pdf",
-      "status": "needs_vision",
+      "status": "vision_done",
       "source": "path",
       "raw": "UNIDENTIFIED|ALL|UNIDENTIFIED|UNIDENTIFIED",
       "path_result": {
@@ -4877,11 +4877,17 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-27T10:58:47.514441+00:00"
+      "updated_at": "2026-12-28T23:25:11.725747+00:00",
+      "pdf_sha256": "a94334f301d9d701afb63bab698ed4763d5effa5b418886849fa73d382b14374",
+      "vision": {
+        "total_pages": 0,
+        "next_page": 1,
+        "pages": {}
+      }
     },
     "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers10-29092023.pdf": {
       "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers10-29092023.pdf",
-      "status": "needs_vision",
+      "status": "vision_in_progress",
       "source": "path",
       "raw": "UNIDENTIFIED|ALL|UNIDENTIFIED|UNIDENTIFIED",
       "path_result": {
@@ -4898,7 +4904,63 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-27T10:59:01.675788+00:00"
+      "updated_at": "2026-12-28T23:31:14.555430+00:00",
+      "pdf_sha256": "6610e0652eeb83112ab68d437cddff6b75787c83d20be16dba7afccbf6890b42",
+      "vision": {
+        "total_pages": 27,
+        "next_page": 6,
+        "pages": {
+          "1": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "IT"
+            ],
+            "semester": "III",
+            "year": 2023,
+            "subject": "Digital Electronics and Logic Design",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|IT|III|2023|Digital Electronics and Logic Design",
+            "wall_ms": 100225.5
+          },
+          "2": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 63701.9
+          },
+          "3": {
+            "kind": "PAPER",
+            "programme": "ME",
+            "departments": [
+              "ALL"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Pedagogy Studies",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "ME|ALL|II|2023|Pedagogy Studies",
+            "wall_ms": 67009.1
+          },
+          "4": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 64246.2
+          },
+          "5": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 64309.8
+          }
+        }
+      }
     },
     "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers2-29092023.pdf": {
       "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers2-29092023.pdf",
