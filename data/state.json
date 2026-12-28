@@ -60515,6 +60515,194 @@
         "missing_year"
       ],
       "updated_at": "2026-12-28T17:18:40.957446+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.E.E.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20AC%20Machines.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.E.E.) IV-Semester Advanced Supplementary Examinations, July-2026 – AC Machines.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:18:54.558667+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.E.E.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Analog%20Electronics%20Circuits.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.E.E.) IV-Semester Advanced Supplementary Examinations, July-2026 – Analog Electronics Circuits.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:19:06.836270+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.E.E.)%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20DC%20Machines%20&%20Transformers.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.E.E.) IV-Semester Advanced Supplementary Examinations, July-2026 – DC Machines & Transformers.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:19:19.127483+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.E.E.)%20IV-Semester%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20DC%20Machines%20&%20Transformers.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.E.E.) IV-Semester Backlog Examinations, MayJune-2026 – DC Machines & Transformers.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|IV|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T17:19:31.490695+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.E.E.)%20IV-Semester%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Electronics%20Engineering-II.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.E.E.) IV-Semester Backlog Examinations, MayJune-2026 – Electronics Engineering-II.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:19:43.779747+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.E.E.)%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20AC%20Machines.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.E.E.) IV-Semester Main & Backlog Examinations, MayJune-2026 – AC Machines.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|IV|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T17:19:56.098729+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.E.E.)%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Analog%20Electronics%20Circuits.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.E.E.) IV-Semester Main & Backlog Examinations, MayJune-2026 – Analog Electronics Circuits.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|IV|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T17:20:08.588187+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.E.E.)%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Data%20Structures%20using%20C.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.E.E.) IV-Semester Main & Backlog Examinations, MayJune-2026 – Data Structures using C.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|IV|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "IV",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T17:20:21.094626+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.E.E.)%20V-Semester%20Examinations,%20JunJul-2026%20%E2%80%93%20Control%20Systems.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.E.E.) V-Semester Examinations, JunJul-2026 – Control Systems.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|V|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:20:33.473521+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20(E.E.E.)%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20AC%20Machines%20(R-23).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. (E.E.E.) V-Semester Supplementary Examinations, JuneJuly-2026 – AC Machines (R-23).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|V|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:20:46.375467+00:00"
     }
   }
 }
