@@ -66407,6 +66407,161 @@
       "first_reasons": [
         "dept_not_in_path(ALL)"
       ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20II-Semester%20Main%20&%20Backlog%20Examinations,%20JuneJuly-2026%20%E2%80%93%20English%20Language%20and%20Communication%20(Common%20for%20Civil,%20CSE,%20AIML%20&%20Mech.).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. II-Semester Main & Backlog Examinations, JuneJuly-2026 – English Language and Communication (Common for Civil, CSE, AIML & Mech.).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL,CSE,AIML,MECH|II|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "CSE",
+          "AIML",
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T23:21:04.459500+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Programming%20for%20Engineers%20(R-21%20to%20R-24)%20(NO%20Mech.%3B%20O%20Civil%20Engg.%20(R-21%20Batch)).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Programming for Engineers (R-21 to R-24) (NO Mech.; O Civil Engg. (R-21 Batch)).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|III|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "III",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T23:21:23.481913+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20III-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Skill%20Development%20Course%20I%20-%20Communication%20Skills%20in%20English-I%20(Common%20for%20All%20Branches).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. III-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course I - Communication Skills in English-I (Common for All Branches).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ALL|III|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "III",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T23:21:41.674841+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20(Bridge%20Course)%20Main%20Examinations,%20June-2026%20%E2%80%93%20English%20Language%20and%20Communication%20(Common%20for%20All).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester (Bridge Course) Main Examinations, June-2026 – English Language and Communication (Common for All).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ALL|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T23:21:59.530256+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Numerical%20Methods,%20Probability%20&%20Statistics.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Advanced Supplementary Examinations, July-2026 – Numerical Methods, Probability & Statistics.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ALL|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [
+        "dept_not_in_path(ALL)"
+      ],
+      "updated_at": "2026-12-28T23:22:40.883294+00:00",
+      "first_raw": "BE|CSE|IV|2026",
+      "first_reasons": [
+        "dept_not_in_path(CSE)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20IV-Semester%20Main%20&%20Backlog%20Examinations,%20MayJune-2026%20%E2%80%93%20Numerical%20Methods,%20Probability%20&%20Statistics.pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. IV-Semester Main & Backlog Examinations, MayJune-2026 – Numerical Methods, Probability & Statistics.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|IV|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2026
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T23:22:59.195348+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20V-Semester%20Supplementary%20Examinations,%20JuneJuly-2026%20%E2%80%93%20Skill%20Development%20Course-V%20Communication%20Skills%20in%20English-II%20(Common%20for%20All).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. V-Semester Supplementary Examinations, JuneJuly-2026 – Skill Development Course-V Communication Skills in English-II (Common for All).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ALL|V|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "V",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T23:23:17.314782+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20VI-Semester%20Advanced%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Skill%20Development%20Course-VIII%20Verbal%20Ability%20(Common%20for%20All).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. VI-Semester Advanced Supplementary Examinations, July-2026 – Skill Development Course-VIII Verbal Ability (Common for All).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ALL|VI|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ALL"
+        ],
+        "semester": "VI",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T23:23:35.353305+00:00"
     }
   }
 }
