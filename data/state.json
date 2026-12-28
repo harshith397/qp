@@ -61643,6 +61643,204 @@
         "missing_year",
         "dept_not_in_path(MECH)"
       ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20II-Semester%20Advanced%20Supplementary%20Examinations,%20JulyAugust-2026%20%E2%80%93%20Advanced%20Calculus%20(Common%20for%20CSE,%20AIML%20&%20IT).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. II-Semester Advanced Supplementary Examinations, JulyAugust-2026 – Advanced Calculus (Common for CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML,IT|II|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "II",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:32:24.441170+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20II-Semester%20Advanced%20Supplementary%20Examinations,%20JulyAugust-2026%20%E2%80%93%20Basic%20Engineering%20Drawing%20(Common%20for%20EEE%20&%20ECE).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. II-Semester Advanced Supplementary Examinations, JulyAugust-2026 – Basic Engineering Drawing (Common for EEE & ECE).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE,ECE|II|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE",
+          "ECE"
+        ],
+        "semester": "II",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:32:37.618767+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20II-Semester%20Advanced%20Supplementary%20Examinations,%20JulyAugust-2026%20%E2%80%93%20Basic%20Engineering%20Mechanics%20(I.T.).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. II-Semester Advanced Supplementary Examinations, JulyAugust-2026 – Basic Engineering Mechanics (I.T.).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|II|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "II",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:32:49.910900+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20II-Semester%20Advanced%20Supplementary%20Examinations,%20JulyAugust-2026%20%E2%80%93%20Differential%20Equations%20&%20Complex%20Analysis%20(Common%20for%20Civil,%20EEE,%20ECE%20&%20Mech.).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. II-Semester Advanced Supplementary Examinations, JulyAugust-2026 – Differential Equations & Complex Analysis (Common for Civil, EEE, ECE & Mech.).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL,EEE,ECE,MECH|II|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "EEE",
+          "ECE",
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:33:05.005990+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20II-Semester%20Advanced%20Supplementary%20Examinations,%20JulyAugust-2026%20%E2%80%93%20Differential%20Equations%20&%20Vector%20Calculus%20(Common%20for%20Civil,%20EEE,%20ECE%20&%20Mech.).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. II-Semester Advanced Supplementary Examinations, JulyAugust-2026 – Differential Equations & Vector Calculus (Common for Civil, EEE, ECE & Mech.).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL,EEE,ECE,MECH|II|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "EEE",
+          "ECE",
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:33:20.113040+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20II-Semester%20Advanced%20Supplementary%20Examinations,%20JulyAugust-2026%20%E2%80%93%20Differential%20Equations%20and%20Linear%20Algebra%20(Common%20for%20CSE,%20AIML%20&%20IT).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. II-Semester Advanced Supplementary Examinations, JulyAugust-2026 – Differential Equations and Linear Algebra (Common for CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML,IT|II|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "II",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:33:34.369677+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20II-Semester%20Advanced%20Supplementary%20Examinations,%20JulyAugust-2026%20%E2%80%93%20Engineering%20Mechanics%20(Common%20for%20Civil,%20EEE%20&%20Mech.).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. II-Semester Advanced Supplementary Examinations, JulyAugust-2026 – Engineering Mechanics (Common for Civil, EEE & Mech.).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL,EEE,MECH|II|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "EEE",
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:33:48.837656+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20II-Semester%20Advanced%20Supplementary%20Examinations,%20JulyAugust-2026%20%E2%80%93%20Engineering%20Mechanics-Dynamics%20(Common%20for%20Civil%20&%20Mech.).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. II-Semester Advanced Supplementary Examinations, JulyAugust-2026 – Engineering Mechanics-Dynamics (Common for Civil & Mech.).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL,MECH|II|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "MECH"
+        ],
+        "semester": "II",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T17:34:02.615124+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20II-Semester%20Advanced%20Supplementary%20Examinations,%20JulyAugust-2026%20%E2%80%93%20Environmental%20Science%20(R-25)%20(Common%20for%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. II-Semester Advanced Supplementary Examinations, JulyAugust-2026 – Environmental Science (R-25) (Common for CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|II|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "II",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:34:16.309044+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20II-Semester%20Advanced%20Supplementary%20Examinations,%20JulyAugust-2026%20%E2%80%93%20Logic%20and%20Switching%20Theory%20(Common%20for%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. II-Semester Advanced Supplementary Examinations, JulyAugust-2026 – Logic and Switching Theory (Common for CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CSE,AIML|II|2026",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "II",
+        "year": 2026
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:34:30.066173+00:00"
     }
   }
 }
