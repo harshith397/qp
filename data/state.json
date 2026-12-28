@@ -37242,6 +37242,188 @@
         "dept_not_in_path(CIVIL)"
       ],
       "updated_at": "2026-12-28T10:21:22.363887+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20II-Semester%20Advanced%20Supple%20Aug.%202025.%20Quantum%20Mechanics%20and%20Materials%20Science.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. II-Semester Advanced Supple Aug. 2025. Quantum Mechanics and Materials Science.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T10:21:39.085838+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20II-Semester%20Advanced%20Supple%20Aug.-2025.%20Advanced%20Calculus.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. II-Semester Advanced Supple Aug.-2025. Advanced Calculus.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T10:21:54.627624+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20II-Semester%20Advanced%20Supple%20Aug.-2025.%20Basic%20Engineering%20Mechanics.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. II-Semester Advanced Supple Aug.-2025. Basic Engineering Mechanics.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|MECH|II|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T10:22:09.753115+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20II-Semester%20Advanced%20Supple%20Aug.-2025.%20Engineering%20Mechanics.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. II-Semester Advanced Supple Aug.-2025. Engineering Mechanics.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T10:22:25.040078+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20II-Semester%20Advanced%20Supple%20Aug.-2025.%20Material%20Chemistry.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. II-Semester Advanced Supple Aug.-2025. Material Chemistry.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CHEM|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CHEM"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(CHEM)"
+      ],
+      "updated_at": "2026-12-28T10:22:40.269080+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20II-Semester%20Advanced%20Supple%20Aug.-2025.%20Optics,%20Acoustics%20and%20Sensors%20(R-24)%20(Civil%20Engg.).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. II-Semester Advanced Supple Aug.-2025. Optics, Acoustics and Sensors (R-24) (Civil Engg.).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL|II|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "II",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T10:22:56.798771+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20II-Semester%20Advanced%20Supply%20Aug.-2025%20%20Basic%20Engineering%20Drawing.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. II-Semester Advanced Supply Aug.-2025  Basic Engineering Drawing.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T10:23:12.194649+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20II-Semester%20Advanced%20Supply%20Exams,%20JulyAugust-2025%20Python%20Programming%20(CSE%20&%20AIML.).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. II-Semester Advanced Supply Exams, JulyAugust-2025 Python Programming (CSE & AIML.).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE,AIML|II|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "II",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T10:23:27.826170+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20II-Semester%20Advanced%20Supply%20July%202025%20%20Logic%20and%20Switching%20Theory%20(Common%20for%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. II-Semester Advanced Supply July 2025  Logic and Switching Theory (Common for CSE & AIML).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE,AIML|II|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "II",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T10:23:44.601570+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20II-Semester%20Main%20&%20Backlog%20Exams,%20June%20July-2025%20Engineering%20Mechanics%20(Civil%20&%20Mech.%20EEE).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. II-Semester Main & Backlog Exams, June July-2025 Engineering Mechanics (Civil & Mech. EEE).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL,MECH,EEE|II|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "MECH",
+          "EEE"
+        ],
+        "semester": "II",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T10:24:02.221724+00:00"
     }
   }
 }
