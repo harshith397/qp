@@ -24119,6 +24119,182 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T06:57:04.760687+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply,%20July.-2025.Physics%20of%20Semiconductors%20&%20Optoelectronic%20Devices%20(CSE,%20AIML%20&%20IT).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply, July.-2025.Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML,IT|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML",
+          "IT"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T06:57:22.581118+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I.T.)%20IV-Semester%20Main%20&%20Backlog%20June-2025%20Design%20and%20Analysis%20of%20Algorithms.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. I.T.) IV-Semester Main & Backlog June-2025 Design and Analysis of Algorithms.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|IT|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T06:57:37.706363+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20II-Semester%20Ad%20Supply,%20JulyAugust-2025%20Human%20Values%20and%20Professional%20Ethics-I%20(Common%20for%20EEE%20&%20IT).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. II-Semester Ad Supply, JulyAugust-2025 Human Values and Professional Ethics-I (Common for EEE & IT).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|EEE,IT|II|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE",
+          "IT"
+        ],
+        "semester": "II",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T06:57:52.762787+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20II-Semester%20Advanced%20Suppl%20Aug.-2025,%20Differential%20Equations%20and%20Vector%20Calculus.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. II-Semester Advanced Suppl Aug.-2025, Differential Equations and Vector Calculus.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T06:58:07.804366+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20II-Semester%20Advanced%20Supple%20Aug.%202025.%20Material%20Chemistry.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. II-Semester Advanced Supple Aug. 2025. Material Chemistry.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL|II|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "II",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year",
+        "dept_not_in_path(CIVIL)"
+      ],
+      "updated_at": "2026-12-28T06:58:22.692755+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20II-Semester%20Advanced%20Supple%20Aug.%202025.%20Quantum%20Mechanics%20and%20Materials%20Science.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. II-Semester Advanced Supple Aug. 2025. Quantum Mechanics and Materials Science.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T06:58:38.019148+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20II-Semester%20Advanced%20Supple%20Aug.-2025.%20Advanced%20Calculus.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. II-Semester Advanced Supple Aug.-2025. Advanced Calculus.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T06:58:53.135562+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20II-Semester%20Advanced%20Supple%20Aug.-2025.%20Basic%20Engineering%20Mechanics.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. II-Semester Advanced Supple Aug.-2025. Basic Engineering Mechanics.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T06:59:07.884116+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20II-Semester%20Advanced%20Supple%20Aug.-2025.%20Engineering%20Mechanics.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. II-Semester Advanced Supple Aug.-2025. Engineering Mechanics.pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|MECH|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T06:59:22.781210+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20II-Semester%20Advanced%20Supple%20Aug.-2025.%20Material%20Chemistry.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. II-Semester Advanced Supple Aug.-2025. Material Chemistry.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL|II|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(CIVIL)"
+      ],
+      "updated_at": "2026-12-28T06:59:37.996172+00:00"
     }
   }
 }
