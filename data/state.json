@@ -40653,6 +40653,190 @@
       },
       "reasons": [],
       "updated_at": "2026-12-28T11:12:11.477438+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%201%20Papers-23122025%20OK/B.E.%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20Algebraic%20Structures%20(OE-II)%20July-2025.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 1 Papers-23122025 OK/B.E. IV-Semester Advanced Supplementary Examinations, Algebraic Structures (OE-II) July-2025.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T11:12:29.264025+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%201%20Papers-23122025%20OK/B.E.%20IV-Semester%20Advanced%20Supplementary%20Examinations,%20July-2025%20Design%20and%20Analysis%20of%20Algorithms%20(Common%20for%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 1 Papers-23122025 OK/B.E. IV-Semester Advanced Supplementary Examinations, July-2025 Design and Analysis of Algorithms (Common for CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:12:46.197852+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2010%20Papers-23122025%20OK/B.E.%20(Civil%20Engg.)%20VI-Semester%20Advanced%20Supply,%20July-2025%20Soil%20Mechanics.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 10 Papers-23122025 OK/B.E. (Civil Engg.) VI-Semester Advanced Supply, July-2025 Soil Mechanics.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T11:13:02.355129+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2010%20Papers-23122025%20OK/B.E.%20(E.E.E.)%20I-Semester%20Supply,%20July.-2025.Circuit%20Theory.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 10 Papers-23122025 OK/B.E. (E.E.E.) I-Semester Supply, July.-2025.Circuit Theory.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|EEE|I|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "I",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T11:13:17.888267+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2010%20Papers-23122025%20OK/B.E.%20(I.T.)%20VI-Semester%20Advanced%20Supply,%20July-2025%20Embedded%20Systems%20and%20IoT.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 10 Papers-23122025 OK/B.E. (I.T.) VI-Semester Advanced Supply, July-2025 Embedded Systems and IoT.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|IT|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T11:13:33.398629+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2010%20Papers-23122025%20OK/B.E.%20(Mech.%20Engg)%20VI-Semester%20Advanced%20Supply,%20July-2025%20Machine%20Design.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 10 Papers-23122025 OK/B.E. (Mech. Engg) VI-Semester Advanced Supply, July-2025 Machine Design.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|MECH|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T11:13:49.376813+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2010%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply,%20July.-2025.%20Engineering%20Mathematics-I%20(Common%20for%20All).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 10 Papers-23122025 OK/B.E. I-Semester Supply, July.-2025. Engineering Mathematics-I (Common for All).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T11:14:06.071360+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2010%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply,%20July.-2025.%20Human%20Values%20and%20Professional%20Ethics-I%20(R-24)%20(Civil,%20CSE,%20AIML,%20ECE%20&%20Mech.).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 10 Papers-23122025 OK/B.E. I-Semester Supply, July.-2025. Human Values and Professional Ethics-I (R-24) (Civil, CSE, AIML, ECE & Mech.).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL,CSE,AIML,ECE,MECH|I|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "CSE",
+          "AIML",
+          "ECE",
+          "MECH"
+        ],
+        "semester": "I",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T11:14:25.390435+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2010%20Papers-23122025%20OK/B.E.%20VI-Semester%20Advanced%20Supply,%20July-2025%20Economics%20and%20Finance%20for%20Engineers%20(EEE,%20ECE%20&%20IT).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 10 Papers-23122025 OK/B.E. VI-Semester Advanced Supply, July-2025 Economics and Finance for Engineers (EEE, ECE & IT).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|EEE,ECE,IT|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE",
+          "ECE",
+          "IT"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T11:14:41.958896+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2010%20Papers-23122025%20OK/B.E.%20VI-Semester%20Advanced%20Supply,%20July-2025%20Internet%20of%20Things%20(Common%20for%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 10 Papers-23122025 OK/B.E. VI-Semester Advanced Supply, July-2025 Internet of Things (Common for CSE & AIML).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE,AIML|VI|UNIDENTIFIED",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "VI",
+        "year": "UNIDENTIFIED"
+      },
+      "reasons": [
+        "missing_year"
+      ],
+      "updated_at": "2026-12-28T11:14:58.503648+00:00"
     }
   }
 }
