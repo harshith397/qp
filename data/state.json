@@ -55162,6 +55162,224 @@
         "missing_departments"
       ],
       "updated_at": "2026-12-28T15:48:22.621419+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2030%20Papers-23122025%20OK-Completed/B.E.%20VI-Semester%20Main%20&%20Backlog%20May-2025%20Advanced%20Course%20in%20Entrepreneurship%20(OE-1V).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 30 Papers-23122025 OK-Completed/B.E. VI-Semester Main & Backlog May-2025 Advanced Course in Entrepreneurship (OE-1V).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ENTREPRENEURSHIP|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T15:48:41.374330+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2030%20Papers-23122025%20OK-Completed/B.E.%20VI-Sernester%20Main%20&%20Backlog%20May%202025%20Automatic%20Train%20Protection%20System%E2%80%94Kavach%20(OE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 30 Papers-23122025 OK-Completed/B.E. VI-Sernester Main & Backlog May 2025 Automatic Train Protection System—Kavach (OE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|UNIDENTIFIED|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments",
+        "semester_not_in_path(VI)"
+      ],
+      "updated_at": "2026-12-28T15:49:20.235000+00:00",
+      "first_raw": "BE|UNIDENTIFIED|VI|2025",
+      "first_reasons": [
+        "missing_departments",
+        "semester_not_in_path(VI)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2031%20Papers-23122025%20OK-Completed/B.E.%20VI-Semester%20Main%20&%20Backlog%20%20May%202025%20Project%20Management%20(OE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 31 Papers-23122025 OK-Completed/B.E. VI-Semester Main & Backlog  May 2025 Project Management (OE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|PROJECT MANAGEMENT|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T15:49:36.625160+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2031%20Papers-23122025%20OK-Completed/B.E.%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Critical%20Reasoning%20(OE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 31 Papers-23122025 OK-Completed/B.E. VI-Semester Main & Backlog May 2025 Critical Reasoning (OE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T15:49:53.111099+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2031%20Papers-23122025%20OK-Completed/B.E.%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Fundamentals%20of%20Machine%20Learning%20(OE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 31 Papers-23122025 OK-Completed/B.E. VI-Semester Main & Backlog May 2025 Fundamentals of Machine Learning (OE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|AIML|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(AIML)"
+      ],
+      "updated_at": "2026-12-28T15:50:31.707969+00:00",
+      "first_raw": "BE|AIML|VI|2025",
+      "first_reasons": [
+        "dept_not_in_path(AIML)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2031%20Papers-23122025%20OK-Completed/B.E.%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Industry%204.0%20(OE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 31 Papers-23122025 OK-Completed/B.E. VI-Semester Main & Backlog May 2025 Industry 4.0 (OE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T15:50:48.356878+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2031%20Papers-23122025%20OK-Completed/B.E.%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Introduction%20to%20Batteries%20and%20Battery%20Management%20System%20(OE-IV)-Duplicate.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 31 Papers-23122025 OK-Completed/B.E. VI-Semester Main & Backlog May 2025 Introduction to Batteries and Battery Management System (OE-IV)-Duplicate.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T15:51:05.213333+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2031%20Papers-23122025%20OK-Completed/B.E.%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Introduction%20to%20Batteries%20and%20Battery%20Management%20System%20(OE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 31 Papers-23122025 OK-Completed/B.E. VI-Semester Main & Backlog May 2025 Introduction to Batteries and Battery Management System (OE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|UNIDENTIFIED|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T15:51:22.047396+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2031%20Papers-23122025%20OK-Completed/B.E.%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Introduction%20to%20Machine%20Learning%20(OE-IV)-Duplicate.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 31 Papers-23122025 OK-Completed/B.E. VI-Semester Main & Backlog May 2025 Introduction to Machine Learning (OE-IV)-Duplicate.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|AIML|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(AIML)"
+      ],
+      "updated_at": "2026-12-28T15:52:00.598638+00:00",
+      "first_raw": "BE|AIML|VI|2025",
+      "first_reasons": [
+        "dept_not_in_path(AIML)"
+      ]
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2031%20Papers-23122025%20OK-Completed/B.E.%20VI-Semester%20Main%20&%20Backlog%20May%202025%20Introduction%20to%20Machine%20Learning%20(OE-IV).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 31 Papers-23122025 OK-Completed/B.E. VI-Semester Main & Backlog May 2025 Introduction to Machine Learning (OE-IV).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|AIML|VI|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "AIML"
+        ],
+        "semester": "VI",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(AIML)"
+      ],
+      "updated_at": "2026-12-28T15:52:39.109589+00:00",
+      "first_raw": "BE|AIML|VI|2025",
+      "first_reasons": [
+        "dept_not_in_path(AIML)"
+      ]
     }
   }
 }
