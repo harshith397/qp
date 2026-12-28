@@ -26077,6 +26077,185 @@
         "missing_departments"
       ],
       "updated_at": "2026-12-28T07:25:31.794826+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20May%202025,%20Introduction%20to%20Fintech%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog May 2025, Introduction to Fintech (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(CSE)"
+      ],
+      "updated_at": "2026-12-28T07:25:48.031567+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20May%202025,%20Solid%20Waste%20Management%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog May 2025, Solid Waste Management (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CIVIL|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(CIVIL)"
+      ],
+      "updated_at": "2026-12-28T07:26:03.424522+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20May-2025%20Skill%20Development%20Course-III%20%E2%80%94%20Aptitude-Duplicate.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog May-2025 Skill Development Course-III — Aptitude-Duplicate.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T07:26:18.815256+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20May-2025%20Skill%20Development%20Course-III%20%E2%80%94%20Aptitude.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog May-2025 Skill Development Course-III — Aptitude.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T07:26:34.499753+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20MayJune-2025%20Solar%20Power%20and%20Applications%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog MayJune-2025 Solar Power and Applications (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T07:26:50.476500+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester%20Main%20&%20Backlog%20Technical%20Writing%20and%20Professional%20Presentations%20May%202025%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester Main & Backlog Technical Writing and Professional Presentations May 2025 (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|UNIDENTIFIED|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T07:27:06.577368+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester,%20July-2025%20Database%20Management%20Systems%20(Common%20for%20CSE%20&%20AIML).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester, July-2025 Database Management Systems (Common for CSE & AIML).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CSE,AIML|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE",
+          "AIML"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:27:23.343785+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester,%20July-2025%20Essentials%20of%20Mathematics%20for%20Machine%20Learning%20using%20Python%20(OE-II).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester, July-2025 Essentials of Mathematics for Machine Learning using Python (OE-II).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|CSE|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CSE"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(CSE)"
+      ],
+      "updated_at": "2026-12-28T07:27:38.947710+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20IV-Semester,%20July-2025%20Numerical%20Methods,%20Probability%20&%20Statistics%20(Civil,%20EEE%20&%20Mech.).pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. IV-Semester, July-2025 Numerical Methods, Probability & Statistics (Civil, EEE & Mech.).pdf",
+      "status": "done",
+      "source": "path",
+      "raw": "BE|CIVIL,EEE,MECH|IV|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL",
+          "EEE",
+          "MECH"
+        ],
+        "semester": "IV",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T07:27:56.028900+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20V-Semester%20Supple%20%20July-2025.%20Economics%20and%20Finance%20for%20Engineers.pdf": {
+      "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. V-Semester Supple  July-2025. Economics and Finance for Engineers.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "raw": "BE|ECON|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECON"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ECON)"
+      ],
+      "updated_at": "2026-12-28T07:28:11.297526+00:00"
     }
   }
 }
