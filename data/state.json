@@ -59199,6 +59199,194 @@
         "missing_departments"
       ],
       "updated_at": "2026-12-28T17:01:52.460231+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2050%20Papers-23122025%20OK-Completed/M.E.M.Tech.%20II-Semester%20Main%20July-2025%20Fundamentals%20of%20Python%20Programming%20(OE).pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 50 Papers-23122025 OK-Completed/M.E.M.Tech. II-Semester Main July-2025 Fundamentals of Python Programming (OE).pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "ME|UNIDENTIFIED|II|2025",
+      "path_result": {
+        "programme": "ME",
+        "departments": [
+          "UNIDENTIFIED"
+        ],
+        "semester": "II",
+        "year": 2025
+      },
+      "reasons": [
+        "missing_departments"
+      ],
+      "updated_at": "2026-12-28T17:02:07.679934+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2051%20Papers-23122025%20OK-Completed/B.E.%20(Civil%20Engg.)%20V-Semester%20Supple%20July-2025.%20Hydraulics%20and%20Hydraulic%20Machinery.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 51 Papers-23122025 OK-Completed/B.E. (Civil Engg.) V-Semester Supple July-2025. Hydraulics and Hydraulic Machinery.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|CIVIL|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "CIVIL"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:02:21.396455+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2051%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20V-Semester%20Supple%20July-2025%20%20Integrated%20Circuit%20and%20Applications%20(R-19%20to%20R-21.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 51 Papers-23122025 OK-Completed/B.E. (E.C.E.) V-Semester Supple July-2025  Integrated Circuit and Applications (R-19 to R-21.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:02:35.771229+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2051%20Papers-23122025%20OK-Completed/B.E.%20(E.C.E.)%20V-Semester%20Supple%20July-2025.%20Antennas%20and%20Wave%20Propagation.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 51 Papers-23122025 OK-Completed/B.E. (E.C.E.) V-Semester Supple July-2025. Antennas and Wave Propagation.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|ECE|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECE"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:02:48.926428+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2051%20Papers-23122025%20OK-Completed/B.E.%20(E.E.E.)%20V-Semester%20Supple%20July%202025.%20Control%20Systems-Duplicate.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 51 Papers-23122025 OK-Completed/B.E. (E.E.E.) V-Semester Supple July 2025. Control Systems-Duplicate.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:03:02.067188+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2051%20Papers-23122025%20OK-Completed/B.E.%20(E.E.E.)%20V-Semester%20Supple%20July%202025.%20Control%20Systems.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 51 Papers-23122025 OK-Completed/B.E. (E.E.E.) V-Semester Supple July 2025. Control Systems.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|EEE|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "EEE"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:03:15.155762+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2051%20Papers-23122025%20OK-Completed/B.E.%20(I.T.)%20V-Semester%20Supple%20July-2025%20Computer%20Networks-Duplicate.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 51 Papers-23122025 OK-Completed/B.E. (I.T.) V-Semester Supple July-2025 Computer Networks-Duplicate.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:03:28.313825+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2051%20Papers-23122025%20OK-Completed/B.E.%20(I.T.)%20V-Semester%20Supple%20July-2025%20Computer%20Networks.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 51 Papers-23122025 OK-Completed/B.E. (I.T.) V-Semester Supple July-2025 Computer Networks.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|IT|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "IT"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:03:41.472332+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2051%20Papers-23122025%20OK-Completed/B.E.%20(Mech.%20Engg.)%20V-Semester%20Supple%20July-2025.%20Dynamics%20of%20Machines.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 51 Papers-23122025 OK-Completed/B.E. (Mech. Engg.) V-Semester Supple July-2025. Dynamics of Machines.pdf",
+      "status": "done",
+      "source": "path",
+      "attempts": 1,
+      "retried": false,
+      "raw": "BE|MECH|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "MECH"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [],
+      "updated_at": "2026-12-28T17:03:54.953602+00:00"
+    },
+    "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers-24012026/Scan%2051%20Papers-23122025%20OK-Completed/B.E.%20V-Semester%20Supple%20July-2025.%20Economics%20and%20Finance%20for%20Engineers-Duplicate.pdf": {
+      "path": "Bachelor of Engineering/2026/Library Question Papers-24012026/Scan 51 Papers-23122025 OK-Completed/B.E. V-Semester Supple July-2025. Economics and Finance for Engineers-Duplicate.pdf",
+      "status": "needs_vision",
+      "source": "path",
+      "attempts": 2,
+      "retried": true,
+      "raw": "BE|ECON|V|2025",
+      "path_result": {
+        "programme": "BE",
+        "departments": [
+          "ECON"
+        ],
+        "semester": "V",
+        "year": 2025
+      },
+      "reasons": [
+        "dept_not_in_path(ECON)"
+      ],
+      "updated_at": "2026-12-28T17:04:24.893047+00:00",
+      "first_raw": "BE|ECON|V|2025",
+      "first_reasons": [
+        "dept_not_in_path(ECON)"
+      ]
     }
   }
 }
