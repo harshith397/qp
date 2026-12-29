@@ -7707,7 +7707,7 @@
     },
     "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers6-29092023.pdf": {
       "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers6-29092023.pdf",
-      "status": "vision_in_progress",
+      "status": "vision_done",
       "source": "path",
       "raw": "UNIDENTIFIED|ALL|VI|2023",
       "path_result": {
@@ -7722,11 +7722,11 @@
         "missing_programme",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T05:53:26.235866+00:00",
+      "updated_at": "2026-12-29T05:56:16.578936+00:00",
       "pdf_sha256": "f6446fb6f2e4958e2aeb8a11428b88af48ef79b0454bf9dba81f867c24cd273b",
       "vision": {
         "total_pages": 21,
-        "next_page": 20,
+        "next_page": 22,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -7908,13 +7908,27 @@
             "rotation_cw": 0,
             "raw": "BE|CSE,AIML|IV|2023|Database Management Systems",
             "wall_ms": 89990.1
+          },
+          "20": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 84010.6
+          },
+          "21": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 84548.6
           }
         }
       }
     },
     "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf": {
       "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf",
-      "status": "needs_vision",
+      "status": "vision_in_progress",
       "source": "path",
       "raw": "UNIDENTIFIED|ALL|UNIDENTIFIED|UNIDENTIFIED",
       "path_result": {
@@ -7931,7 +7945,43 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-27T11:00:28.085947+00:00"
+      "updated_at": "2026-12-29T06:00:50.222028+00:00",
+      "pdf_sha256": "3155cc0ff4837177a823580bc6079816242e48fc1f73666fa70e66ac684542ac",
+      "vision": {
+        "total_pages": 82,
+        "next_page": 4,
+        "pages": {
+          "1": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "EEE",
+              "IT"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Human Values and Professional Ethics-II",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|EEE,IT|IV|2023|Human Values and Professional Ethics-II",
+            "wall_ms": 90691.7
+          },
+          "2": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 84259.7
+          },
+          "3": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83806.2
+          }
+        }
+      }
     },
     "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf": {
       "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf",
