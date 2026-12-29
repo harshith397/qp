@@ -6158,11 +6158,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T02:31:52.032135+00:00",
+      "updated_at": "2026-12-29T02:38:59.863245+00:00",
       "pdf_sha256": "ec41a47c93ebff33d411ed8ecc545c346b7fc9b3f9d2264752659bcad956a5a9",
       "vision": {
         "total_pages": 98,
-        "next_page": 33,
+        "next_page": 38,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -6506,6 +6506,62 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 83791.6
+          },
+          "33": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ALL"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "English Language & Communication",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ALL|IV|2023|English Language & Communication",
+            "wall_ms": 86535.9
+          },
+          "34": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83117.2
+          },
+          "35": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ALL"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "English Language & Communication",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ALL|IV|2023|English Language & Communication",
+            "wall_ms": 86468.6
+          },
+          "36": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83455.7
+          },
+          "37": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ALL"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "English Language & Communication",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ALL|IV|2023|English Language & Communication",
+            "wall_ms": 86231.9
           }
         }
       }
