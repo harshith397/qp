@@ -5181,11 +5181,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T00:30:00.352504+00:00",
+      "updated_at": "2026-12-29T00:38:27.163028+00:00",
       "pdf_sha256": "f6662859553e837107807aa53a1a2841f2775fe80071ededb3c823357a485e44",
       "vision": {
         "total_pages": 42,
-        "next_page": 29,
+        "next_page": 34,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -5486,6 +5486,56 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 72727.8
+          },
+          "29": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CIVIL",
+              "MECH"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Engineering Drawing-II",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CIVIL,MECH|II|2023|Engineering Drawing-II",
+            "wall_ms": 77535.2
+          },
+          "30": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 73250.1
+          },
+          "31": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "IT"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Python Programming",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|IT|II|2023|Python Programming",
+            "wall_ms": 76795.7
+          },
+          "32": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 73675.6
+          },
+          "33": {
+            "kind": "CONT",
+            "mode": "crop-rot180",
+            "rotation_cw": 180,
+            "raw": "CONT",
+            "wall_ms": 148803.9
           }
         }
       }
