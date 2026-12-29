@@ -8744,11 +8744,11 @@
         "missing_programme",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T07:57:57.567259+00:00",
+      "updated_at": "2026-12-29T08:05:17.785620+00:00",
       "pdf_sha256": "ce1250d6608c95fd27d1b31c0d91e70e4895dd3d448887b3d916631a3de93cad",
       "vision": {
         "total_pages": 37,
-        "next_page": 2,
+        "next_page": 7,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -8763,6 +8763,48 @@
             "rotation_cw": 0,
             "raw": "BE|ECE|IV|2023|Probability Theory and Stochastic Process",
             "wall_ms": 92886.9
+          },
+          "2": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 86981.3
+          },
+          "3": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 86632.1
+          },
+          "4": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "EEE"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Circuit Theory",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|EEE|II|2023|Circuit Theory",
+            "wall_ms": 90829.0
+          },
+          "5": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 86745.2
+          },
+          "6": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 86954.1
           }
         }
       }
