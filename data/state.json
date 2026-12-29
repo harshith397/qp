@@ -5653,11 +5653,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T00:51:10.837400+00:00",
+      "updated_at": "2026-12-29T00:57:34.215634+00:00",
       "pdf_sha256": "50b20428c800ca42d5ea3c522712083f4089b7a1677e3128efc8acd4c9ab8359",
       "vision": {
         "total_pages": 44,
-        "next_page": 2,
+        "next_page": 7,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -5672,6 +5672,55 @@
             "rotation_cw": 0,
             "raw": "BE|IT|IV|2023|Computer Organization",
             "wall_ms": 78023.2
+          },
+          "2": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 74956.2
+          },
+          "3": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CIVIL"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Concrete Technology",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CIVIL|IV|2023|Concrete Technology",
+            "wall_ms": 78275.0
+          },
+          "4": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 75354.4
+          },
+          "5": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "IT"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Software Engineering",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|IT|IV|2023|Software Engineering",
+            "wall_ms": 77969.1
+          },
+          "6": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 74689.3
           }
         }
       }
