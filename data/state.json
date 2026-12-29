@@ -7945,11 +7945,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T06:22:28.152907+00:00",
+      "updated_at": "2026-12-29T06:29:36.719451+00:00",
       "pdf_sha256": "3155cc0ff4837177a823580bc6079816242e48fc1f73666fa70e66ac684542ac",
       "vision": {
         "total_pages": 82,
-        "next_page": 19,
+        "next_page": 24,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -8124,6 +8124,49 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 84007.5
+          },
+          "19": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83693.4
+          },
+          "20": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CSE",
+              "AIML"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Design and Analysis of Algorithms",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CSE,AIML|IV|2023|Design and Analysis of Algorithms",
+            "wall_ms": 90246.1
+          },
+          "21": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 84357.7
+          },
+          "22": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 84048.6
+          },
+          "23": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 84157.2
           }
         }
       }
