@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29T04:26:12.959474+00:00",
+  "generated_at": "2026-12-29T09:29:11.268620+00:00",
   "stats": {
     "total_urls": 3564,
     "done_path": 3152,
-    "done_vision": 5,
+    "done_vision": 9,
     "duplicate_skipped": 0,
-    "needs_vision": 406,
+    "needs_vision": 402,
     "vision_in_progress": 1,
     "failed": 0,
-    "published_entries": 3234,
+    "published_entries": 3270,
     "unidentified_entries": 1
   },
   "tree": {
@@ -2630,11 +2630,27 @@
             "source": "path"
           },
           {
+            "title": "Basic Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.29-32)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=29",
+            "year": 2023,
+            "pages": "p.29-32",
+            "source": "vision"
+          },
+          {
             "title": "Engineering Drawing-I, Civil, I Sem, Aug 2023.pdf",
             "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CIVIL/I SEMESTER/AUGUST 2023/Engineering Drawing-I, Civil, I Sem, Aug 2023.pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CIVIL/I%20SEMESTER/AUGUST%202023/Engineering%20Drawing-I,%20Civil,%20I%20Sem,%20Aug%202023.pdf",
             "year": 2023,
             "source": "path"
+          },
+          {
+            "title": "Human Values and Professional Ethics-I",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.33-37)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=33",
+            "year": 2023,
+            "pages": "p.33-37",
+            "source": "vision"
           },
           {
             "title": "Human Values and Professional Ethics-I, Civil, I Sem, Aug 2023.pdf",
@@ -3031,6 +3047,30 @@
             "source": "path"
           },
           {
+            "title": "Basic Electrical Engineering",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.42-43)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=42",
+            "year": 2023,
+            "pages": "p.42-43",
+            "source": "vision"
+          },
+          {
+            "title": "Basic Electrical Engineering",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.47-48)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=47",
+            "year": 2023,
+            "pages": "p.47-48",
+            "source": "vision"
+          },
+          {
+            "title": "Basic Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.36-38)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=36",
+            "year": 2023,
+            "pages": "p.36-38",
+            "source": "vision"
+          },
+          {
             "title": "Differential Equations and Complex Analysis, Civil, II sem,  Aug 2023.pdf",
             "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CIVIL/II SEMESTER/SEPTEMBER 2023/Differential Equations and Complex Analysis, Civil, II sem,  Aug 2023.pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CIVIL/II%20SEMESTER/SEPTEMBER%202023/Differential%20Equations%20and%20Complex%20Analysis,%20Civil,%20II%20sem,%20%20Aug%202023.pdf",
@@ -3058,6 +3098,38 @@
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CIVIL/II%20SEMESTER/SEPTEMBER%202023/Engineering%20Drawing-II,%20II%20Sem,%20Supply,%20Sept%202023,%20Civil.pdf",
             "year": 2023,
             "source": "path"
+          },
+          {
+            "title": "Engineering Graphics-II",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.44-46)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=44",
+            "year": 2023,
+            "pages": "p.44-46",
+            "source": "vision"
+          },
+          {
+            "title": "Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.62-69)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=62",
+            "year": 2023,
+            "pages": "p.62-69",
+            "source": "vision"
+          },
+          {
+            "title": "Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.76-82)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=76",
+            "year": 2023,
+            "pages": "p.76-82",
+            "source": "vision"
+          },
+          {
+            "title": "Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.10-12)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=10",
+            "year": 2023,
+            "pages": "p.10-12",
+            "source": "vision"
           },
           {
             "title": "English Language & Communication",
@@ -4572,6 +4644,14 @@
             "source": "path"
           },
           {
+            "title": "Learning to Learn (OE-I)",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.24-35)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=24",
+            "year": 2023,
+            "pages": "p.24-35",
+            "source": "vision"
+          },
+          {
             "title": "Linear Algebra (OE-I)",
             "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers3-29092023.pdf (p.27-28)",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers3-29092023.pdf#page=27",
@@ -4585,6 +4665,14 @@
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CIVIL/III%20SEMESTER/AUGUST%202023/Matrix%20Theory%20and%20Vector%20Calculus,%20III%20Sem,%20Civil,%20Aug%202023%20Supply.pdf",
             "year": 2023,
             "source": "path"
+          },
+          {
+            "title": "Mechanics for Engineers",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.7-9)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=7",
+            "year": 2023,
+            "pages": "p.7-9",
+            "source": "vision"
           },
           {
             "title": "Non-Conventional Energy Sources (OE-I)",
@@ -9746,6 +9834,22 @@
             "source": "path"
           },
           {
+            "title": "Database Management Systems",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers6-29092023.pdf (p.13-21)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers6-29092023.pdf#page=13",
+            "year": 2023,
+            "pages": "p.13-21",
+            "source": "vision"
+          },
+          {
+            "title": "Database Management Systems",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.5-19)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=5",
+            "year": 2023,
+            "pages": "p.5-19",
+            "source": "vision"
+          },
+          {
             "title": "Database Management Systems, Aug 2023, CSE, IV Sem.pdf",
             "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/CSE/IV SEMESTER/AUGUST 2023/Database Management Systems, Aug 2023, CSE, IV Sem.pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/CSE/IV%20SEMESTER/AUGUST%202023/Database%20Management%20Systems,%20Aug%202023,%20CSE,%20IV%20Sem.pdf",
@@ -9765,6 +9869,30 @@
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers10-29092023.pdf#page=25",
             "year": 2023,
             "pages": "p.25-27",
+            "source": "vision"
+          },
+          {
+            "title": "Design and Analysis of Algorithms",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.13-20)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=13",
+            "year": 2023,
+            "pages": "p.13-20",
+            "source": "vision"
+          },
+          {
+            "title": "Design and Analysis of Algorithms",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers6-29092023.pdf (p.1-12)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers6-29092023.pdf#page=1",
+            "year": 2023,
+            "pages": "p.1-12",
+            "source": "vision"
+          },
+          {
+            "title": "Design and Analysis of Algorithms",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.20-23)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=20",
+            "year": 2023,
+            "pages": "p.20-23",
             "source": "vision"
           },
           {
@@ -9795,6 +9923,14 @@
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers10-29092023.pdf#page=19",
             "year": 2023,
             "pages": "p.19-21",
+            "source": "vision"
+          },
+          {
+            "title": "Machine Learning",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.21-23)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=21",
+            "year": 2023,
+            "pages": "p.21-23",
             "source": "vision"
           },
           {
@@ -10162,6 +10298,22 @@
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FIRST%20YEAR/CSE/I%20SEMESTER/February%202024/Programming%20for%20Problem%20Solving,%20CSE%20%20%20B.E.%20I-Sem%20Main%20&%20Backlog%20Feb.-2024.pdf",
             "year": 2024,
             "source": "path"
+          },
+          {
+            "title": "Basic Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.29-32)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=29",
+            "year": 2023,
+            "pages": "p.29-32",
+            "source": "vision"
+          },
+          {
+            "title": "Programming for Problem Solving",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.22-25)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=22",
+            "year": 2023,
+            "pages": "p.22-25",
+            "source": "vision"
           },
           {
             "title": "Programming for Problem Solving, CSE, Aug 2023, I Sem.pdf",
@@ -10551,11 +10703,43 @@
             "source": "path"
           },
           {
+            "title": "Basic Electrical Engineering",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.42-43)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=42",
+            "year": 2023,
+            "pages": "p.42-43",
+            "source": "vision"
+          },
+          {
+            "title": "Basic Electrical Engineering",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.47-48)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=47",
+            "year": 2023,
+            "pages": "p.47-48",
+            "source": "vision"
+          },
+          {
             "title": "Basic Electrical Engineering, CSE, II sem, Supply, Sept 2023.pdf",
             "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/CSE/II SEMESTER/SEPTEMBER 2023/Basic Electrical Engineering, CSE, II sem, Supply, Sept 2023.pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CSE/II%20SEMESTER/SEPTEMBER%202023/Basic%20Electrical%20Engineering,%20CSE,%20II%20sem,%20Supply,%20Sept%202023.pdf",
             "year": 2023,
             "source": "path"
+          },
+          {
+            "title": "Basic Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.36-38)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=36",
+            "year": 2023,
+            "pages": "p.36-38",
+            "source": "vision"
+          },
+          {
+            "title": "Basic Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.74-75)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=74",
+            "year": 2023,
+            "pages": "p.74-75",
+            "source": "vision"
           },
           {
             "title": "Differential Equation & Vector Calculus, II Sem, Supply, Sept, 2023, CSE.pdf",
@@ -10570,6 +10754,14 @@
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/CSE/II%20SEMESTER/SEPTEMBER%202023/Distributed%20Computing,%20II%20Sem,%20CSE,%20Aug%202023.pdf",
             "year": 2023,
             "source": "path"
+          },
+          {
+            "title": "Engineering Graphics-II",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.44-46)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=44",
+            "year": 2023,
+            "pages": "p.44-46",
+            "source": "vision"
           },
           {
             "title": "Engineering Graphics-II, II Sem, CSE, Aug 2023.pdf",
@@ -10632,6 +10824,30 @@
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers3-29092023.pdf#page=13",
             "year": 2023,
             "pages": "p.13-14",
+            "source": "vision"
+          },
+          {
+            "title": "Logic and Switching Theory",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.49-52)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=49",
+            "year": 2023,
+            "pages": "p.49-52",
+            "source": "vision"
+          },
+          {
+            "title": "Logic and Switching Theory",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.70-73)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=70",
+            "year": 2023,
+            "pages": "p.70-73",
+            "source": "vision"
+          },
+          {
+            "title": "Logic and Switching Theory",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.13-15)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=13",
+            "year": 2023,
+            "pages": "p.13-15",
             "source": "vision"
           },
           {
@@ -14202,11 +14418,27 @@
             "source": "path"
           },
           {
+            "title": "Learning to Learn (OE-I)",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.24-35)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=24",
+            "year": 2023,
+            "pages": "p.24-35",
+            "source": "vision"
+          },
+          {
             "title": "Linear Algebra (OE-I)",
             "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers3-29092023.pdf (p.27-28)",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers3-29092023.pdf#page=27",
             "year": 2023,
             "pages": "p.27-28",
+            "source": "vision"
+          },
+          {
+            "title": "Mechanics for Engineers",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.7-9)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=7",
+            "year": 2023,
+            "pages": "p.7-9",
             "source": "vision"
           },
           {
@@ -17425,6 +17657,14 @@
             "source": "path"
           },
           {
+            "title": "Probability Theory and Stochastic Process",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.1-3)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=1",
+            "year": 2023,
+            "pages": "p.1-3",
+            "source": "vision"
+          },
+          {
             "title": "Probability Theory and Stochastic Process, ECE, IV Sem, Spply, Agu 2023.pdf",
             "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/ECE/IV SEMESTER/AUGUST 2023/Probability Theory and Stochastic Process, ECE, IV Sem, Spply, Agu 2023.pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/ECE/IV%20SEMESTER/AUGUST%202023/Probability%20Theory%20and%20Stochastic%20Process,%20ECE,%20IV%20Sem,%20Spply,%20Agu%202023.pdf",
@@ -17763,6 +18003,14 @@
             "source": "path"
           },
           {
+            "title": "Basic Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.29-32)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=29",
+            "year": 2023,
+            "pages": "p.29-32",
+            "source": "vision"
+          },
+          {
             "title": "Engineering Chemistry, I Sem, Aug 2023 Supply, ECE.pdf",
             "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/ECE/I SEMESTER/AUGUST 2023/Engineering Chemistry, I Sem, Aug 2023 Supply, ECE.pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/ECE/I%20SEMESTER/AUGUST%202023/Engineering%20Chemistry,%20I%20Sem,%20Aug%202023%20Supply,%20ECE.pdf",
@@ -17775,6 +18023,22 @@
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers10-29092023.pdf#page=22",
             "year": 2023,
             "pages": "p.22-24",
+            "source": "vision"
+          },
+          {
+            "title": "Human Values and Professional Ethics-I",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.33-37)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=33",
+            "year": 2023,
+            "pages": "p.33-37",
+            "source": "vision"
+          },
+          {
+            "title": "Programming for Problem Solving",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.22-25)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=22",
+            "year": 2023,
+            "pages": "p.22-25",
             "source": "vision"
           }
         ],
@@ -22966,11 +23230,27 @@
             "source": "path"
           },
           {
+            "title": "Learning to Learn (OE-I)",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.24-35)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=24",
+            "year": 2023,
+            "pages": "p.24-35",
+            "source": "vision"
+          },
+          {
             "title": "Linear Algebra (OE-I)",
             "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers3-29092023.pdf (p.27-28)",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers3-29092023.pdf#page=27",
             "year": 2023,
             "pages": "p.27-28",
+            "source": "vision"
+          },
+          {
+            "title": "Mechanics for Engineers",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.7-9)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=7",
+            "year": 2023,
+            "pages": "p.7-9",
             "source": "vision"
           },
           {
@@ -23451,6 +23731,14 @@
             "source": "path"
           },
           {
+            "title": "Basic Circuit Analysis",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.16-19)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=16",
+            "year": 2023,
+            "pages": "p.16-19",
+            "source": "vision"
+          },
+          {
             "title": "Basic Circuit Analysis, ECE, II Sem, Aug 2023.pdf",
             "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/ECE/II SEMESTER/SEPTEMBER 2023/Basic Circuit Analysis, ECE, II Sem, Aug 2023.pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/ECE/II%20SEMESTER/SEPTEMBER%202023/Basic%20Circuit%20Analysis,%20ECE,%20II%20Sem,%20Aug%202023.pdf",
@@ -23472,6 +23760,22 @@
             "source": "path"
           },
           {
+            "title": "Basic Electrical Engineering",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.42-43)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=42",
+            "year": 2023,
+            "pages": "p.42-43",
+            "source": "vision"
+          },
+          {
+            "title": "Basic Electrical Engineering",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.47-48)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=47",
+            "year": 2023,
+            "pages": "p.47-48",
+            "source": "vision"
+          },
+          {
             "title": "Basic Electrical Engineering, ECE, II Sem, Aug 2023.pdf",
             "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/ECE/II SEMESTER/SEPTEMBER 2023/Basic Electrical Engineering, ECE, II Sem, Aug 2023.pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/ECE/II%20SEMESTER/SEPTEMBER%202023/Basic%20Electrical%20Engineering,%20ECE,%20II%20Sem,%20Aug%202023.pdf",
@@ -23486,11 +23790,35 @@
             "source": "path"
           },
           {
+            "title": "Basic Engineering Drawing",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.20-21)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=20",
+            "year": 2023,
+            "pages": "p.20-21",
+            "source": "vision"
+          },
+          {
+            "title": "Basic Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.36-38)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=36",
+            "year": 2023,
+            "pages": "p.36-38",
+            "source": "vision"
+          },
+          {
             "title": "Engineering Mathematics-II, ECE, II Sem, Sept 2023.pdf",
             "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/ECE/II SEMESTER/SEPTEMBER 2023/Engineering Mathematics-II, ECE, II Sem, Sept 2023.pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/ECE/II%20SEMESTER/SEPTEMBER%202023/Engineering%20Mathematics-II,%20ECE,%20II%20Sem,%20Sept%202023.pdf",
             "year": 2023,
             "source": "path"
+          },
+          {
+            "title": "Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.10-12)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=10",
+            "year": 2023,
+            "pages": "p.10-12",
+            "source": "vision"
           },
           {
             "title": "English Language & Communication",
@@ -23506,6 +23834,14 @@
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/ECE/II%20SEMESTER/SEPTEMBER%202023/Problem%20Solving%20through%20Object-Oriented%20Programme,%20ECE,%20II%20Sem,%20Aug%202023.pdf",
             "year": 2023,
             "source": "path"
+          },
+          {
+            "title": "Problem Solving through Object-Oriented Programming",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.56-61)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=56",
+            "year": 2023,
+            "pages": "p.56-61",
+            "source": "vision"
           }
         ]
       },
@@ -25673,6 +26009,22 @@
             "source": "vision"
           },
           {
+            "title": "Human Values and Professional Ethics-II",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.8-12)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=8",
+            "year": 2023,
+            "pages": "p.8-12",
+            "source": "vision"
+          },
+          {
+            "title": "Human Values and Professional Ethics-II",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.1-4)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=1",
+            "year": 2023,
+            "pages": "p.1-4",
+            "source": "vision"
+          },
+          {
             "title": "Numerical Methods, Probability and Statistics, EEE, IV Sem, Aug 2023.pdf",
             "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/EEE/IV SEMESTER/AUGUST 2023/Numerical Methods, Probability and Statistics, EEE, IV Sem, Aug 2023.pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/EEE/IV%20SEMESTER/AUGUST%202023/Numerical%20Methods,%20Probability%20and%20Statistics,%20EEE,%20IV%20Sem,%20Aug%202023.pdf",
@@ -26083,6 +26435,14 @@
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/EEE/I%20SEMESTER/AUGUST%202023/English%20Language%20and%20Communication,%20EEE,%20I%20Sem,%20Supply%20Aug%202023.pdf",
             "year": 2023,
             "source": "path"
+          },
+          {
+            "title": "Programming for Problem Solving",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.22-25)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=22",
+            "year": 2023,
+            "pages": "p.22-25",
+            "source": "vision"
           }
         ],
         "VII": [
@@ -30845,11 +31205,27 @@
             "source": "path"
           },
           {
+            "title": "Learning to Learn (OE-I)",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.24-35)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=24",
+            "year": 2023,
+            "pages": "p.24-35",
+            "source": "vision"
+          },
+          {
             "title": "Linear Algebra (OE-I)",
             "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers3-29092023.pdf (p.27-28)",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers3-29092023.pdf#page=27",
             "year": 2023,
             "pages": "p.27-28",
+            "source": "vision"
+          },
+          {
+            "title": "Mechanics for Engineers",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.7-9)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=7",
+            "year": 2023,
+            "pages": "p.7-9",
             "source": "vision"
           },
           {
@@ -31358,6 +31734,30 @@
             "source": "path"
           },
           {
+            "title": "Basic Electrical Engineering",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.42-43)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=42",
+            "year": 2023,
+            "pages": "p.42-43",
+            "source": "vision"
+          },
+          {
+            "title": "Basic Electrical Engineering",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.47-48)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=47",
+            "year": 2023,
+            "pages": "p.47-48",
+            "source": "vision"
+          },
+          {
+            "title": "Basic Engineering Drawing",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.20-21)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=20",
+            "year": 2023,
+            "pages": "p.20-21",
+            "source": "vision"
+          },
+          {
             "title": "Basic Engineering Drawing, EEE, II Sem, Aug 2023.pdf",
             "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/EEE/II SEMESTER/SEPTEMBER 2023/Basic Engineering Drawing, EEE, II Sem, Aug 2023.pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/EEE/II%20SEMESTER/SEPTEMBER%202023/Basic%20Engineering%20Drawing,%20EEE,%20II%20Sem,%20Aug%202023.pdf",
@@ -31372,6 +31772,30 @@
             "source": "path"
           },
           {
+            "title": "Basic Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.36-38)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=36",
+            "year": 2023,
+            "pages": "p.36-38",
+            "source": "vision"
+          },
+          {
+            "title": "Circuit Theory",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.4-6)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=4",
+            "year": 2023,
+            "pages": "p.4-6",
+            "source": "vision"
+          },
+          {
+            "title": "Circuit Theory",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.26-28)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=26",
+            "year": 2023,
+            "pages": "p.26-28",
+            "source": "vision"
+          },
+          {
             "title": "Circuit Theory, EEE, II Sem, Aug 2023.pdf",
             "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/EEE/II SEMESTER/SEPTEMBER 2023/Circuit Theory, EEE, II Sem, Aug 2023.pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/EEE/II%20SEMESTER/SEPTEMBER%202023/Circuit%20Theory,%20EEE,%20II%20Sem,%20Aug%202023.pdf",
@@ -31384,6 +31808,22 @@
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/EEE/II%20SEMESTER/SEPTEMBER%202023/Circuit%20Theory,%20EEE,%20II%20Sem,%20supply,%20Sept%202023.pdf",
             "year": 2023,
             "source": "path"
+          },
+          {
+            "title": "Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.62-69)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=62",
+            "year": 2023,
+            "pages": "p.62-69",
+            "source": "vision"
+          },
+          {
+            "title": "Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.76-82)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=76",
+            "year": 2023,
+            "pages": "p.76-82",
+            "source": "vision"
           },
           {
             "title": "English Language & Communication",
@@ -34236,6 +34676,30 @@
             "source": "path"
           },
           {
+            "title": "Basic Electrical Engineering",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.42-43)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=42",
+            "year": 2023,
+            "pages": "p.42-43",
+            "source": "vision"
+          },
+          {
+            "title": "Basic Electrical Engineering",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.47-48)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=47",
+            "year": 2023,
+            "pages": "p.47-48",
+            "source": "vision"
+          },
+          {
+            "title": "Basic Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.36-38)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=36",
+            "year": 2023,
+            "pages": "p.36-38",
+            "source": "vision"
+          },
+          {
             "title": "Engineering Drawing-II",
             "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers2-29092023.pdf (p.29-30)",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers2-29092023.pdf#page=29",
@@ -34251,11 +34715,43 @@
             "source": "path"
           },
           {
+            "title": "Engineering Graphics-II",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.44-46)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=44",
+            "year": 2023,
+            "pages": "p.44-46",
+            "source": "vision"
+          },
+          {
             "title": "Engineering Mathematics-II, Mech, II Sem, Sept 2023.pdf",
             "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/MECH/II SEMESTER/AUGUST 2023/Engineering Mathematics-II, Mech, II Sem, Sept 2023.pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/MECH/II%20SEMESTER/AUGUST%202023/Engineering%20Mathematics-II,%20Mech,%20II%20Sem,%20Sept%202023.pdf",
             "year": 2023,
             "source": "path"
+          },
+          {
+            "title": "Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.62-69)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=62",
+            "year": 2023,
+            "pages": "p.62-69",
+            "source": "vision"
+          },
+          {
+            "title": "Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.76-82)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=76",
+            "year": 2023,
+            "pages": "p.76-82",
+            "source": "vision"
+          },
+          {
+            "title": "Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.10-12)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=10",
+            "year": 2023,
+            "pages": "p.10-12",
+            "source": "vision"
           },
           {
             "title": "Engineering Mechanics, II Sem, Supply Sept 2023, Mech.pdf",
@@ -39316,11 +39812,27 @@
             "source": "path"
           },
           {
+            "title": "Basic Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.29-32)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=29",
+            "year": 2023,
+            "pages": "p.29-32",
+            "source": "vision"
+          },
+          {
             "title": "English Language & Communication",
             "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers10-29092023.pdf (p.22-24)",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers10-29092023.pdf#page=22",
             "year": 2023,
             "pages": "p.22-24",
+            "source": "vision"
+          },
+          {
+            "title": "Human Values and Professional Ethics-I",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.33-37)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=33",
+            "year": 2023,
+            "pages": "p.33-37",
             "source": "vision"
           }
         ],
@@ -39630,6 +40142,14 @@
             "source": "vision"
           },
           {
+            "title": "Learning to Learn (OE-I)",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.24-35)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=24",
+            "year": 2023,
+            "pages": "p.24-35",
+            "source": "vision"
+          },
+          {
             "title": "Linear Algebra (OE-I)",
             "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers3-29092023.pdf (p.27-28)",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers3-29092023.pdf#page=27",
@@ -39650,6 +40170,14 @@
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/MECH/III%20SEMESTER/Materials,%20Engineering,%20Mech,%20III%20Sem,%20Aug%202023.pdf",
             "year": 2023,
             "source": "path"
+          },
+          {
+            "title": "Mechanics for Engineers",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.7-9)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=7",
+            "year": 2023,
+            "pages": "p.7-9",
+            "source": "vision"
           },
           {
             "title": "Mechanics for Engineers, III Sem, Supply, Aug 2023, Mech.pdf",
@@ -40005,6 +40533,14 @@
             "source": "path"
           },
           {
+            "title": "Basic Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.29-32)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=29",
+            "year": 2023,
+            "pages": "p.29-32",
+            "source": "vision"
+          },
+          {
             "title": "Calculus and Linear Algebra, I Sem, AIML, Aug 2023.pdf",
             "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/AIML/I SEMESTER/August 2023/Calculus and Linear Algebra, I Sem, AIML, Aug 2023.pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/AIML/I%20SEMESTER/August%202023/Calculus%20and%20Linear%20Algebra,%20I%20Sem,%20AIML,%20Aug%202023.pdf",
@@ -40017,6 +40553,14 @@
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/AIML/I%20SEMESTER/August%202023/Calculus,%20AIML,%20I%20Sem,%20Aug%202023.pdf",
             "year": 2023,
             "source": "path"
+          },
+          {
+            "title": "Programming for Problem Solving",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.22-25)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=22",
+            "year": 2023,
+            "pages": "p.22-25",
+            "source": "vision"
           },
           {
             "title": "Semiconductor Physics and Optoelectronic Devices, AIML, I Sem, Aug 2023.pdf",
@@ -40304,11 +40848,27 @@
             "source": "path"
           },
           {
+            "title": "Learning to Learn (OE-I)",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.24-35)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=24",
+            "year": 2023,
+            "pages": "p.24-35",
+            "source": "vision"
+          },
+          {
             "title": "Linear Algebra (OE-I)",
             "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers3-29092023.pdf (p.27-28)",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers3-29092023.pdf#page=27",
             "year": 2023,
             "pages": "p.27-28",
+            "source": "vision"
+          },
+          {
+            "title": "Mechanics for Engineers",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.7-9)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=7",
+            "year": 2023,
+            "pages": "p.7-9",
             "source": "vision"
           },
           {
@@ -42646,11 +43206,51 @@
             "source": "path"
           },
           {
+            "title": "Database Management Systems",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers6-29092023.pdf (p.13-21)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers6-29092023.pdf#page=13",
+            "year": 2023,
+            "pages": "p.13-21",
+            "source": "vision"
+          },
+          {
+            "title": "Database Management Systems",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.5-19)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=5",
+            "year": 2023,
+            "pages": "p.5-19",
+            "source": "vision"
+          },
+          {
             "title": "Design and Analysis of Algorithms",
             "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers10-29092023.pdf (p.25-27)",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers10-29092023.pdf#page=25",
             "year": 2023,
             "pages": "p.25-27",
+            "source": "vision"
+          },
+          {
+            "title": "Design and Analysis of Algorithms",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.13-20)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=13",
+            "year": 2023,
+            "pages": "p.13-20",
+            "source": "vision"
+          },
+          {
+            "title": "Design and Analysis of Algorithms",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers6-29092023.pdf (p.1-12)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers6-29092023.pdf#page=1",
+            "year": 2023,
+            "pages": "p.1-12",
+            "source": "vision"
+          },
+          {
+            "title": "Design and Analysis of Algorithms",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.20-23)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=20",
+            "year": 2023,
+            "pages": "p.20-23",
             "source": "vision"
           },
           {
@@ -42674,6 +43274,14 @@
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers10-29092023.pdf#page=19",
             "year": 2023,
             "pages": "p.19-21",
+            "source": "vision"
+          },
+          {
+            "title": "Machine Learning",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.21-23)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=21",
+            "year": 2023,
+            "pages": "p.21-23",
             "source": "vision"
           },
           {
@@ -46015,6 +46623,22 @@
             "source": "path"
           },
           {
+            "title": "Basic Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.36-38)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=36",
+            "year": 2023,
+            "pages": "p.36-38",
+            "source": "vision"
+          },
+          {
+            "title": "Engineering Graphics-II",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.44-46)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=44",
+            "year": 2023,
+            "pages": "p.44-46",
+            "source": "vision"
+          },
+          {
             "title": "English Language & Communication",
             "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers2-29092023.pdf (p.23-26)",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers2-29092023.pdf#page=23",
@@ -46083,6 +46707,30 @@
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/AIML/II%20SEMESTER/September%202023/Logic%20and%20Switch%20Theory,%20AIML,%20II%20sem,%20Sept%202023.pdf",
             "year": 2023,
             "source": "path"
+          },
+          {
+            "title": "Logic and Switching Theory",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.49-52)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=49",
+            "year": 2023,
+            "pages": "p.49-52",
+            "source": "vision"
+          },
+          {
+            "title": "Logic and Switching Theory",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.70-73)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=70",
+            "year": 2023,
+            "pages": "p.70-73",
+            "source": "vision"
+          },
+          {
+            "title": "Logic and Switching Theory",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.13-15)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=13",
+            "year": 2023,
+            "pages": "p.13-15",
+            "source": "vision"
           },
           {
             "title": "Material Chemistry, AIML, II Sem, Backlog, Aug 2023.pdf",
@@ -47339,6 +47987,38 @@
             "source": "path"
           },
           {
+            "title": "Basic Electrical Engineering",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.42-43)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=42",
+            "year": 2023,
+            "pages": "p.42-43",
+            "source": "vision"
+          },
+          {
+            "title": "Basic Electrical Engineering",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.47-48)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=47",
+            "year": 2023,
+            "pages": "p.47-48",
+            "source": "vision"
+          },
+          {
+            "title": "Basic Electronics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.39-41)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=39",
+            "year": 2023,
+            "pages": "p.39-41",
+            "source": "vision"
+          },
+          {
+            "title": "Basic Electronics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.53-55)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=53",
+            "year": 2023,
+            "pages": "p.53-55",
+            "source": "vision"
+          },
+          {
             "title": "Basic Electronics, I.T, II Sem, Sept 2023.pdf",
             "path": "BE/Bachelor of Engineering/2023/B.TECH Question Papers July 2023/FIRST YEAR/I T/II SEMESTER/SEPTEMBER 2023/Basic Electronics, I.T, II Sem, Sept 2023.pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/I%20T/II%20SEMESTER/SEPTEMBER%202023/Basic%20Electronics,%20I.T,%20II%20Sem,%20Sept%202023.pdf",
@@ -47351,6 +48031,22 @@
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/FIRST%20YEAR/I%20T/II%20SEMESTER/SEPTEMBER%202023/Basic%20Electronics,%20IT,%20II%20Sem,%20Aug%202023.pdf",
             "year": 2023,
             "source": "path"
+          },
+          {
+            "title": "Basic Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.36-38)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=36",
+            "year": 2023,
+            "pages": "p.36-38",
+            "source": "vision"
+          },
+          {
+            "title": "Basic Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.74-75)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=74",
+            "year": 2023,
+            "pages": "p.74-75",
+            "source": "vision"
           },
           {
             "title": "Basic Engineering Mechanics, IT, II Sem, Aug 2023.pdf",
@@ -49147,6 +49843,14 @@
             "source": "path"
           },
           {
+            "title": "Learning to Learn (OE-I)",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.24-35)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=24",
+            "year": 2023,
+            "pages": "p.24-35",
+            "source": "vision"
+          },
+          {
             "title": "Linear Algebra (OE-I)",
             "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers3-29092023.pdf (p.27-28)",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers3-29092023.pdf#page=27",
@@ -49160,6 +49864,14 @@
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/I%20T/III%20SEMESTER/AUGUST%202023/Linear%20Algebra,%20III%20Sem,%20Supply,%20Aug%202023,%20I%20T.pdf",
             "year": 2023,
             "source": "path"
+          },
+          {
+            "title": "Mechanics for Engineers",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.7-9)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=7",
+            "year": 2023,
+            "pages": "p.7-9",
+            "source": "vision"
           },
           {
             "title": "Non-Conventional Energy Sources (OE-I)",
@@ -51563,6 +52275,22 @@
             "source": "path"
           },
           {
+            "title": "Human Values and Professional Ethics-II",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.8-12)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=8",
+            "year": 2023,
+            "pages": "p.8-12",
+            "source": "vision"
+          },
+          {
+            "title": "Human Values and Professional Ethics-II",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf (p.1-4)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf#page=1",
+            "year": 2023,
+            "pages": "p.1-4",
+            "source": "vision"
+          },
+          {
             "title": "Human Values and Professional Ethics-II, IV Sem, I T, Aug 2023.pdf",
             "path": "Bachelor of Engineering/2023/B.TECH Question Papers July 2023/SECOND YEAR/I T/IV SEMESTER/AUGUST 2023/Human Values and Professional Ethics-II, IV Sem, I T, Aug 2023.pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/SECOND%20YEAR/I%20T/IV%20SEMESTER/AUGUST%202023/Human%20Values%20and%20Professional%20Ethics-II,%20IV%20Sem,%20I%20T,%20Aug%202023.pdf",
@@ -53239,6 +53967,303 @@
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/B.TECH%20Question%20Papers%20July%202023/THIRD%20YEAR/I%20T/VI%20SEMESTER/JULY%202023/Web%20Technologies,%20I%20T,%20June%202023,%20VI%20Sem.pdf",
             "year": 2023,
             "source": "path"
+          }
+        ],
+        "I": [
+          {
+            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Basic Electrical Engineering (I.T.).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Basic Electrical Engineering (I.T.).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Basic%20Electrical%20Engineering%20(I.T.).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Basic Engineering Drawing (Common for CSE, AIML & IT).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Basic Engineering Drawing (Common for CSE, AIML & IT).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Basic%20Engineering%20Drawing%20(Common%20for%20CSE,%20AIML%20&%20IT).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Basic Engineering Mechanics (Common for NO CSE, AIML, ECE & IT; O Civil & Mech.).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Basic Engineering Mechanics (Common for NO CSE, AIML, ECE & IT; O Civil & Mech.).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Basic%20Engineering%20Mechanics%20(Common%20for%20NO%20CSE,%20AIML,%20ECE%20&%20IT%3B%20O%20Civil%20&%20Mech.).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Calculus & Linear Algebra (R-25) (Common for CSE, AIML & IT).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Calculus & Linear Algebra (R-25) (Common for CSE, AIML & IT).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Calculus%20&%20Linear%20Algebra%20(R-25)%20(Common%20for%20CSE,%20AIML%20&%20IT).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Calculus (R-21 & R-22) (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Calculus (R-21 & R-22) (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Calculus%20(R-21%20&%20R-22)%20(Common%20for%20All).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – English Language & Communication (Common for EEE, ECE & IT).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – English Language & Communication (Common for EEE, ECE & IT).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20English%20Language%20&%20Communication%20(Common%20for%20EEE,%20ECE%20&%20IT).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Learning to Learn (Common for CSE, AIML & IT).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Learning to Learn (Common for CSE, AIML & IT).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Learning%20to%20Learn%20(Common%20for%20CSE,%20AIML%20&%20IT).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Physics of Semiconductors and Optoelectronic Devices (Common for CSE, AIML & IT).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Physics of Semiconductors and Optoelectronic Devices (Common for CSE, AIML & IT).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Physics%20of%20Semiconductors%20and%20Optoelectronic%20Devices%20(Common%20for%20CSE,%20AIML%20&%20IT).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Programming for Problem Solving (NO CSE & AIML; O EEE, ECE, Mech. & IT).pdf",
+            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Programming for Problem Solving (NO CSE & AIML; O EEE, ECE, Mech. & IT).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Programming%20for%20Problem%20Solving%20(NO%20CSE%20&%20AIML%3B%20O%20EEE,%20ECE,%20Mech.%20&%20IT).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supply, July.-2025. Engineering Mathematics-I (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply, July.-2025. Engineering Mathematics-I (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply,%20July.-2025.%20Engineering%20Mathematics-I%20(Common%20for%20All).pdf",
+            "year": 2026,
+            "source": "path"
+          },
+          {
+            "title": "B.E. (I.T.) [I-Semester Advanced Supplementary Examinations, JulyAug.-2025 Basic Electronics.pdf",
+            "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) [I-Semester Advanced Supplementary Examinations, JulyAug.-2025 Basic Electronics.pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20%5BI-Semester%20Advanced%20Supplementary%20Examinations,%20JulyAug.-2025%20Basic%20Electronics.pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. (I.T.) [I-Semester Advanced Supplementary Examinations, JulyAug.-2025 Basic Electronics.pdf",
+            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) [I-Semester Advanced Supplementary Examinations, JulyAug.-2025 Basic Electronics.pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20%5BI-Semester%20Advanced%20Supplementary%20Examinations,%20JulyAug.-2025%20Basic%20Electronics.pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. (I.T.) [I-Semester Advanced Supplementary Examinations, JulyAug.-2025 Basic Electronics.pdf",
+            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 19 Papers-23122025 OK/B.E. (I.T.) [I-Semester Advanced Supplementary Examinations, JulyAug.-2025 Basic Electronics.pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2019%20Papers-23122025%20OK/B.E.%20(I.T.)%20%5BI-Semester%20Advanced%20Supplementary%20Examinations,%20JulyAug.-2025%20Basic%20Electronics.pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. (I.T.) I-Semester Supply Exams, July.-2025.Python Programming.pdf",
+            "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) I-Semester Supply Exams, July.-2025.Python Programming.pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20I-Semester%20Supply%20Exams,%20July.-2025.Python%20Programming.pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. (I.T.) I-Semester Supply Exams, July.-2025.Python Programming.pdf",
+            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) I-Semester Supply Exams, July.-2025.Python Programming.pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20I-Semester%20Supply%20Exams,%20July.-2025.Python%20Programming.pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. (I.T.) I-Semester Supply Exams, July.-2025.Python Programming.pdf",
+            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 12 Papers-23122025 OK/B.E. (I.T.) I-Semester Supply Exams, July.-2025.Python Programming.pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2012%20Papers-23122025%20OK/B.E.%20(I.T.)%20I-Semester%20Supply%20Exams,%20July.-2025.Python%20Programming.pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Main & Backlog Exams, Jan.Feb.-2025, English Language and Communication (EEE, ECE, & IT  Mech. Engg.).pdf",
+            "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Main & Backlog Exams, Jan.Feb.-2025, English Language and Communication (EEE, ECE, & IT  Mech. Engg.).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Main%20&%20Backlog%20Exams,%20Jan.Feb.-2025,%20English%20Language%20and%20Communication%20(EEE,%20ECE,%20&%20IT%20%20Mech.%20Engg.).pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Main & Backlog Exams, Jan.Feb.-2025, English Language and Communication (EEE, ECE, & IT  Mech. Engg.).pdf",
+            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Main & Backlog Exams, Jan.Feb.-2025, English Language and Communication (EEE, ECE, & IT  Mech. Engg.).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Main%20&%20Backlog%20Exams,%20Jan.Feb.-2025,%20English%20Language%20and%20Communication%20(EEE,%20ECE,%20&%20IT%20%20Mech.%20Engg.).pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Main & Backlog Exams, Jan.Feb.-2025, English Language and Communication (EEE, ECE, & IT  Mech. Engg.).pdf",
+            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 18 Papers-23122025 OK/B.E. I-Semester Main & Backlog Exams, Jan.Feb.-2025, English Language and Communication (EEE, ECE, & IT  Mech. Engg.).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2018%20Papers-23122025%20OK/B.E.%20I-Semester%20Main%20&%20Backlog%20Exams,%20Jan.Feb.-2025,%20English%20Language%20and%20Communication%20(EEE,%20ECE,%20&%20IT%20%20Mech.%20Engg.).pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supply Exams, July-2025 Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
+            "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply Exams, July-2025 Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply%20Exams,%20July-2025%20Physics%20of%20Semiconductors%20&%20Optoelectronic%20Devices%20(CSE,%20AIML%20&%20IT).pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supply Exams, July-2025 Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
+            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply Exams, July-2025 Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply%20Exams,%20July-2025%20Physics%20of%20Semiconductors%20&%20Optoelectronic%20Devices%20(CSE,%20AIML%20&%20IT).pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supply Exams, July-2025 Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
+            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 14 Papers-23122025 OK/B.E. I-Semester Supply Exams, July-2025 Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2014%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply%20Exams,%20July-2025%20Physics%20of%20Semiconductors%20&%20Optoelectronic%20Devices%20(CSE,%20AIML%20&%20IT).pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supply Exams, July-2025. Basic Engineering Drawing (CSE, AIML & IT).pdf",
+            "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply Exams, July-2025. Basic Engineering Drawing (CSE, AIML & IT).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply%20Exams,%20July-2025.%20Basic%20Engineering%20Drawing%20(CSE,%20AIML%20&%20IT).pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supply Exams, July-2025. Basic Engineering Drawing (CSE, AIML & IT).pdf",
+            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply Exams, July-2025. Basic Engineering Drawing (CSE, AIML & IT).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply%20Exams,%20July-2025.%20Basic%20Engineering%20Drawing%20(CSE,%20AIML%20&%20IT).pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supply Exams, July-2025. Basic Engineering Drawing (CSE, AIML & IT).pdf",
+            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 15 Papers-23122025 OK/B.E. I-Semester Supply Exams, July-2025. Basic Engineering Drawing (CSE, AIML & IT).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2015%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply%20Exams,%20July-2025.%20Basic%20Engineering%20Drawing%20(CSE,%20AIML%20&%20IT).pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supply, July.-2025 Programming for Problem Solving (CSE & AIML, Civil, EEE, ECE, Mech. & IT).pdf",
+            "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply, July.-2025 Programming for Problem Solving (CSE & AIML, Civil, EEE, ECE, Mech. & IT).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply,%20July.-2025%20Programming%20for%20Problem%20Solving%20(CSE%20&%20AIML,%20Civil,%20EEE,%20ECE,%20Mech.%20&%20IT).pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supply, July.-2025 Programming for Problem Solving (CSE & AIML, Civil, EEE, ECE, Mech. & IT).pdf",
+            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply, July.-2025 Programming for Problem Solving (CSE & AIML, Civil, EEE, ECE, Mech. & IT).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply,%20July.-2025%20Programming%20for%20Problem%20Solving%20(CSE%20&%20AIML,%20Civil,%20EEE,%20ECE,%20Mech.%20&%20IT).pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supply, July.-2025 Programming for Problem Solving (CSE & AIML, Civil, EEE, ECE, Mech. & IT).pdf",
+            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 13 Papers-23122025 OK/B.E. I-Semester Supply, July.-2025 Programming for Problem Solving (CSE & AIML, Civil, EEE, ECE, Mech. & IT).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2013%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply,%20July.-2025%20Programming%20for%20Problem%20Solving%20(CSE%20&%20AIML,%20Civil,%20EEE,%20ECE,%20Mech.%20&%20IT).pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supply, July.-2025. Calculus & Linear Algebra (Common for CSE, AIML & IT).pdf",
+            "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply, July.-2025. Calculus & Linear Algebra (Common for CSE, AIML & IT).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply,%20July.-2025.%20Calculus%20&%20Linear%20Algebra%20(Common%20for%20CSE,%20AIML%20&%20IT).pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supply, July.-2025. Calculus & Linear Algebra (Common for CSE, AIML & IT).pdf",
+            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply, July.-2025. Calculus & Linear Algebra (Common for CSE, AIML & IT).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply,%20July.-2025.%20Calculus%20&%20Linear%20Algebra%20(Common%20for%20CSE,%20AIML%20&%20IT).pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supply, July.-2025. Calculus & Linear Algebra (Common for CSE, AIML & IT).pdf",
+            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 11 Papers-23122025 OK/B.E. I-Semester Supply, July.-2025. Calculus & Linear Algebra (Common for CSE, AIML & IT).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2011%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply,%20July.-2025.%20Calculus%20&%20Linear%20Algebra%20(Common%20for%20CSE,%20AIML%20&%20IT).pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supply, July.-2025. Engineering Mathematics-I (Common for All).pdf",
+            "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply, July.-2025. Engineering Mathematics-I (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply,%20July.-2025.%20Engineering%20Mathematics-I%20(Common%20for%20All).pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supply, July.-2025. Engineering Mathematics-I (Common for All).pdf",
+            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 10 Papers-23122025 OK/B.E. I-Semester Supply, July.-2025. Engineering Mathematics-I (Common for All).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2010%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply,%20July.-2025.%20Engineering%20Mathematics-I%20(Common%20for%20All).pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supply, July.-2025.Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
+            "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply, July.-2025.Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply,%20July.-2025.Physics%20of%20Semiconductors%20&%20Optoelectronic%20Devices%20(CSE,%20AIML%20&%20IT).pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supply, July.-2025.Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
+            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply, July.-2025.Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply,%20July.-2025.Physics%20of%20Semiconductors%20&%20Optoelectronic%20Devices%20(CSE,%20AIML%20&%20IT).pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "B.E. I-Semester Supply, July.-2025.Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
+            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 16 Papers-23122025 OK/B.E. I-Semester Supply, July.-2025.Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2016%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply,%20July.-2025.Physics%20of%20Semiconductors%20&%20Optoelectronic%20Devices%20(CSE,%20AIML%20&%20IT).pdf",
+            "year": 2025,
+            "source": "path"
+          },
+          {
+            "title": "Basic Electrical Engineering  B.E. I-Sem, IT,  Jan  & Feb 2024.pdf",
+            "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FIRST YEAR/I T/I SEMESTER/February 2024/Basic Electrical Engineering  B.E. I-Sem, IT,  Jan  & Feb 2024.pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FIRST%20YEAR/I%20T/I%20SEMESTER/February%202024/Basic%20Electrical%20Engineering%20%20B.E.%20I-Sem,%20IT,%20%20Jan%20%20&%20Feb%202024.pdf",
+            "year": 2024,
+            "source": "path"
+          },
+          {
+            "title": "Basic Engineering Drawing  B.E. I  Sem, IT,  Jan & Feb.-2024.pdf",
+            "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FIRST YEAR/I T/I SEMESTER/February 2024/Basic Engineering Drawing  B.E. I  Sem, IT,  Jan & Feb.-2024.pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FIRST%20YEAR/I%20T/I%20SEMESTER/February%202024/Basic%20Engineering%20Drawing%20%20B.E.%20I%20%20Sem,%20IT,%20%20Jan%20&%20Feb.-2024.pdf",
+            "year": 2024,
+            "source": "path"
+          },
+          {
+            "title": "BE-I-Semester Supply July 2024 Calculus & Linear Algebra (CSE, AIML & IT).pdf",
+            "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/I SEMESTER/JUNE 2024/BE-I-Semester Supply July 2024 Calculus & Linear Algebra (CSE, AIML & IT).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/I%20SEMESTER/JUNE%202024/BE-I-Semester%20Supply%20July%202024%20Calculus%20&%20Linear%20Algebra%20(CSE,%20AIML%20&%20IT).pdf",
+            "year": 2024,
+            "source": "path"
+          },
+          {
+            "title": "BE-I-Semester Supply July 2024 Calculus & Linear Algebra (CSE, AIML & IT).pdf",
+            "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FIRST YEAR/I SEMESTER/JUNE 2024/BE-I-Semester Supply July 2024 Calculus & Linear Algebra (CSE, AIML & IT).pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FIRST%20YEAR/I%20SEMESTER/JUNE%202024/BE-I-Semester%20Supply%20July%202024%20Calculus%20&%20Linear%20Algebra%20(CSE,%20AIML%20&%20IT).pdf",
+            "year": 2024,
+            "source": "path"
+          },
+          {
+            "title": "Python Programming for  IT   B.E. I-Sem Main Exams  Jan.Feb.-2024.pdf",
+            "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FIRST YEAR/I T/I SEMESTER/February 2024/Python Programming for  IT   B.E. I-Sem Main Exams  Jan.Feb.-2024.pdf",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FIRST%20YEAR/I%20T/I%20SEMESTER/February%202024/Python%20Programming%20for%20%20IT%20%20%20B.E.%20I-Sem%20Main%20Exams%20%20Jan.Feb.-2024.pdf",
+            "year": 2024,
+            "source": "path"
+          },
+          {
+            "title": "Programming for Problem Solving",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.22-25)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=22",
+            "year": 2023,
+            "pages": "p.22-25",
+            "source": "vision"
           }
         ],
         "V": [
@@ -54978,294 +56003,17 @@
             "year": 2023,
             "source": "path"
           }
-        ],
+        ]
+      },
+      "EEF": {
         "I": [
           {
-            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Basic Electrical Engineering (I.T.).pdf",
-            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Basic Electrical Engineering (I.T.).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Basic%20Electrical%20Engineering%20(I.T.).pdf",
-            "year": 2026,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Basic Engineering Drawing (Common for CSE, AIML & IT).pdf",
-            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Basic Engineering Drawing (Common for CSE, AIML & IT).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Basic%20Engineering%20Drawing%20(Common%20for%20CSE,%20AIML%20&%20IT).pdf",
-            "year": 2026,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Basic Engineering Mechanics (Common for NO CSE, AIML, ECE & IT; O Civil & Mech.).pdf",
-            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Basic Engineering Mechanics (Common for NO CSE, AIML, ECE & IT; O Civil & Mech.).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Basic%20Engineering%20Mechanics%20(Common%20for%20NO%20CSE,%20AIML,%20ECE%20&%20IT%3B%20O%20Civil%20&%20Mech.).pdf",
-            "year": 2026,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Calculus & Linear Algebra (R-25) (Common for CSE, AIML & IT).pdf",
-            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Calculus & Linear Algebra (R-25) (Common for CSE, AIML & IT).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Calculus%20&%20Linear%20Algebra%20(R-25)%20(Common%20for%20CSE,%20AIML%20&%20IT).pdf",
-            "year": 2026,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Calculus (R-21 & R-22) (Common for All).pdf",
-            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Calculus (R-21 & R-22) (Common for All).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Calculus%20(R-21%20&%20R-22)%20(Common%20for%20All).pdf",
-            "year": 2026,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – English Language & Communication (Common for EEE, ECE & IT).pdf",
-            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – English Language & Communication (Common for EEE, ECE & IT).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20English%20Language%20&%20Communication%20(Common%20for%20EEE,%20ECE%20&%20IT).pdf",
-            "year": 2026,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Learning to Learn (Common for CSE, AIML & IT).pdf",
-            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Learning to Learn (Common for CSE, AIML & IT).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Learning%20to%20Learn%20(Common%20for%20CSE,%20AIML%20&%20IT).pdf",
-            "year": 2026,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Physics of Semiconductors and Optoelectronic Devices (Common for CSE, AIML & IT).pdf",
-            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Physics of Semiconductors and Optoelectronic Devices (Common for CSE, AIML & IT).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Physics%20of%20Semiconductors%20and%20Optoelectronic%20Devices%20(Common%20for%20CSE,%20AIML%20&%20IT).pdf",
-            "year": 2026,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supplementary Examinations, July-2026 – Programming for Problem Solving (NO CSE & AIML; O EEE, ECE, Mech. & IT).pdf",
-            "path": "Bachelor of Engineering/2026/Scan PYQ 2026 July Part-1/B.E. I-Semester Supplementary Examinations, July-2026 – Programming for Problem Solving (NO CSE & AIML; O EEE, ECE, Mech. & IT).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Scan%20PYQ%202026%20July%20Part-1/B.E.%20I-Semester%20Supplementary%20Examinations,%20July-2026%20%E2%80%93%20Programming%20for%20Problem%20Solving%20(NO%20CSE%20&%20AIML%3B%20O%20EEE,%20ECE,%20Mech.%20&%20IT).pdf",
-            "year": 2026,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supply, July.-2025. Engineering Mathematics-I (Common for All).pdf",
-            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply, July.-2025. Engineering Mathematics-I (Common for All).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply,%20July.-2025.%20Engineering%20Mathematics-I%20(Common%20for%20All).pdf",
-            "year": 2026,
-            "source": "path"
-          },
-          {
-            "title": "B.E. (I.T.) [I-Semester Advanced Supplementary Examinations, JulyAug.-2025 Basic Electronics.pdf",
-            "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) [I-Semester Advanced Supplementary Examinations, JulyAug.-2025 Basic Electronics.pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20%5BI-Semester%20Advanced%20Supplementary%20Examinations,%20JulyAug.-2025%20Basic%20Electronics.pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. (I.T.) [I-Semester Advanced Supplementary Examinations, JulyAug.-2025 Basic Electronics.pdf",
-            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) [I-Semester Advanced Supplementary Examinations, JulyAug.-2025 Basic Electronics.pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20%5BI-Semester%20Advanced%20Supplementary%20Examinations,%20JulyAug.-2025%20Basic%20Electronics.pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. (I.T.) [I-Semester Advanced Supplementary Examinations, JulyAug.-2025 Basic Electronics.pdf",
-            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 19 Papers-23122025 OK/B.E. (I.T.) [I-Semester Advanced Supplementary Examinations, JulyAug.-2025 Basic Electronics.pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2019%20Papers-23122025%20OK/B.E.%20(I.T.)%20%5BI-Semester%20Advanced%20Supplementary%20Examinations,%20JulyAug.-2025%20Basic%20Electronics.pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. (I.T.) I-Semester Supply Exams, July.-2025.Python Programming.pdf",
-            "path": "BE/Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) I-Semester Supply Exams, July.-2025.Python Programming.pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20I-Semester%20Supply%20Exams,%20July.-2025.Python%20Programming.pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. (I.T.) I-Semester Supply Exams, July.-2025.Python Programming.pdf",
-            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. (I.T.) I-Semester Supply Exams, July.-2025.Python Programming.pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20(I.T.)%20I-Semester%20Supply%20Exams,%20July.-2025.Python%20Programming.pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. (I.T.) I-Semester Supply Exams, July.-2025.Python Programming.pdf",
-            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 12 Papers-23122025 OK/B.E. (I.T.) I-Semester Supply Exams, July.-2025.Python Programming.pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2012%20Papers-23122025%20OK/B.E.%20(I.T.)%20I-Semester%20Supply%20Exams,%20July.-2025.Python%20Programming.pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Main & Backlog Exams, Jan.Feb.-2025, English Language and Communication (EEE, ECE, & IT  Mech. Engg.).pdf",
-            "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Main & Backlog Exams, Jan.Feb.-2025, English Language and Communication (EEE, ECE, & IT  Mech. Engg.).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Main%20&%20Backlog%20Exams,%20Jan.Feb.-2025,%20English%20Language%20and%20Communication%20(EEE,%20ECE,%20&%20IT%20%20Mech.%20Engg.).pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Main & Backlog Exams, Jan.Feb.-2025, English Language and Communication (EEE, ECE, & IT  Mech. Engg.).pdf",
-            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Main & Backlog Exams, Jan.Feb.-2025, English Language and Communication (EEE, ECE, & IT  Mech. Engg.).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Main%20&%20Backlog%20Exams,%20Jan.Feb.-2025,%20English%20Language%20and%20Communication%20(EEE,%20ECE,%20&%20IT%20%20Mech.%20Engg.).pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Main & Backlog Exams, Jan.Feb.-2025, English Language and Communication (EEE, ECE, & IT  Mech. Engg.).pdf",
-            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 18 Papers-23122025 OK/B.E. I-Semester Main & Backlog Exams, Jan.Feb.-2025, English Language and Communication (EEE, ECE, & IT  Mech. Engg.).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2018%20Papers-23122025%20OK/B.E.%20I-Semester%20Main%20&%20Backlog%20Exams,%20Jan.Feb.-2025,%20English%20Language%20and%20Communication%20(EEE,%20ECE,%20&%20IT%20%20Mech.%20Engg.).pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supply Exams, July-2025 Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
-            "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply Exams, July-2025 Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply%20Exams,%20July-2025%20Physics%20of%20Semiconductors%20&%20Optoelectronic%20Devices%20(CSE,%20AIML%20&%20IT).pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supply Exams, July-2025 Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
-            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply Exams, July-2025 Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply%20Exams,%20July-2025%20Physics%20of%20Semiconductors%20&%20Optoelectronic%20Devices%20(CSE,%20AIML%20&%20IT).pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supply Exams, July-2025 Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
-            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 14 Papers-23122025 OK/B.E. I-Semester Supply Exams, July-2025 Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2014%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply%20Exams,%20July-2025%20Physics%20of%20Semiconductors%20&%20Optoelectronic%20Devices%20(CSE,%20AIML%20&%20IT).pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supply Exams, July-2025. Basic Engineering Drawing (CSE, AIML & IT).pdf",
-            "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply Exams, July-2025. Basic Engineering Drawing (CSE, AIML & IT).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply%20Exams,%20July-2025.%20Basic%20Engineering%20Drawing%20(CSE,%20AIML%20&%20IT).pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supply Exams, July-2025. Basic Engineering Drawing (CSE, AIML & IT).pdf",
-            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply Exams, July-2025. Basic Engineering Drawing (CSE, AIML & IT).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply%20Exams,%20July-2025.%20Basic%20Engineering%20Drawing%20(CSE,%20AIML%20&%20IT).pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supply Exams, July-2025. Basic Engineering Drawing (CSE, AIML & IT).pdf",
-            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 15 Papers-23122025 OK/B.E. I-Semester Supply Exams, July-2025. Basic Engineering Drawing (CSE, AIML & IT).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2015%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply%20Exams,%20July-2025.%20Basic%20Engineering%20Drawing%20(CSE,%20AIML%20&%20IT).pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supply, July.-2025 Programming for Problem Solving (CSE & AIML, Civil, EEE, ECE, Mech. & IT).pdf",
-            "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply, July.-2025 Programming for Problem Solving (CSE & AIML, Civil, EEE, ECE, Mech. & IT).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply,%20July.-2025%20Programming%20for%20Problem%20Solving%20(CSE%20&%20AIML,%20Civil,%20EEE,%20ECE,%20Mech.%20&%20IT).pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supply, July.-2025 Programming for Problem Solving (CSE & AIML, Civil, EEE, ECE, Mech. & IT).pdf",
-            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply, July.-2025 Programming for Problem Solving (CSE & AIML, Civil, EEE, ECE, Mech. & IT).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply,%20July.-2025%20Programming%20for%20Problem%20Solving%20(CSE%20&%20AIML,%20Civil,%20EEE,%20ECE,%20Mech.%20&%20IT).pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supply, July.-2025 Programming for Problem Solving (CSE & AIML, Civil, EEE, ECE, Mech. & IT).pdf",
-            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 13 Papers-23122025 OK/B.E. I-Semester Supply, July.-2025 Programming for Problem Solving (CSE & AIML, Civil, EEE, ECE, Mech. & IT).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2013%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply,%20July.-2025%20Programming%20for%20Problem%20Solving%20(CSE%20&%20AIML,%20Civil,%20EEE,%20ECE,%20Mech.%20&%20IT).pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supply, July.-2025. Calculus & Linear Algebra (Common for CSE, AIML & IT).pdf",
-            "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply, July.-2025. Calculus & Linear Algebra (Common for CSE, AIML & IT).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply,%20July.-2025.%20Calculus%20&%20Linear%20Algebra%20(Common%20for%20CSE,%20AIML%20&%20IT).pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supply, July.-2025. Calculus & Linear Algebra (Common for CSE, AIML & IT).pdf",
-            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply, July.-2025. Calculus & Linear Algebra (Common for CSE, AIML & IT).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply,%20July.-2025.%20Calculus%20&%20Linear%20Algebra%20(Common%20for%20CSE,%20AIML%20&%20IT).pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supply, July.-2025. Calculus & Linear Algebra (Common for CSE, AIML & IT).pdf",
-            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 11 Papers-23122025 OK/B.E. I-Semester Supply, July.-2025. Calculus & Linear Algebra (Common for CSE, AIML & IT).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2011%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply,%20July.-2025.%20Calculus%20&%20Linear%20Algebra%20(Common%20for%20CSE,%20AIML%20&%20IT).pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supply, July.-2025. Engineering Mathematics-I (Common for All).pdf",
-            "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply, July.-2025. Engineering Mathematics-I (Common for All).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply,%20July.-2025.%20Engineering%20Mathematics-I%20(Common%20for%20All).pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supply, July.-2025. Engineering Mathematics-I (Common for All).pdf",
-            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 10 Papers-23122025 OK/B.E. I-Semester Supply, July.-2025. Engineering Mathematics-I (Common for All).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2010%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply,%20July.-2025.%20Engineering%20Mathematics-I%20(Common%20for%20All).pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supply, July.-2025.Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
-            "path": "Bachelor of Engineering/2025/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply, July.-2025.Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply,%20July.-2025.Physics%20of%20Semiconductors%20&%20Optoelectronic%20Devices%20(CSE,%20AIML%20&%20IT).pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supply, July.-2025.Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
-            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/ALL FILES/B.E. I-Semester Supply, July.-2025.Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/ALL%20FILES/B.E.%20I-Semester%20Supply,%20July.-2025.Physics%20of%20Semiconductors%20&%20Optoelectronic%20Devices%20(CSE,%20AIML%20&%20IT).pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "B.E. I-Semester Supply, July.-2025.Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
-            "path": "Bachelor of Engineering/2026/Library Question Papers 07-02-2026/Library-Question Papers-19122025/COMPLETED Rough/Scan 16 Papers-23122025 OK/B.E. I-Semester Supply, July.-2025.Physics of Semiconductors & Optoelectronic Devices (CSE, AIML & IT).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2026/Library%20Question%20Papers%2007-02-2026/Library-Question%20Papers-19122025/COMPLETED%20Rough/Scan%2016%20Papers-23122025%20OK/B.E.%20I-Semester%20Supply,%20July.-2025.Physics%20of%20Semiconductors%20&%20Optoelectronic%20Devices%20(CSE,%20AIML%20&%20IT).pdf",
-            "year": 2025,
-            "source": "path"
-          },
-          {
-            "title": "Basic Electrical Engineering  B.E. I-Sem, IT,  Jan  & Feb 2024.pdf",
-            "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FIRST YEAR/I T/I SEMESTER/February 2024/Basic Electrical Engineering  B.E. I-Sem, IT,  Jan  & Feb 2024.pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FIRST%20YEAR/I%20T/I%20SEMESTER/February%202024/Basic%20Electrical%20Engineering%20%20B.E.%20I-Sem,%20IT,%20%20Jan%20%20&%20Feb%202024.pdf",
-            "year": 2024,
-            "source": "path"
-          },
-          {
-            "title": "Basic Engineering Drawing  B.E. I  Sem, IT,  Jan & Feb.-2024.pdf",
-            "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FIRST YEAR/I T/I SEMESTER/February 2024/Basic Engineering Drawing  B.E. I  Sem, IT,  Jan & Feb.-2024.pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FIRST%20YEAR/I%20T/I%20SEMESTER/February%202024/Basic%20Engineering%20Drawing%20%20B.E.%20I%20%20Sem,%20IT,%20%20Jan%20&%20Feb.-2024.pdf",
-            "year": 2024,
-            "source": "path"
-          },
-          {
-            "title": "BE-I-Semester Supply July 2024 Calculus & Linear Algebra (CSE, AIML & IT).pdf",
-            "path": "BE/Bachelor of Engineering/2024/Library-Question June - July 2024/FIRST YEAR/I SEMESTER/JUNE 2024/BE-I-Semester Supply July 2024 Calculus & Linear Algebra (CSE, AIML & IT).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20June%20-%20July%202024/FIRST%20YEAR/I%20SEMESTER/JUNE%202024/BE-I-Semester%20Supply%20July%202024%20Calculus%20&%20Linear%20Algebra%20(CSE,%20AIML%20&%20IT).pdf",
-            "year": 2024,
-            "source": "path"
-          },
-          {
-            "title": "BE-I-Semester Supply July 2024 Calculus & Linear Algebra (CSE, AIML & IT).pdf",
-            "path": "BE/Bachelor of Engineering/2024/Library-Question Papers-Final-19102024/FIRST YEAR/I SEMESTER/JUNE 2024/BE-I-Semester Supply July 2024 Calculus & Linear Algebra (CSE, AIML & IT).pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/Library-Question%20Papers-Final-19102024/FIRST%20YEAR/I%20SEMESTER/JUNE%202024/BE-I-Semester%20Supply%20July%202024%20Calculus%20&%20Linear%20Algebra%20(CSE,%20AIML%20&%20IT).pdf",
-            "year": 2024,
-            "source": "path"
-          },
-          {
-            "title": "Python Programming for  IT   B.E. I-Sem Main Exams  Jan.Feb.-2024.pdf",
-            "path": "Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FIRST YEAR/I T/I SEMESTER/February 2024/Python Programming for  IT   B.E. I-Sem Main Exams  Jan.Feb.-2024.pdf",
-            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FIRST%20YEAR/I%20T/I%20SEMESTER/February%202024/Python%20Programming%20for%20%20IT%20%20%20B.E.%20I-Sem%20Main%20Exams%20%20Jan.Feb.-2024.pdf",
-            "year": 2024,
-            "source": "path"
+            "title": "Basic Engineering Mechanics",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf (p.29-32)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf#page=29",
+            "year": 2023,
+            "pages": "p.29-32",
+            "source": "vision"
           }
         ]
       }
@@ -55337,6 +56085,14 @@
             "source": "path"
           },
           {
+            "title": "Advanced Algorithms",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.39-47)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=39",
+            "year": 2023,
+            "pages": "p.39-47",
+            "source": "vision"
+          },
+          {
             "title": "Data Mining",
             "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers10-29092023.pdf (p.9-12)",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers10-29092023.pdf#page=9",
@@ -55385,11 +56141,27 @@
             "source": "vision"
           },
           {
+            "title": "Pedagogy Studies",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.24-38)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=24",
+            "year": 2023,
+            "pages": "p.24-38",
+            "source": "vision"
+          },
+          {
             "title": "Research Methodology and Intellectual Property Rights",
             "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers4-29092023.pdf (p.15-16)",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers4-29092023.pdf#page=15",
             "year": 2023,
             "pages": "p.15-16",
+            "source": "vision"
+          },
+          {
+            "title": "Skill Development Course-II – Soft Skills (Aptitude)",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.48-52)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=48",
+            "year": 2023,
+            "pages": "p.48-52",
             "source": "vision"
           },
           {
@@ -55477,11 +56249,27 @@
             "source": "vision"
           },
           {
+            "title": "Pedagogy Studies",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.24-38)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=24",
+            "year": 2023,
+            "pages": "p.24-38",
+            "source": "vision"
+          },
+          {
             "title": "Research Methodology and Intellectual Property Rights",
             "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers4-29092023.pdf (p.15-16)",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers4-29092023.pdf#page=15",
             "year": 2023,
             "pages": "p.15-16",
+            "source": "vision"
+          },
+          {
+            "title": "Skill Development Course-II – Soft Skills (Aptitude)",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.48-52)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=48",
+            "year": 2023,
+            "pages": "p.48-52",
             "source": "vision"
           }
         ]
@@ -55618,11 +56406,37 @@
             "source": "vision"
           },
           {
+            "title": "Pedagogy Studies",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.24-38)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=24",
+            "year": 2023,
+            "pages": "p.24-38",
+            "source": "vision"
+          },
+          {
             "title": "Research Methodology and Intellectual Property Rights",
             "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers4-29092023.pdf (p.15-16)",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers4-29092023.pdf#page=15",
             "year": 2023,
             "pages": "p.15-16",
+            "source": "vision"
+          },
+          {
+            "title": "Skill Development Course-II – Soft Skills (Aptitude)",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.48-52)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=48",
+            "year": 2023,
+            "pages": "p.48-52",
+            "source": "vision"
+          }
+        ],
+        "IV": [
+          {
+            "title": "Human Values and Professional Ethics-I",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.1-7)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=1",
+            "year": 2023,
+            "pages": "p.1-7",
             "source": "vision"
           }
         ],
@@ -55738,6 +56552,14 @@
             "source": "vision"
           },
           {
+            "title": "Pedagogy Studies",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.24-38)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=24",
+            "year": 2023,
+            "pages": "p.24-38",
+            "source": "vision"
+          },
+          {
             "title": "Power Electronics Controlled Electric Drives",
             "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers4-29092023.pdf (p.21-22)",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers4-29092023.pdf#page=21",
@@ -55762,11 +56584,29 @@
             "source": "vision"
           },
           {
+            "title": "Skill Development Course-II – Soft Skills (Aptitude)",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.48-52)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=48",
+            "year": 2023,
+            "pages": "p.48-52",
+            "source": "vision"
+          },
+          {
             "title": "ME MTech (EEE CBCS) II Semester Main Exams-June-2019-Renewable Energy Sources.pdf",
             "path": "BE/Bachelor of Engineering/2025/Library Question Papers 15-02-2025/Library-Question Papers-29012025 M.E/ME MTech (EEE CBCS) II Semester Main Exams-June-2019-Renewable Energy Sources.pdf",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2025/Library%20Question%20Papers%2015-02-2025/Library-Question%20Papers-29012025%20M.E/ME%20MTech%20(EEE%20CBCS)%20II%20Semester%20Main%20Exams-June-2019-Renewable%20Energy%20Sources.pdf",
             "year": 2019,
             "source": "path"
+          }
+        ],
+        "IV": [
+          {
+            "title": "Human Values and Professional Ethics-I",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.1-7)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=1",
+            "year": 2023,
+            "pages": "p.1-7",
+            "source": "vision"
           }
         ]
       },
@@ -55902,11 +56742,27 @@
             "source": "vision"
           },
           {
+            "title": "Pedagogy Studies",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.24-38)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=24",
+            "year": 2023,
+            "pages": "p.24-38",
+            "source": "vision"
+          },
+          {
             "title": "Research Methodology and Intellectual Property Rights",
             "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers4-29092023.pdf (p.15-16)",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers4-29092023.pdf#page=15",
             "year": 2023,
             "pages": "p.15-16",
+            "source": "vision"
+          },
+          {
+            "title": "Skill Development Course-II – Soft Skills (Aptitude)",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.48-52)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=48",
+            "year": 2023,
+            "pages": "p.48-52",
             "source": "vision"
           }
         ]
@@ -55964,11 +56820,27 @@
             "source": "vision"
           },
           {
+            "title": "Pedagogy Studies",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.24-38)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=24",
+            "year": 2023,
+            "pages": "p.24-38",
+            "source": "vision"
+          },
+          {
             "title": "Research Methodology and Intellectual Property Rights",
             "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers4-29092023.pdf (p.15-16)",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers4-29092023.pdf#page=15",
             "year": 2023,
             "pages": "p.15-16",
+            "source": "vision"
+          },
+          {
+            "title": "Skill Development Course-II – Soft Skills (Aptitude)",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.48-52)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=48",
+            "year": 2023,
+            "pages": "p.48-52",
             "source": "vision"
           }
         ]
@@ -56026,11 +56898,37 @@
             "source": "vision"
           },
           {
+            "title": "Pedagogy Studies",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.24-38)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=24",
+            "year": 2023,
+            "pages": "p.24-38",
+            "source": "vision"
+          },
+          {
             "title": "Research Methodology and Intellectual Property Rights",
             "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers4-29092023.pdf (p.15-16)",
             "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers4-29092023.pdf#page=15",
             "year": 2023,
             "pages": "p.15-16",
+            "source": "vision"
+          },
+          {
+            "title": "Skill Development Course-II – Soft Skills (Aptitude)",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.48-52)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=48",
+            "year": 2023,
+            "pages": "p.48-52",
+            "source": "vision"
+          }
+        ],
+        "IV": [
+          {
+            "title": "Human Values and Professional Ethics-I",
+            "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf (p.1-7)",
+            "url": "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf#page=1",
+            "year": 2023,
+            "pages": "p.1-7",
             "source": "vision"
           }
         ]
@@ -56075,5 +56973,5 @@
       ]
     }
   ],
-  "items_count": 7955
+  "items_count": 8066
 }
