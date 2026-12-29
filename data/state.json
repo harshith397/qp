@@ -8744,11 +8744,11 @@
         "missing_programme",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T08:12:49.068914+00:00",
+      "updated_at": "2026-12-29T08:20:22.454734+00:00",
       "pdf_sha256": "ce1250d6608c95fd27d1b31c0d91e70e4895dd3d448887b3d916631a3de93cad",
       "vision": {
         "total_pages": 37,
-        "next_page": 12,
+        "next_page": 17,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -8856,6 +8856,56 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 87855.4
+          },
+          "12": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 88060.0
+          },
+          "13": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CSE",
+              "AIML"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Logic and Switching Theory",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CSE,AIML|II|2023|Logic and Switching Theory",
+            "wall_ms": 94758.3
+          },
+          "14": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 88019.5
+          },
+          "15": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 87904.3
+          },
+          "16": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ECE"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Basic Circuit Analysis",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ECE|II|2023|Basic Circuit Analysis",
+            "wall_ms": 92245.1
           }
         }
       }
