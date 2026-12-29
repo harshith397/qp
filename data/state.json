@@ -7218,7 +7218,7 @@
     },
     "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf": {
       "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf",
-      "status": "vision_in_progress",
+      "status": "vision_done",
       "source": "path",
       "raw": "UNIDENTIFIED|ALL|UNIDENTIFIED|UNIDENTIFIED",
       "path_result": {
@@ -7235,11 +7235,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T05:24:46.728673+00:00",
+      "updated_at": "2026-12-29T05:26:11.228211+00:00",
       "pdf_sha256": "eff9a3686094e82f98528840461f48c182a740eaf039444c8f29476dc38c4986",
       "vision": {
         "total_pages": 52,
-        "next_page": 52,
+        "next_page": 53,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -7694,13 +7694,20 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 83238.6
+          },
+          "52": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 82783.1
           }
         }
       }
     },
     "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers6-29092023.pdf": {
       "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers6-29092023.pdf",
-      "status": "needs_vision",
+      "status": "vision_in_progress",
       "source": "path",
       "raw": "UNIDENTIFIED|ALL|VI|2023",
       "path_result": {
@@ -7715,7 +7722,50 @@
         "missing_programme",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-27T11:00:13.881063+00:00"
+      "updated_at": "2026-12-29T05:31:54.990627+00:00",
+      "pdf_sha256": "f6446fb6f2e4958e2aeb8a11428b88af48ef79b0454bf9dba81f867c24cd273b",
+      "vision": {
+        "total_pages": 21,
+        "next_page": 5,
+        "pages": {
+          "1": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CSE",
+              "AIML"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Design and Analysis of Algorithms",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CSE,AIML|IV|2023|Design and Analysis of Algorithms",
+            "wall_ms": 89610.3
+          },
+          "2": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 82602.9
+          },
+          "3": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83083.4
+          },
+          "4": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83928.8
+          }
+        }
+      }
     },
     "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers7-29092023.pdf": {
       "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers7-29092023.pdf",
