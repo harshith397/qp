@@ -7722,11 +7722,11 @@
         "missing_programme",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T05:39:06.516132+00:00",
+      "updated_at": "2026-12-29T05:46:11.377871+00:00",
       "pdf_sha256": "f6446fb6f2e4958e2aeb8a11428b88af48ef79b0454bf9dba81f867c24cd273b",
       "vision": {
         "total_pages": 21,
-        "next_page": 10,
+        "next_page": 15,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -7814,6 +7814,49 @@
             "rotation_cw": 0,
             "raw": "BE|CSE,AIML|IV|2023|Design and Analysis of Algorithms",
             "wall_ms": 89946.6
+          },
+          "10": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83230.4
+          },
+          "11": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 82950.5
+          },
+          "12": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83620.7
+          },
+          "13": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CSE",
+              "AIML"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Database Management Systems",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CSE,AIML|IV|2023|Database Management Systems",
+            "wall_ms": 89306.3
+          },
+          "14": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83782.4
           }
         }
       }
