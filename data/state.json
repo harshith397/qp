@@ -6141,7 +6141,7 @@
     },
     "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers4-29092023.pdf": {
       "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers4-29092023.pdf",
-      "status": "vision_in_progress",
+      "status": "vision_done",
       "source": "path",
       "raw": "UNIDENTIFIED|ALL|UNIDENTIFIED|UNIDENTIFIED",
       "path_result": {
@@ -6158,11 +6158,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T04:08:26.461185+00:00",
+      "updated_at": "2026-12-29T04:09:54.938924+00:00",
       "pdf_sha256": "ec41a47c93ebff33d411ed8ecc545c346b7fc9b3f9d2264752659bcad956a5a9",
       "vision": {
         "total_pages": 98,
-        "next_page": 98,
+        "next_page": 99,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -7205,13 +7205,20 @@
             "rotation_cw": 0,
             "raw": "BE|MECH|IV|2023|Fluid Mechanics and Hydraulic Machines",
             "wall_ms": 90245.0
+          },
+          "98": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 86734.4
           }
         }
       }
     },
     "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers5-29092023.pdf": {
       "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers5-29092023.pdf",
-      "status": "needs_vision",
+      "status": "vision_in_progress",
       "source": "path",
       "raw": "UNIDENTIFIED|ALL|UNIDENTIFIED|UNIDENTIFIED",
       "path_result": {
@@ -7228,7 +7235,51 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-27T10:59:58.972804+00:00"
+      "updated_at": "2026-12-29T04:15:50.491050+00:00",
+      "pdf_sha256": "eff9a3686094e82f98528840461f48c182a740eaf039444c8f29476dc38c4986",
+      "vision": {
+        "total_pages": 52,
+        "next_page": 5,
+        "pages": {
+          "1": {
+            "kind": "PAPER",
+            "programme": "ME",
+            "departments": [
+              "EEE",
+              "ECE",
+              "IT"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Human Values and Professional Ethics-I",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "ME|EEE,ECE,IT|IV|2023|Human Values and Professional Ethics-I",
+            "wall_ms": 90819.3
+          },
+          "2": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 86987.2
+          },
+          "3": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 87358.4
+          },
+          "4": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 86814.1
+          }
+        }
+      }
     },
     "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers6-29092023.pdf": {
       "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers6-29092023.pdf",
