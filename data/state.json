@@ -8744,11 +8744,11 @@
         "missing_programme",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T08:05:17.785620+00:00",
+      "updated_at": "2026-12-29T08:12:49.068914+00:00",
       "pdf_sha256": "ce1250d6608c95fd27d1b31c0d91e70e4895dd3d448887b3d916631a3de93cad",
       "vision": {
         "total_pages": 37,
-        "next_page": 7,
+        "next_page": 12,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -8805,6 +8805,57 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 86954.1
+          },
+          "7": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ALL"
+            ],
+            "semester": "III",
+            "year": 2023,
+            "subject": "Mechanics for Engineers",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ALL|III|2023|Mechanics for Engineers",
+            "wall_ms": 92499.2
+          },
+          "8": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 87507.9
+          },
+          "9": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 87541.0
+          },
+          "10": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CIVIL",
+              "MECH",
+              "ECE"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Engineering Mechanics",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CIVIL,MECH,ECE|II|2023|Engineering Mechanics",
+            "wall_ms": 93889.4
+          },
+          "11": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 87855.4
           }
         }
       }
