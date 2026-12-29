@@ -7235,11 +7235,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T04:42:30.430263+00:00",
+      "updated_at": "2026-12-29T04:49:31.111433+00:00",
       "pdf_sha256": "eff9a3686094e82f98528840461f48c182a740eaf039444c8f29476dc38c4986",
       "vision": {
         "total_pages": 52,
-        "next_page": 22,
+        "next_page": 27,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -7428,6 +7428,48 @@
             "rotation_cw": 0,
             "raw": "BE|CSE,AIML|IV|2023|Machine Learning",
             "wall_ms": 88025.4
+          },
+          "22": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83195.2
+          },
+          "23": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 82894.9
+          },
+          "24": {
+            "kind": "PAPER",
+            "programme": "ME",
+            "departments": [
+              "ALL"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Pedagogy Studies",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "ME|ALL|II|2023|Pedagogy Studies",
+            "wall_ms": 87388.1
+          },
+          "25": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 82596.5
+          },
+          "26": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 82230.5
           }
         }
       }
