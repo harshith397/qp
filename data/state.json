@@ -6158,11 +6158,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T02:10:37.658390+00:00",
+      "updated_at": "2026-12-29T02:17:35.240933+00:00",
       "pdf_sha256": "ec41a47c93ebff33d411ed8ecc545c346b7fc9b3f9d2264752659bcad956a5a9",
       "vision": {
         "total_pages": 98,
-        "next_page": 18,
+        "next_page": 23,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -6352,6 +6352,55 @@
             "rotation_cw": 0,
             "raw": "ME|MECH|II|2023|Design for Manufacture and Assembly",
             "wall_ms": 84185.2
+          },
+          "18": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 80833.1
+          },
+          "19": {
+            "kind": "PAPER",
+            "programme": "ME",
+            "departments": [
+              "ECE"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Embedded Real Time Operating Systems",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "ME|ECE|II|2023|Embedded Real Time Operating Systems",
+            "wall_ms": 84313.6
+          },
+          "20": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 82159.4
+          },
+          "21": {
+            "kind": "PAPER",
+            "programme": "ME",
+            "departments": [
+              "EEE"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Power Electronics Controlled Electric Drives",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "ME|EEE|II|2023|Power Electronics Controlled Electric Drives",
+            "wall_ms": 85357.7
+          },
+          "22": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 82914.2
           }
         }
       }
