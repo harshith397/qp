@@ -5653,11 +5653,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T01:10:30.172180+00:00",
+      "updated_at": "2026-12-29T01:16:55.865187+00:00",
       "pdf_sha256": "50b20428c800ca42d5ea3c522712083f4089b7a1677e3128efc8acd4c9ab8359",
       "vision": {
         "total_pages": 44,
-        "next_page": 17,
+        "next_page": 22,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -5837,6 +5837,62 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 75211.4
+          },
+          "17": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "UNIDENTIFIED"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Environmental Science",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CSE,AIML,EEE,I T,O Mech|II|2023|Environmental Science",
+            "wall_ms": 79308.1
+          },
+          "18": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 74592.8
+          },
+          "19": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "EEE"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Power Systems-I",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|EEE|II|2023|Power Systems-I",
+            "wall_ms": 77375.0
+          },
+          "20": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 74360.7
+          },
+          "21": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "EEE"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Power Systems-I",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|EEE|II|2023|Power Systems-I",
+            "wall_ms": 77698.5
           }
         }
       }
