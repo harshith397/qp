@@ -6158,11 +6158,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T03:22:00.456732+00:00",
+      "updated_at": "2026-12-29T03:31:34.365218+00:00",
       "pdf_sha256": "ec41a47c93ebff33d411ed8ecc545c346b7fc9b3f9d2264752659bcad956a5a9",
       "vision": {
         "total_pages": 98,
-        "next_page": 68,
+        "next_page": 73,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -6881,6 +6881,56 @@
             "rotation_cw": 0,
             "raw": "BE|CIVIL,MECH|IV|2023|Principles of Data Structures",
             "wall_ms": 89145.7
+          },
+          "68": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 84630.8
+          },
+          "69": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CIVIL",
+              "MECH"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Principles of Data Structures",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CIVIL,MECH|IV|2023|Principles of Data Structures",
+            "wall_ms": 89427.7
+          },
+          "70": {
+            "kind": "CONT",
+            "mode": "crop-rot270",
+            "rotation_cw": 270,
+            "raw": "CONT",
+            "wall_ms": 171942.4
+          },
+          "71": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "EEE"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Data Structures Using C",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|EEE|IV|2023|Data Structures Using C",
+            "wall_ms": 87645.7
+          },
+          "72": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 84949.7
           }
         }
       }
