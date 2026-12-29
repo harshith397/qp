@@ -9123,11 +9123,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T09:13:41.899430+00:00",
+      "updated_at": "2026-12-29T09:21:23.956590+00:00",
       "pdf_sha256": "f6ed23f643ae16b6b71b290c24a1974659b68e844e5f18361414aec72ee83080",
       "vision": {
         "total_pages": 67,
-        "next_page": 15,
+        "next_page": 20,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -9263,6 +9263,49 @@
             "rotation_cw": 0,
             "raw": "BE|ECE|II|2023|Basic Circuit Analysis",
             "wall_ms": 94955.0
+          },
+          "15": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 90375.5
+          },
+          "16": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 91216.7
+          },
+          "17": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "EEE",
+              "IT"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Human Values and Professional Ethics-I",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|EEE,IT|II|2023|Human Values and Professional Ethics-I",
+            "wall_ms": 96992.2
+          },
+          "18": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 90359.7
+          },
+          "19": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 91055.3
           }
         }
       }
