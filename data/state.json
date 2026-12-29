@@ -5181,11 +5181,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T00:05:24.764641+00:00",
+      "updated_at": "2026-12-29T00:11:26.978487+00:00",
       "pdf_sha256": "f6662859553e837107807aa53a1a2841f2775fe80071ededb3c823357a485e44",
       "vision": {
         "total_pages": 42,
-        "next_page": 9,
+        "next_page": 14,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -5270,6 +5270,62 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 69968.0
+          },
+          "9": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ALL"
+            ],
+            "semester": "III",
+            "year": 2023,
+            "subject": "Principles of Communication Engineering (OE-I)",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ALL|III|2023|Principles of Communication Engineering (OE-I)",
+            "wall_ms": 73906.1
+          },
+          "10": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 69851.0
+          },
+          "11": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ECE"
+            ],
+            "semester": "III",
+            "year": 2023,
+            "subject": "Electronic Devices",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ECE|III|2023|Electronic Devices",
+            "wall_ms": 72523.9
+          },
+          "12": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 70193.0
+          },
+          "13": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "IT"
+            ],
+            "semester": "III",
+            "year": 2023,
+            "subject": "Discrete Mathematics",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|IT|III|2023|Discrete Mathematics",
+            "wall_ms": 73698.8
           }
         }
       }
