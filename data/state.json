@@ -6158,11 +6158,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T03:31:34.365218+00:00",
+      "updated_at": "2026-12-29T03:38:55.047131+00:00",
       "pdf_sha256": "ec41a47c93ebff33d411ed8ecc545c346b7fc9b3f9d2264752659bcad956a5a9",
       "vision": {
         "total_pages": 98,
-        "next_page": 73,
+        "next_page": 78,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -6931,6 +6931,69 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 84949.7
+          },
+          "73": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "MECH"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Applied Thermodynamics",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|MECH|IV|2023|Applied Thermodynamics",
+            "wall_ms": 87849.4
+          },
+          "74": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "MECH"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Applied Thermodynamics",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|MECH|IV|2023|Applied Thermodynamics",
+            "wall_ms": 88255.0
+          },
+          "75": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CIVIL"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Building Materials and Construction",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CIVIL|IV|2023|Building Materials and Construction",
+            "wall_ms": 88371.1
+          },
+          "76": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 85487.9
+          },
+          "77": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "EEE"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Electrical Measurements & Instrumentation",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|EEE|IV|2023|Electrical Measurements & Instrumentation",
+            "wall_ms": 88808.2
           }
         }
       }
