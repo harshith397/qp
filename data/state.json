@@ -7722,11 +7722,11 @@
         "missing_programme",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T05:31:54.990627+00:00",
+      "updated_at": "2026-12-29T05:39:06.516132+00:00",
       "pdf_sha256": "f6446fb6f2e4958e2aeb8a11428b88af48ef79b0454bf9dba81f867c24cd273b",
       "vision": {
         "total_pages": 21,
-        "next_page": 5,
+        "next_page": 10,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -7763,6 +7763,57 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 83928.8
+          },
+          "5": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CSE",
+              "AIML"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Design and Analysis of Algorithms",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CSE,AIML|IV|2023|Design and Analysis of Algorithms",
+            "wall_ms": 89305.1
+          },
+          "6": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83688.6
+          },
+          "7": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83158.2
+          },
+          "8": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83311.9
+          },
+          "9": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CSE",
+              "AIML"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Design and Analysis of Algorithms",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CSE,AIML|IV|2023|Design and Analysis of Algorithms",
+            "wall_ms": 89946.6
           }
         }
       }
