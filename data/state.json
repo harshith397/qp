@@ -7945,11 +7945,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T06:43:59.187817+00:00",
+      "updated_at": "2026-12-29T06:51:09.094502+00:00",
       "pdf_sha256": "3155cc0ff4837177a823580bc6079816242e48fc1f73666fa70e66ac684542ac",
       "vision": {
         "total_pages": 82,
-        "next_page": 34,
+        "next_page": 39,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -8251,6 +8251,48 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 84745.9
+          },
+          "34": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 84221.4
+          },
+          "35": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 84369.5
+          },
+          "36": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ALL"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Basic Engineering Mechanics",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ALL|II|2023|Basic Engineering Mechanics",
+            "wall_ms": 89270.5
+          },
+          "37": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 85205.7
+          },
+          "38": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 84800.7
           }
         }
       }
