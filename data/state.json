@@ -7235,11 +7235,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T05:03:38.799499+00:00",
+      "updated_at": "2026-12-29T05:10:38.267626+00:00",
       "pdf_sha256": "eff9a3686094e82f98528840461f48c182a740eaf039444c8f29476dc38c4986",
       "vision": {
         "total_pages": 52,
-        "next_page": 37,
+        "next_page": 42,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -7561,6 +7561,48 @@
             "rotation_cw": 0,
             "raw": "ME|ALL|II|2023|Pedagogy Studies",
             "wall_ms": 86799.3
+          },
+          "37": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 82320.9
+          },
+          "38": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 82559.8
+          },
+          "39": {
+            "kind": "PAPER",
+            "programme": "ME",
+            "departments": [
+              "CSE"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Advanced Algorithms",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "ME|CSE|II|2023|Advanced Algorithms",
+            "wall_ms": 86800.8
+          },
+          "40": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 82852.9
+          },
+          "41": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 82772.7
           }
         }
       }
