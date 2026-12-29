@@ -9123,11 +9123,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T09:05:56.484726+00:00",
+      "updated_at": "2026-12-29T09:13:41.899430+00:00",
       "pdf_sha256": "f6ed23f643ae16b6b71b290c24a1974659b68e844e5f18361414aec72ee83080",
       "vision": {
         "total_pages": 67,
-        "next_page": 10,
+        "next_page": 15,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -9214,6 +9214,55 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 89714.3
+          },
+          "10": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 90355.4
+          },
+          "11": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ECE"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Basic Circuit Analysis",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ECE|II|2023|Basic Circuit Analysis",
+            "wall_ms": 95749.0
+          },
+          "12": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 91306.1
+          },
+          "13": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 90800.4
+          },
+          "14": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ECE"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Basic Circuit Analysis",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ECE|II|2023|Basic Circuit Analysis",
+            "wall_ms": 94955.0
           }
         }
       }
