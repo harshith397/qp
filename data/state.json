@@ -5653,11 +5653,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T01:29:57.731732+00:00",
+      "updated_at": "2026-12-29T01:36:38.055165+00:00",
       "pdf_sha256": "50b20428c800ca42d5ea3c522712083f4089b7a1677e3128efc8acd4c9ab8359",
       "vision": {
         "total_pages": 44,
-        "next_page": 32,
+        "next_page": 37,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -6002,6 +6002,55 @@
             "rotation_cw": 0,
             "raw": "BE|EEE|III|2023|Electronics Engineering-I",
             "wall_ms": 81429.8
+          },
+          "32": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 77537.0
+          },
+          "33": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ALL"
+            ],
+            "semester": "III",
+            "year": 2023,
+            "subject": "Principles of Python Programming (OE-I)",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ALL|III|2023|Principles of Python Programming (OE-I)",
+            "wall_ms": 82822.2
+          },
+          "34": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 77963.9
+          },
+          "35": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ALL"
+            ],
+            "semester": "III",
+            "year": 2023,
+            "subject": "Principles of Python Programming (OE-I)",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ALL|III|2023|Principles of Python Programming (OE-I)",
+            "wall_ms": 82621.4
+          },
+          "36": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 77344.4
           }
         }
       }
