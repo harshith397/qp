@@ -5164,7 +5164,7 @@
     },
     "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers2-29092023.pdf": {
       "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers2-29092023.pdf",
-      "status": "vision_in_progress",
+      "status": "vision_done",
       "source": "path",
       "raw": "UNIDENTIFIED|ALL|UNIDENTIFIED|UNIDENTIFIED",
       "path_result": {
@@ -5181,11 +5181,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T00:44:43.056004+00:00",
+      "updated_at": "2026-12-29T00:49:49.590991+00:00",
       "pdf_sha256": "f6662859553e837107807aa53a1a2841f2775fe80071ededb3c823357a485e44",
       "vision": {
         "total_pages": 42,
-        "next_page": 39,
+        "next_page": 43,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -5585,13 +5585,58 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 73787.4
+          },
+          "39": {
+            "kind": "PAPER",
+            "programme": "ME",
+            "departments": [
+              "CSE"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Distributed Computing",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "ME|CSE|II|2023|Distributed Computing",
+            "wall_ms": 76790.7
+          },
+          "40": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 73912.9
+          },
+          "41": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CSE",
+              "AIML",
+              "EEE",
+              "IT"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Environmental Science",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CSE,AIML,EEE,IT|II|2023|Environmental Science",
+            "wall_ms": 79598.3
+          },
+          "42": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 74065.1
           }
         }
       }
     },
     "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers3-29092023.pdf": {
       "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers3-29092023.pdf",
-      "status": "needs_vision",
+      "status": "vision_in_progress",
       "source": "path",
       "raw": "UNIDENTIFIED|ALL|UNIDENTIFIED|UNIDENTIFIED",
       "path_result": {
@@ -5608,7 +5653,28 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-27T10:59:30.761914+00:00"
+      "updated_at": "2026-12-29T00:51:10.837400+00:00",
+      "pdf_sha256": "50b20428c800ca42d5ea3c522712083f4089b7a1677e3128efc8acd4c9ab8359",
+      "vision": {
+        "total_pages": 44,
+        "next_page": 2,
+        "pages": {
+          "1": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "IT"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Computer Organization",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|IT|IV|2023|Computer Organization",
+            "wall_ms": 78023.2
+          }
+        }
+      }
     },
     "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers4-29092023.pdf": {
       "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers4-29092023.pdf",
