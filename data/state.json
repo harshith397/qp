@@ -7945,11 +7945,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T07:35:28.909050+00:00",
+      "updated_at": "2026-12-29T07:42:50.037470+00:00",
       "pdf_sha256": "3155cc0ff4837177a823580bc6079816242e48fc1f73666fa70e66ac684542ac",
       "vision": {
         "total_pages": 82,
-        "next_page": 69,
+        "next_page": 74,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -8591,6 +8591,49 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 86130.5
+          },
+          "69": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 86315.2
+          },
+          "70": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CSE",
+              "AIML"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Logic and Switching Theory",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CSE,AIML|II|2023|Logic and Switching Theory",
+            "wall_ms": 92687.1
+          },
+          "71": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 86828.6
+          },
+          "72": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 86745.2
+          },
+          "73": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 86445.6
           }
         }
       }
