@@ -6158,11 +6158,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T04:01:02.662771+00:00",
+      "updated_at": "2026-12-29T04:08:26.461185+00:00",
       "pdf_sha256": "ec41a47c93ebff33d411ed8ecc545c346b7fc9b3f9d2264752659bcad956a5a9",
       "vision": {
         "total_pages": 98,
-        "next_page": 93,
+        "next_page": 98,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -7149,6 +7149,62 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 86337.0
+          },
+          "93": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "IT"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Computer Organization",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|IT|IV|2023|Computer Organization",
+            "wall_ms": 88913.4
+          },
+          "94": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 86324.1
+          },
+          "95": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "MECH"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Fluid Mechanics and Hydraulic Machines",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|MECH|IV|2023|Fluid Mechanics and Hydraulic Machines",
+            "wall_ms": 90024.2
+          },
+          "96": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 86211.1
+          },
+          "97": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "MECH"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Fluid Mechanics and Hydraulic Machines",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|MECH|IV|2023|Fluid Mechanics and Hydraulic Machines",
+            "wall_ms": 90245.0
           }
         }
       }
