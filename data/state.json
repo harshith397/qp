@@ -8744,11 +8744,11 @@
         "missing_programme",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T08:20:22.454734+00:00",
+      "updated_at": "2026-12-29T08:27:50.872526+00:00",
       "pdf_sha256": "ce1250d6608c95fd27d1b31c0d91e70e4895dd3d448887b3d916631a3de93cad",
       "vision": {
         "total_pages": 37,
-        "next_page": 17,
+        "next_page": 22,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -8906,6 +8906,49 @@
             "rotation_cw": 0,
             "raw": "BE|ECE|II|2023|Basic Circuit Analysis",
             "wall_ms": 92245.1
+          },
+          "17": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 88071.4
+          },
+          "18": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 88087.5
+          },
+          "19": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 88449.3
+          },
+          "20": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "EEE",
+              "ECE"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Basic Engineering Drawing",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|EEE,ECE|II|2023|Basic Engineering Drawing",
+            "wall_ms": 93297.9
+          },
+          "21": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 88370.4
           }
         }
       }
