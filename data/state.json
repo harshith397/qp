@@ -8744,11 +8744,11 @@
         "missing_programme",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T08:35:29.423962+00:00",
+      "updated_at": "2026-12-29T08:43:04.944511+00:00",
       "pdf_sha256": "ce1250d6608c95fd27d1b31c0d91e70e4895dd3d448887b3d916631a3de93cad",
       "vision": {
         "total_pages": 37,
-        "next_page": 27,
+        "next_page": 32,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -9002,6 +9002,53 @@
             "rotation_cw": 0,
             "raw": "BE|EEE|II|2023|Circuit Theory",
             "wall_ms": 93991.7
+          },
+          "27": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 88916.2
+          },
+          "28": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 88549.3
+          },
+          "29": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CIVIL",
+              "CSE",
+              "AIML",
+              "EEF",
+              "ECE",
+              "MECH"
+            ],
+            "semester": "I",
+            "year": 2023,
+            "subject": "Basic Engineering Mechanics",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CIVIL,CSE,AIML,EEF,ECE,MECH|I|2023|Basic Engineering Mechanics",
+            "wall_ms": 98949.0
+          },
+          "30": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 88539.1
+          },
+          "31": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 88441.1
           }
         }
       }
