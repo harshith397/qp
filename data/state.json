@@ -7722,11 +7722,11 @@
         "missing_programme",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T05:46:11.377871+00:00",
+      "updated_at": "2026-12-29T05:53:26.235866+00:00",
       "pdf_sha256": "f6446fb6f2e4958e2aeb8a11428b88af48ef79b0454bf9dba81f867c24cd273b",
       "vision": {
         "total_pages": 21,
-        "next_page": 15,
+        "next_page": 20,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -7857,6 +7857,57 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 83782.4
+          },
+          "15": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83982.6
+          },
+          "16": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CSE",
+              "AIML"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Database Management Systems",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CSE,AIML|IV|2023|Database Management Systems",
+            "wall_ms": 89718.1
+          },
+          "17": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83976.3
+          },
+          "18": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 84993.5
+          },
+          "19": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CSE",
+              "AIML"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Database Management Systems",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CSE,AIML|IV|2023|Database Management Systems",
+            "wall_ms": 89990.1
           }
         }
       }
