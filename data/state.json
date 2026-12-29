@@ -5181,11 +5181,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T00:17:35.530406+00:00",
+      "updated_at": "2026-12-29T00:23:48.000683+00:00",
       "pdf_sha256": "f6662859553e837107807aa53a1a2841f2775fe80071ededb3c823357a485e44",
       "vision": {
         "total_pages": 42,
-        "next_page": 19,
+        "next_page": 24,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -5376,6 +5376,63 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 72573.8
+          },
+          "19": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CSE",
+              "AIML"
+            ],
+            "semester": "III",
+            "year": 2023,
+            "subject": "Microprocessors, Microcontrollers & Interfacing",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CSE,AIML|III|2023|Microprocessors, Microcontrollers & Interfacing",
+            "wall_ms": 77991.2
+          },
+          "20": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 72181.6
+          },
+          "21": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ECE"
+            ],
+            "semester": "III",
+            "year": 2023,
+            "subject": "Electronic Devices",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ECE|III|2023|Electronic Devices",
+            "wall_ms": 74206.2
+          },
+          "22": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 71441.8
+          },
+          "23": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ALL"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "English Language & Communication",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ALL|II|2023|English Language & Communication",
+            "wall_ms": 74502.7
           }
         }
       }
