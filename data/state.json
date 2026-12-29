@@ -5653,11 +5653,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T01:16:55.865187+00:00",
+      "updated_at": "2026-12-29T01:23:21.116971+00:00",
       "pdf_sha256": "50b20428c800ca42d5ea3c522712083f4089b7a1677e3128efc8acd4c9ab8359",
       "vision": {
         "total_pages": 44,
-        "next_page": 22,
+        "next_page": 27,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -5893,6 +5893,59 @@
             "rotation_cw": 0,
             "raw": "BE|EEE|II|2023|Power Systems-I",
             "wall_ms": 77698.5
+          },
+          "22": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 74369.3
+          },
+          "23": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CIVIL",
+              "CSE",
+              "AIML",
+              "EEE",
+              "MECH"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "English Language & Communication",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CIVIL,CSE,AIML,EEE,MECH|II|2023|English Language & Communication",
+            "wall_ms": 80517.5
+          },
+          "24": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 74364.3
+          },
+          "25": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CIVIL"
+            ],
+            "semester": "III",
+            "year": 2023,
+            "subject": "Green Buildings (OE-I)",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CIVIL|III|2023|Green Buildings (OE-I)",
+            "wall_ms": 78387.4
+          },
+          "26": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 75375.9
           }
         }
       }
