@@ -6158,11 +6158,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T03:14:45.000677+00:00",
+      "updated_at": "2026-12-29T03:22:00.456732+00:00",
       "pdf_sha256": "ec41a47c93ebff33d411ed8ecc545c346b7fc9b3f9d2264752659bcad956a5a9",
       "vision": {
         "total_pages": 98,
-        "next_page": 63,
+        "next_page": 68,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -6823,6 +6823,64 @@
             "rotation_cw": 0,
             "raw": "BE|ALL|III|2023|Principles of Python Programming (OE-I)",
             "wall_ms": 88444.7
+          },
+          "63": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "IT"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Computer Organization",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|IT|IV|2023|Computer Organization",
+            "wall_ms": 86669.8
+          },
+          "64": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 84210.5
+          },
+          "65": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CIVIL",
+              "MECH"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Principles of Data Structures",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CIVIL,MECH|IV|2023|Principles of Data Structures",
+            "wall_ms": 88546.4
+          },
+          "66": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 84814.1
+          },
+          "67": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CIVIL",
+              "MECH"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Principles of Data Structures",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CIVIL,MECH|IV|2023|Principles of Data Structures",
+            "wall_ms": 89145.7
           }
         }
       }
