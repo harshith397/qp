@@ -7945,11 +7945,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T06:51:09.094502+00:00",
+      "updated_at": "2026-12-29T06:58:29.712477+00:00",
       "pdf_sha256": "3155cc0ff4837177a823580bc6079816242e48fc1f73666fa70e66ac684542ac",
       "vision": {
         "total_pages": 82,
-        "next_page": 39,
+        "next_page": 44,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -8293,6 +8293,60 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 84800.7
+          },
+          "39": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "IT"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Basic Electronics",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|IT|II|2023|Basic Electronics",
+            "wall_ms": 89136.7
+          },
+          "40": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 85234.3
+          },
+          "41": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 85023.0
+          },
+          "42": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CSE",
+              "ECE",
+              "EEE",
+              "CIVIL",
+              "MECH",
+              "IT"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Basic Electrical Engineering",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CSE,ECE,EEE,CIVIL,MECH,IT|II|2023|Basic Electrical Engineering",
+            "wall_ms": 93964.7
+          },
+          "43": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 85133.0
           }
         }
       }
