@@ -5653,11 +5653,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T01:23:21.116971+00:00",
+      "updated_at": "2026-12-29T01:29:57.731732+00:00",
       "pdf_sha256": "50b20428c800ca42d5ea3c522712083f4089b7a1677e3128efc8acd4c9ab8359",
       "vision": {
         "total_pages": 44,
-        "next_page": 27,
+        "next_page": 32,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -5946,6 +5946,62 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 75375.9
+          },
+          "27": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ALL"
+            ],
+            "semester": "III",
+            "year": 2023,
+            "subject": "Linear Algebra (OE-I)",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ALL|III|2023|Linear Algebra (OE-I)",
+            "wall_ms": 78623.1
+          },
+          "28": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 75833.4
+          },
+          "29": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ALL"
+            ],
+            "semester": "III",
+            "year": 2023,
+            "subject": "Non-Conventional Energy Sources (OE-I)",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ALL|III|2023|Non-Conventional Energy Sources (OE-I)",
+            "wall_ms": 80488.5
+          },
+          "30": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 78114.3
+          },
+          "31": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "EEE"
+            ],
+            "semester": "III",
+            "year": 2023,
+            "subject": "Electronics Engineering-I",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|EEE|III|2023|Electronics Engineering-I",
+            "wall_ms": 81429.8
           }
         }
       }
