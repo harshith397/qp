@@ -9123,11 +9123,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T08:58:19.876281+00:00",
+      "updated_at": "2026-12-29T09:05:56.484726+00:00",
       "pdf_sha256": "f6ed23f643ae16b6b71b290c24a1974659b68e844e5f18361414aec72ee83080",
       "vision": {
         "total_pages": 67,
-        "next_page": 5,
+        "next_page": 10,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -9170,6 +9170,50 @@
             "rotation_cw": 0,
             "raw": "BE|ECE|III|2023|Network Analysis and Transmission Lines",
             "wall_ms": 94935.3
+          },
+          "5": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 89460.8
+          },
+          "6": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 89025.6
+          },
+          "7": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CIVIL",
+              "ECE",
+              "MECH"
+            ],
+            "semester": "III",
+            "year": 2023,
+            "subject": "Human Values and Professional Ethics-II",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CIVIL,ECE,MECH|III|2023|Human Values and Professional Ethics-II",
+            "wall_ms": 97016.8
+          },
+          "8": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 89100.1
+          },
+          "9": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 89714.3
           }
         }
       }
