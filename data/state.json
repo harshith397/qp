@@ -6158,11 +6158,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T02:38:59.863245+00:00",
+      "updated_at": "2026-12-29T02:46:03.809525+00:00",
       "pdf_sha256": "ec41a47c93ebff33d411ed8ecc545c346b7fc9b3f9d2264752659bcad956a5a9",
       "vision": {
         "total_pages": 98,
-        "next_page": 38,
+        "next_page": 43,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -6562,6 +6562,55 @@
             "rotation_cw": 0,
             "raw": "BE|ALL|IV|2023|English Language & Communication",
             "wall_ms": 86231.9
+          },
+          "38": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83519.2
+          },
+          "39": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ECE"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Electronic Circuits",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ECE|IV|2023|Electronic Circuits",
+            "wall_ms": 85846.1
+          },
+          "40": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83307.3
+          },
+          "41": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ECE"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Electronic Circuits",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ECE|IV|2023|Electronic Circuits",
+            "wall_ms": 86083.4
+          },
+          "42": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83119.9
           }
         }
       }
