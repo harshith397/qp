@@ -7235,11 +7235,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T05:17:42.359731+00:00",
+      "updated_at": "2026-12-29T05:24:46.728673+00:00",
       "pdf_sha256": "eff9a3686094e82f98528840461f48c182a740eaf039444c8f29476dc38c4986",
       "vision": {
         "total_pages": 52,
-        "next_page": 47,
+        "next_page": 52,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -7652,6 +7652,48 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 82508.5
+          },
+          "47": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 82901.3
+          },
+          "48": {
+            "kind": "PAPER",
+            "programme": "ME",
+            "departments": [
+              "ALL"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Skill Development Course-II – Soft Skills (Aptitude)",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "ME|ALL|II|2023|Skill Development Course-II – Soft Skills (Aptitude)",
+            "wall_ms": 89935.2
+          },
+          "49": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 82944.8
+          },
+          "50": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83303.4
+          },
+          "51": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83238.6
           }
         }
       }
