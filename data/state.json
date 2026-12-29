@@ -5181,11 +5181,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T00:38:27.163028+00:00",
+      "updated_at": "2026-12-29T00:44:43.056004+00:00",
       "pdf_sha256": "f6662859553e837107807aa53a1a2841f2775fe80071ededb3c823357a485e44",
       "vision": {
         "total_pages": 42,
-        "next_page": 34,
+        "next_page": 39,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -5536,6 +5536,55 @@
             "rotation_cw": 180,
             "raw": "CONT",
             "wall_ms": 148803.9
+          },
+          "34": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 73630.2
+          },
+          "35": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "IT"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Python Programming",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|IT|II|2023|Python Programming",
+            "wall_ms": 75691.7
+          },
+          "36": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 72968.3
+          },
+          "37": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "MECH"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Thermodynamics",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|MECH|II|2023|Thermodynamics",
+            "wall_ms": 77746.7
+          },
+          "38": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 73787.4
           }
         }
       }
