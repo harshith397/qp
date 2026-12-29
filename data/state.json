@@ -7945,11 +7945,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T06:36:48.076863+00:00",
+      "updated_at": "2026-12-29T06:43:59.187817+00:00",
       "pdf_sha256": "3155cc0ff4837177a823580bc6079816242e48fc1f73666fa70e66ac684542ac",
       "vision": {
         "total_pages": 82,
-        "next_page": 29,
+        "next_page": 34,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -8209,6 +8209,48 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 84628.4
+          },
+          "29": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 84620.3
+          },
+          "30": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ALL"
+            ],
+            "semester": "III",
+            "year": 2023,
+            "subject": "Learning to Learn (OE-I)",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ALL|III|2023|Learning to Learn (OE-I)",
+            "wall_ms": 90730.7
+          },
+          "31": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 84411.2
+          },
+          "32": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 84493.9
+          },
+          "33": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 84745.9
           }
         }
       }
