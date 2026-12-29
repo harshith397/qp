@@ -6158,11 +6158,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T01:50:01.667302+00:00",
+      "updated_at": "2026-12-29T01:56:49.908840+00:00",
       "pdf_sha256": "ec41a47c93ebff33d411ed8ecc545c346b7fc9b3f9d2264752659bcad956a5a9",
       "vision": {
         "total_pages": 98,
-        "next_page": 3,
+        "next_page": 8,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -6184,6 +6184,62 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 78040.5
+          },
+          "3": {
+            "kind": "PAPER",
+            "programme": "ME",
+            "departments": [
+              "CSE"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Distributed Computing",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "ME|CSE|II|2023|Distributed Computing",
+            "wall_ms": 81759.4
+          },
+          "4": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 78598.8
+          },
+          "5": {
+            "kind": "PAPER",
+            "programme": "ME",
+            "departments": [
+              "CSE"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Object Oriented Software Engineering",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "ME|CSE|II|2023|Object Oriented Software Engineering",
+            "wall_ms": 82498.9
+          },
+          "6": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 79614.1
+          },
+          "7": {
+            "kind": "PAPER",
+            "programme": "ME",
+            "departments": [
+              "EEE"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Programmable Logic Controllers and Applications",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "ME|EEE|II|2023|Programmable Logic Controllers and Applications",
+            "wall_ms": 83366.3
           }
         }
       }
