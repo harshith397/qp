@@ -7945,11 +7945,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T07:28:06.093264+00:00",
+      "updated_at": "2026-12-29T07:35:28.909050+00:00",
       "pdf_sha256": "3155cc0ff4837177a823580bc6079816242e48fc1f73666fa70e66ac684542ac",
       "vision": {
         "total_pages": 82,
-        "next_page": 64,
+        "next_page": 69,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -8547,6 +8547,50 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 86411.6
+          },
+          "64": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 86614.3
+          },
+          "65": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 87449.2
+          },
+          "66": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CIVIL",
+              "EEE",
+              "MECH"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Engineering Mechanics",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CIVIL,EEE,MECH|II|2023|Engineering Mechanics",
+            "wall_ms": 93184.2
+          },
+          "67": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 87434.9
+          },
+          "68": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 86130.5
           }
         }
       }
