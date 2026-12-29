@@ -5181,11 +5181,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-28T23:59:31.007204+00:00",
+      "updated_at": "2026-12-29T00:05:24.764641+00:00",
       "pdf_sha256": "f6662859553e837107807aa53a1a2841f2775fe80071ededb3c823357a485e44",
       "vision": {
         "total_pages": 42,
-        "next_page": 4,
+        "next_page": 9,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -5221,6 +5221,55 @@
             "rotation_cw": 0,
             "raw": "BE|ALL|III|2023|Complex Variables (OE-I)",
             "wall_ms": 71291.2
+          },
+          "4": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 68587.8
+          },
+          "5": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ALL"
+            ],
+            "semester": "III",
+            "year": 2023,
+            "subject": "Cyber Security (OE-I)",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ALL|III|2023|Cyber Security (OE-I)",
+            "wall_ms": 71878.0
+          },
+          "6": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 69093.0
+          },
+          "7": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ALL"
+            ],
+            "semester": "III",
+            "year": 2023,
+            "subject": "Cyber Security (OE-I)",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ALL|III|2023|Cyber Security (OE-I)",
+            "wall_ms": 72225.5
+          },
+          "8": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 69968.0
           }
         }
       }
