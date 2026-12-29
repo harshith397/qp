@@ -7945,11 +7945,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T07:20:38.946965+00:00",
+      "updated_at": "2026-12-29T07:28:06.093264+00:00",
       "pdf_sha256": "3155cc0ff4837177a823580bc6079816242e48fc1f73666fa70e66ac684542ac",
       "vision": {
         "total_pages": 82,
-        "next_page": 59,
+        "next_page": 64,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -8496,6 +8496,57 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 86423.9
+          },
+          "59": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ECE"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Problem Solving through Object-Oriented Programming",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ECE|II|2023|Problem Solving through Object-Oriented Programming",
+            "wall_ms": 92660.7
+          },
+          "60": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 86105.8
+          },
+          "61": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 86646.5
+          },
+          "62": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CIVIL",
+              "EEE",
+              "MECH"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Engineering Mechanics",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CIVIL,EEE,MECH|II|2023|Engineering Mechanics",
+            "wall_ms": 93102.1
+          },
+          "63": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 86411.6
           }
         }
       }
