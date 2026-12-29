@@ -6158,11 +6158,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T03:07:34.075556+00:00",
+      "updated_at": "2026-12-29T03:14:45.000677+00:00",
       "pdf_sha256": "ec41a47c93ebff33d411ed8ecc545c346b7fc9b3f9d2264752659bcad956a5a9",
       "vision": {
         "total_pages": 98,
-        "next_page": 58,
+        "next_page": 63,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -6774,6 +6774,55 @@
             "rotation_cw": 0,
             "raw": "BE|ALL|III|2023|Non-Conventional Energy Sources (OE-I)",
             "wall_ms": 88289.4
+          },
+          "58": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83973.2
+          },
+          "59": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ALL"
+            ],
+            "semester": "III",
+            "year": 2023,
+            "subject": "Non-Conventional Energy Sources (OE-I)",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ALL|III|2023|Non-Conventional Energy Sources (OE-I)",
+            "wall_ms": 88329.1
+          },
+          "60": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 84048.8
+          },
+          "61": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83942.5
+          },
+          "62": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ALL"
+            ],
+            "semester": "III",
+            "year": 2023,
+            "subject": "Principles of Python Programming (OE-I)",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ALL|III|2023|Principles of Python Programming (OE-I)",
+            "wall_ms": 88444.7
           }
         }
       }
