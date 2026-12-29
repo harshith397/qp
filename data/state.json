@@ -8744,11 +8744,11 @@
         "missing_programme",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T08:43:04.944511+00:00",
+      "updated_at": "2026-12-29T08:50:38.288258+00:00",
       "pdf_sha256": "ce1250d6608c95fd27d1b31c0d91e70e4895dd3d448887b3d916631a3de93cad",
       "vision": {
         "total_pages": 37,
-        "next_page": 32,
+        "next_page": 37,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -9049,6 +9049,50 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 88441.1
+          },
+          "32": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 88631.9
+          },
+          "33": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CIVIL",
+              "ECE",
+              "MECH"
+            ],
+            "semester": "I",
+            "year": 2023,
+            "subject": "Human Values and Professional Ethics-I",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CIVIL,ECE,MECH|I|2023|Human Values and Professional Ethics-I",
+            "wall_ms": 96206.5
+          },
+          "34": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 88577.9
+          },
+          "35": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 88712.3
+          },
+          "36": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 89001.7
           }
         }
       }
