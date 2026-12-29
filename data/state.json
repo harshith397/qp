@@ -5653,11 +5653,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T01:04:03.156775+00:00",
+      "updated_at": "2026-12-29T01:10:30.172180+00:00",
       "pdf_sha256": "50b20428c800ca42d5ea3c522712083f4089b7a1677e3128efc8acd4c9ab8359",
       "vision": {
         "total_pages": 44,
-        "next_page": 12,
+        "next_page": 17,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -5780,6 +5780,63 @@
             "rotation_cw": 0,
             "raw": "BE|CSE,AIML,EEE,Mech|II|2023|Environmental Science",
             "wall_ms": 79557.9
+          },
+          "12": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 75279.5
+          },
+          "13": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CSE",
+              "AIML",
+              "EEE",
+              "IT",
+              "MECH"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Environmental Science",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CSE,AIML,EEE,IT,Mech|II|2023|Environmental Science",
+            "wall_ms": 79347.9
+          },
+          "14": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 74442.5
+          },
+          "15": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CIVIL",
+              "CSE",
+              "AIML",
+              "EEE",
+              "MECH"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "English Language & Communication",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CIVIL,CSE,AIML,EEE,MECH|II|2023|English Language & Communication",
+            "wall_ms": 80693.9
+          },
+          "16": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 75211.4
           }
         }
       }
