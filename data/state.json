@@ -9123,11 +9123,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T09:29:07.827994+00:00",
+      "updated_at": "2026-12-29T09:49:58.881644+00:00",
       "pdf_sha256": "f6ed23f643ae16b6b71b290c24a1974659b68e844e5f18361414aec72ee83080",
       "vision": {
         "total_pages": 67,
-        "next_page": 25,
+        "next_page": 30,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -9349,6 +9349,49 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 90959.6
+          },
+          "25": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 107003.5
+          },
+          "26": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 100172.4
+          },
+          "27": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 100259.4
+          },
+          "28": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 100183.9
+          },
+          "29": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "EEE",
+              "IT"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Human Values and Professional Ethics-I",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|EEE,IT|II|2023|Human Values and Professional Ethics-I",
+            "wall_ms": 105324.5
           }
         }
       }
