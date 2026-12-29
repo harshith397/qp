@@ -5653,11 +5653,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T00:57:34.215634+00:00",
+      "updated_at": "2026-12-29T01:04:03.156775+00:00",
       "pdf_sha256": "50b20428c800ca42d5ea3c522712083f4089b7a1677e3128efc8acd4c9ab8359",
       "vision": {
         "total_pages": 44,
-        "next_page": 7,
+        "next_page": 12,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -5721,6 +5721,65 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 74689.3
+          },
+          "7": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "MECH"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Fluid Mechanics and Hydraulic Machines",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|MECH|IV|2023|Fluid Mechanics and Hydraulic Machines",
+            "wall_ms": 77832.8
+          },
+          "8": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 74589.5
+          },
+          "9": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "MECH"
+            ],
+            "semester": "IV",
+            "year": 2023,
+            "subject": "Fluid Mechanics and Hydraulic Machines",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|MECH|IV|2023|Fluid Mechanics and Hydraulic Machines",
+            "wall_ms": 79559.5
+          },
+          "10": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 75325.3
+          },
+          "11": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CSE",
+              "AIML",
+              "EEE",
+              "MECH"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Environmental Science",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CSE,AIML,EEE,Mech|II|2023|Environmental Science",
+            "wall_ms": 79557.9
           }
         }
       }
