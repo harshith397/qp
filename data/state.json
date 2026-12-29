@@ -7945,11 +7945,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T07:42:50.037470+00:00",
+      "updated_at": "2026-12-29T07:50:16.875478+00:00",
       "pdf_sha256": "3155cc0ff4837177a823580bc6079816242e48fc1f73666fa70e66ac684542ac",
       "vision": {
         "total_pages": 82,
-        "next_page": 74,
+        "next_page": 79,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -8634,6 +8634,58 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 86445.6
+          },
+          "74": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "IT",
+              "CSE"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Basic Engineering Mechanics",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|IT,CSE|II|2023|Basic Engineering Mechanics",
+            "wall_ms": 92005.1
+          },
+          "75": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 87183.7
+          },
+          "76": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CIVIL",
+              "EEE",
+              "MECH"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Engineering Mechanics",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CIVIL,EEE,MECH|II|2023|Engineering Mechanics",
+            "wall_ms": 92653.1
+          },
+          "77": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 86676.5
+          },
+          "78": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 86130.5
           }
         }
       }
