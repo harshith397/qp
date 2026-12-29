@@ -7235,11 +7235,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T04:49:31.111433+00:00",
+      "updated_at": "2026-12-29T04:56:34.568234+00:00",
       "pdf_sha256": "eff9a3686094e82f98528840461f48c182a740eaf039444c8f29476dc38c4986",
       "vision": {
         "total_pages": 52,
-        "next_page": 27,
+        "next_page": 32,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -7470,6 +7470,48 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 82230.5
+          },
+          "27": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 82796.4
+          },
+          "28": {
+            "kind": "PAPER",
+            "programme": "ME",
+            "departments": [
+              "ALL"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Pedagogy Studies",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "ME|ALL|II|2023|Pedagogy Studies",
+            "wall_ms": 88129.0
+          },
+          "29": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83530.3
+          },
+          "30": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83511.0
+          },
+          "31": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 83485.1
           }
         }
       }
