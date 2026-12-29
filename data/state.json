@@ -7945,11 +7945,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T06:58:29.712477+00:00",
+      "updated_at": "2026-12-29T07:05:57.908235+00:00",
       "pdf_sha256": "3155cc0ff4837177a823580bc6079816242e48fc1f73666fa70e66ac684542ac",
       "vision": {
         "total_pages": 82,
-        "next_page": 44,
+        "next_page": 49,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -8347,6 +8347,63 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 85133.0
+          },
+          "44": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CIVIL",
+              "CSE",
+              "AIML",
+              "MECH"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Engineering Graphics-II",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CIVIL,CSE,AIML,MECH|II|2023|Engineering Graphics-II",
+            "wall_ms": 95378.2
+          },
+          "45": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 85567.9
+          },
+          "46": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 85108.0
+          },
+          "47": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "CSE",
+              "ECE",
+              "EEE",
+              "CIVIL",
+              "MECH",
+              "IT"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Basic Electrical Engineering",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|CSE,ECE,EEE,CIVIL,MECH,IT|II|2023|Basic Electrical Engineering",
+            "wall_ms": 94179.6
+          },
+          "48": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 85930.2
           }
         }
       }
