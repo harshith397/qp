@@ -8729,7 +8729,7 @@
     },
     "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers8-29092023.pdf": {
       "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers8-29092023.pdf",
-      "status": "vision_in_progress",
+      "status": "vision_done",
       "source": "path",
       "raw": "UNIDENTIFIED|ALL|VIII|2023",
       "path_result": {
@@ -8744,11 +8744,11 @@
         "missing_programme",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T08:50:38.288258+00:00",
+      "updated_at": "2026-12-29T08:52:08.567976+00:00",
       "pdf_sha256": "ce1250d6608c95fd27d1b31c0d91e70e4895dd3d448887b3d916631a3de93cad",
       "vision": {
         "total_pages": 37,
-        "next_page": 37,
+        "next_page": 38,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -9093,13 +9093,20 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 89001.7
+          },
+          "37": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 88499.6
           }
         }
       }
     },
     "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2023/Library-Question%20Papers-29092023/Library%20Question%20Papers9-29092023.pdf": {
       "path": "BE/Bachelor of Engineering/2023/Library-Question Papers-29092023/Library Question Papers9-29092023.pdf",
-      "status": "needs_vision",
+      "status": "vision_in_progress",
       "source": "path",
       "raw": "UNIDENTIFIED|ALL|UNIDENTIFIED|UNIDENTIFIED",
       "path_result": {
@@ -9116,7 +9123,56 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-27T11:00:56.299863+00:00"
+      "updated_at": "2026-12-29T08:58:19.876281+00:00",
+      "pdf_sha256": "f6ed23f643ae16b6b71b290c24a1974659b68e844e5f18361414aec72ee83080",
+      "vision": {
+        "total_pages": 67,
+        "next_page": 5,
+        "pages": {
+          "1": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "MECH"
+            ],
+            "semester": "III",
+            "year": 2023,
+            "subject": "Mechanics of Materials",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|MECH|III|2023|Mechanics of Materials",
+            "wall_ms": 93796.0
+          },
+          "2": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 88526.4
+          },
+          "3": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 89610.0
+          },
+          "4": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "ECE"
+            ],
+            "semester": "III",
+            "year": 2023,
+            "subject": "Network Analysis and Transmission Lines",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|ECE|III|2023|Network Analysis and Transmission Lines",
+            "wall_ms": 94935.3
+          }
+        }
+      }
     },
     "https://erp.vce.ac.in/qp/Bachelor%20of%20Engineering/2024/ALL%20Question%20Papers%2029-04-2024/B.E%20%20B.Tech/FIRST%20YEAR/AIML/I%20SEMESTER/February%202024/Basic%20Engineering%20Mechanics%20%20B.E.%20I-Sem%20Main%20AIML%20Feb.-2024.pdf": {
       "path": "BE/Bachelor of Engineering/2024/ALL Question Papers 29-04-2024/B.E  B.Tech/FIRST YEAR/AIML/I SEMESTER/February 2024/Basic Engineering Mechanics  B.E. I-Sem Main AIML Feb.-2024.pdf",
