@@ -6158,11 +6158,11 @@
         "missing_year",
         "library_bundle_pdf"
       ],
-      "updated_at": "2026-12-29T02:03:39.905153+00:00",
+      "updated_at": "2026-12-29T02:10:37.658390+00:00",
       "pdf_sha256": "ec41a47c93ebff33d411ed8ecc545c346b7fc9b3f9d2264752659bcad956a5a9",
       "vision": {
         "total_pages": 98,
-        "next_page": 13,
+        "next_page": 18,
         "pages": {
           "1": {
             "kind": "PAPER",
@@ -6289,6 +6289,69 @@
             "rotation_cw": 0,
             "raw": "CONT",
             "wall_ms": 79565.2
+          },
+          "13": {
+            "kind": "PAPER",
+            "programme": "BE",
+            "departments": [
+              "MECH"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Thermodynamics",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "BE|MECH|II|2023|Thermodynamics",
+            "wall_ms": 83509.9
+          },
+          "14": {
+            "kind": "CONT",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "CONT",
+            "wall_ms": 80215.2
+          },
+          "15": {
+            "kind": "PAPER",
+            "programme": "ME",
+            "departments": [
+              "ALL"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Research Methodology and Intellectual Property Rights",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "ME|ALL|II|2023|Research Methodology and Intellectual Property Rights",
+            "wall_ms": 83491.2
+          },
+          "16": {
+            "kind": "PAPER",
+            "programme": "ME",
+            "departments": [
+              "ALL"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Research Methodology and Intellectual Property Rights",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "ME|ALL|II|2023|Research Methodology and Intellectual Property Rights",
+            "wall_ms": 84308.8
+          },
+          "17": {
+            "kind": "PAPER",
+            "programme": "ME",
+            "departments": [
+              "MECH"
+            ],
+            "semester": "II",
+            "year": 2023,
+            "subject": "Design for Manufacture and Assembly",
+            "mode": "crop",
+            "rotation_cw": 0,
+            "raw": "ME|MECH|II|2023|Design for Manufacture and Assembly",
+            "wall_ms": 84185.2
           }
         }
       }
